@@ -1,0 +1,970 @@
+{
+ "args": {
+  "vocab_size": 32000,
+  "train_pairs": 80000,
+  "dev_pairs": 2000,
+  "test_pairs": 2000,
+  "tokenizer_pairs": 100000,
+  "epochs": 4,
+  "dim": 384,
+  "layers": 4,
+  "heads": 6,
+  "ctx": 256,
+  "max_src": 128,
+  "max_tgt": 192,
+  "batch": 64,
+  "gen_batch": 64,
+  "gen_length_factor": 1.5,
+  "lr": 0.0005,
+  "dropout": 0.1,
+  "seed": 20261028,
+  "bootstrap": 2000,
+  "bootstrap_seed": 20261029,
+  "fp16": true,
+  "conditions": "ws-char-32k,atom-g-32k,xlmr,xlmr-acd,xlmr-acd-mask",
+  "force": false,
+  "quick": false
+ },
+ "data": {
+  "train": {
+   "pairs": 80000,
+   "en_chars": 4864226,
+   "km_chars": 5966078
+  },
+  "dev": {
+   "pairs": 2000,
+   "en_chars": 140657,
+   "km_chars": 134618
+  },
+  "test": {
+   "pairs": 2000,
+   "en_chars": 136239,
+   "km_chars": 131038
+  }
+ },
+ "source_tokenizer": {
+  "path": "models/nllb/nllb-en-ws-char__v32000.json",
+  "vocab_size": 32000,
+  "meta": {
+   "config": "nllb-en-ws-char",
+   "pretokenizer": "ws-char",
+   "vocab_size_target": 32000,
+   "vocab_size_actual": 32000,
+   "base_units": 960,
+   "merges": 31035,
+   "train_sentences": 80000,
+   "min_freq": 2,
+   "seconds": 36.6
+  }
+ },
+ "conditions": {
+  "ws-char-32k": {
+   "condition": "ws-char-32k",
+   "target_tokenizer": {
+    "config": "nllb-km-ws-char",
+    "pretokenizer": "ws-char",
+    "vocab_size_target": 32000,
+    "vocab_size_actual": 32000,
+    "base_units": 750,
+    "merges": 31245,
+    "train_sentences": 80000,
+    "min_freq": 2,
+    "seconds": 63.07,
+    "condition": "ws-char-32k",
+    "masked_generation": false
+   },
+   "vocab_size": 32000,
+   "params_total": 41338368,
+   "params_embedding": 24576000,
+   "params_non_embedding": 16762368,
+   "legality_masked_pieces": null,
+   "epochs_run": 4,
+   "best_epoch": 4,
+   "dev_chrF": 0.16065419330893363,
+   "train_seconds": 472.2,
+   "generate_seconds": 9.2,
+   "eval_pairs": 2000,
+   "target_piece_IFR": {
+    "khmer_pieces": 26517,
+    "IFR": 0.05686917826300109,
+    "breakdown": {
+     "ORPHAN_MARK_LEAD": 1363,
+     "ORPHAN_COENG_LEAD": 113,
+     "DANGLING_COENG": 40,
+     "COENG_NON_BASE": 3
+    },
+    "ci": {
+     "lo": 0.05270514365740083,
+     "hi": 0.061369694650354,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    }
+   },
+   "output": {
+    "chrF": {
+     "score": 0.16405500813325785,
+     "per_n": [
+      {
+       "n": 1,
+       "precision": 0.44165567616921986,
+       "recall": 0.5796032485687658,
+       "f": 0.545525174807649
+      },
+      {
+       "n": 2,
+       "precision": 0.16561653697164994,
+       "recall": 0.2182803957890932,
+       "f": 0.2052284138891957
+      },
+      {
+       "n": 3,
+       "precision": 0.08393868826248653,
+       "recall": 0.11112133621681314,
+       "f": 0.10436203037086333
+      },
+      {
+       "n": 4,
+       "precision": 0.048253498290507915,
+       "recall": 0.06417287770121408,
+       "f": 0.0602006983105107
+      },
+      {
+       "n": 5,
+       "precision": 0.03273366891659993,
+       "recall": 0.04373954999283428,
+       "f": 0.04098360655737705
+      },
+      {
+       "n": 6,
+       "precision": 0.02230572259660373,
+       "recall": 0.029951784931573563,
+       "f": 0.028030124863951345
+      }
+     ],
+     "n_max": 6,
+     "beta": 2.0,
+     "ci": {
+      "lo": 0.16025969293740738,
+      "hi": 0.16802429626156257,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "atom_bleu": {
+     "bleu": 0.05395740441763053,
+     "precisions": [
+      0.24354015545642155,
+      0.07768331158217504,
+      0.029575029575029575,
+      0.01514888618982155
+     ],
+     "brevity_penalty": 1.0,
+     "hyp_atoms": 80923,
+     "ref_atoms": 62606,
+     "ci": {
+      "lo": 0.050124639032007916,
+      "hi": 0.05792204309805013,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "legality": {
+     "sentences": 2000,
+     "words": 40289,
+     "violation_rate": 0.0,
+     "orphan_rate": 0.0,
+     "violations_per_1k_words": 0.0,
+     "breakdown": {},
+     "violation_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.0,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     },
+     "orphan_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.0,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "emitted_piece_IFR": 0.00046235647684364647,
+    "emitted_piece_IFR_ci": {
+     "lo": 0.00015420111314757814,
+     "hi": 0.0008308127675584709,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    },
+    "emitted_khmer_pieces": 38931,
+    "tokens_per_output": 21.5825,
+    "atoms_per_output": 40.4615
+   },
+   "examples": [
+    {
+     "src": "Don't set yourself up to be followed.",
+     "ref": "កុំឲ្យស្ពឹកទាល់តែចេញ មុខ មក",
+     "hyp": "កុំ ឲ្យ អ្នក ត្រូវ ធ្វើ តាម អ្នក ត្រូវ ដើរ តាម ផ្លូវ"
+    },
+    {
+     "src": "Elfie Hayes has mentioned that he/she is tired of being branded as a fraudster by the perpetrator!",
+     "ref": "លោក ផៃ ស៊ីផាន ថា ទាល់តែ ប្រើពាក្យ ជេរ ម្រ៉ាយ បាញ់ កាប់ចាក់ ដូច ជនពាល ទើប ថ្លៃថ្នូរ !",
+     "hyp": "ការ ប្រើប្រាស់ ភាព ជោគជ័យ របស់ អ្នក បាន ដឹង ថា វា គឺ ជា ការ សម្រេច ចិត្ត ល្អ ដែល ល្អ ជាង មុន នឹង មាន ភាព ល្អ ប្រសើរ ជាង មិន ខាន ។"
+    },
+    {
+     "src": "Else the idea of making people stakeholders in the nation's progress will remain a pipe dream.",
+     "ref": "ការ ធានា សុវត្ថិភាព របស់ ប្រជាជន យើង នឹង នៅ តែ ជា គន្លឹះ របស់ អាស៊ាន។",
+     "hyp": "ការ ប្រើ ប្រាស់ របស់ មនុស្ស ដែល មាន ភាព ស្រស់ ស្អាត ជាង អ្នក មាន ភាព រីករាយ ក្នុង ការ ធ្វើ ឲ្យ មនុស្ស មាន ភាព សប្បាយ រីករាយ ក្នុង ការ សម្រេច ក្នុង ពេល វេលា ដែល មាន ភាព ស្អាត មួយ ។"
+    },
+    {
+     "src": "Evidently the earnestness of this declaration had an effect.",
+     "ref": "ការ កាប់ នេះ ពិត ដូច ចំនួន គាត់ អះអាង។",
+     "hyp": "លោក បាន អះអាង ថា ការ ទទួល បាន ការ គាំទ្រ ពី រឿង នេះ មក កាន់ តែ ច្រើន ឡើង វិញ អំពី ការ បង្ហាញ ពី ការ គាំទ្រ នេះ។"
+    },
+    {
+     "src": "Father, as I look towards my dreams of what could be, give me the courage to respond to what you've put on my heart.",
+     "ref": "ម្ចាស់បទ ដើម្បីអ្វីទៅអូន ៖",
+     "hyp": "17 ខ្ញុំ មើល ឃើញ ព្រះ វរ បិតា របស់ ខ្ញុំ ដែល អាច នឹង ជួយ សង្គ្រោះ ខ្ញុំ បាន ផង បាន ផង តើ អ្នក បាន ប្រព្រឹត្ត តាម សេចក្ដី ណា ដែល ខ្ញុំ បាន ប្រព្រឹត្ត តាម ចិត្ត ខ្ញុំ បាន ប្រព្រឹត្ត តាម សេចក្ដី ស្អប់ ដល់ ខ្ញុំ ដែរ"
+    },
+    {
+     "src": "For better maneuverability, the F-150's turning circle is tighter than the Titan's:",
+     "ref": "Ford F-150 អគ្គិសនី អាច ខ្លាំង ជាង រថយន្ត របស់ Tesla",
+     "hyp": "សម្រាប់ ការ ប្រើ ប្រាស់ របស់ មនុស្ស ល្អ ជាង ដើម ឈើ គឺ មាន តែ ការ ប្រើ ប្រាស់ របស់ ក្រុមហ៊ុន នៃ ការ ប្រើ ប្រាស់ របស់ ក្រុមហ៊ុន នៃ ការ ប្រើ ប្រាស់ របស់ ក្រុមហ៊ុន ។"
+    }
+   ]
+  },
+  "atom-g-32k": {
+   "condition": "atom-g-32k",
+   "target_tokenizer": {
+    "config": "nllb-km-atom-g",
+    "pretokenizer": "atom-g-rep",
+    "vocab_size_target": 32000,
+    "vocab_size_actual": 32000,
+    "base_units": 4748,
+    "merges": 27247,
+    "train_sentences": 80000,
+    "min_freq": 2,
+    "seconds": 54.05,
+    "condition": "atom-g-32k",
+    "masked_generation": false
+   },
+   "vocab_size": 32000,
+   "params_total": 41338368,
+   "params_embedding": 24576000,
+   "params_non_embedding": 16762368,
+   "legality_masked_pieces": null,
+   "epochs_run": 4,
+   "best_epoch": 4,
+   "dev_chrF": 0.1620233403985396,
+   "train_seconds": 470.9,
+   "generate_seconds": 9.6,
+   "eval_pairs": 2000,
+   "target_piece_IFR": {
+    "khmer_pieces": 25999,
+    "IFR": 0.0013077426054848263,
+    "breakdown": {
+     "ORPHAN_MARK_LEAD": 28,
+     "DANGLING_COENG": 3,
+     "ORPHAN_COENG_LEAD": 2,
+     "COENG_NON_BASE": 1
+    },
+    "ci": {
+     "lo": 0.0007804619498317046,
+     "hi": 0.0019006286471020875,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    }
+   },
+   "output": {
+    "chrF": {
+     "score": 0.1620199794508983,
+     "per_n": [
+      {
+       "n": 1,
+       "precision": 0.4460264809513323,
+       "recall": 0.5752718235476856,
+       "f": 0.5437587671904048
+      },
+      {
+       "n": 2,
+       "precision": 0.16531762867031372,
+       "recall": 0.21408756155966205,
+       "f": 0.20215983016253336
+      },
+      {
+       "n": 3,
+       "precision": 0.08309980751811594,
+       "recall": 0.10806607463304652,
+       "f": 0.1019407193405235
+      },
+      {
+       "n": 4,
+       "precision": 0.047325427816699205,
+       "recall": 0.06181034078657479,
+       "f": 0.058244930844635424
+      },
+      {
+       "n": 5,
+       "precision": 0.03175955663338504,
+       "recall": 0.041666268571155594,
+       "f": 0.03921953044482376
+      },
+      {
+       "n": 6,
+       "precision": 0.021623618963160035,
+       "recall": 0.028500462669848535,
+       "f": 0.026796098722468974
+      }
+     ],
+     "n_max": 6,
+     "beta": 2.0,
+     "ci": {
+      "lo": 0.15821360249358163,
+      "hi": 0.16593976861406853,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "atom_bleu": {
+     "bleu": 0.05221484325771924,
+     "precisions": [
+      0.2385797549068447,
+      0.07501021763563911,
+      0.02841564433259935,
+      0.014617206848282546
+     ],
+     "brevity_penalty": 1.0,
+     "hyp_atoms": 80296,
+     "ref_atoms": 62606,
+     "ci": {
+      "lo": 0.04827615877535558,
+      "hi": 0.05630340014933516,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "legality": {
+     "sentences": 2000,
+     "words": 39091,
+     "violation_rate": 0.0,
+     "orphan_rate": 0.0,
+     "violations_per_1k_words": 0.0,
+     "breakdown": {},
+     "violation_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.0,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     },
+     "orphan_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.0,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "emitted_piece_IFR": 0.0,
+    "emitted_piece_IFR_ci": {
+     "lo": 0.0,
+     "hi": 0.0,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    },
+    "emitted_khmer_pieces": 37825,
+    "tokens_per_output": 21.758,
+    "atoms_per_output": 40.148
+   },
+   "examples": [
+    {
+     "src": "Don't set yourself up to be followed.",
+     "ref": "កុំឲ្យស្ពឹកទាល់តែចេញ មុខ មក",
+     "hyp": "កុំ ឲ្យ អ្នក ចូល ចិត្ត ធ្វើ តាម ផ្លូវ"
+    },
+    {
+     "src": "Elfie Hayes has mentioned that he/she is tired of being branded as a fraudster by the perpetrator!",
+     "ref": "លោក ផៃ ស៊ីផាន ថា ទាល់តែ ប្រើពាក្យ ជេរ ម្រ៉ាយ បាញ់ កាប់ចាក់ ដូច ជនពាល ទើប ថ្លៃថ្នូរ !",
+     "hyp": "- មាន អ្នក មាន អារម្មណ៍ ថា អ្នក មាន អារម្មណ៍ ថា មាន អារម្មណ៍ ថា វា មាន ការ យល់ ពី ការ លំបាក និង មាន ការ លំបាក ខ្លាំង ណាស់ ។"
+    },
+    {
+     "src": "Else the idea of making people stakeholders in the nation's progress will remain a pipe dream.",
+     "ref": "ការ ធានា សុវត្ថិភាព របស់ ប្រជាជន យើង នឹង នៅ តែ ជា គន្លឹះ របស់ អាស៊ាន។",
+     "hyp": "- ការប្រើរឿង បែប ណា ដែល មនុស្ស ត្រូវ បាន ធ្វើ ឲ្យ មាន ប្រយោជន៍ ដល់ អ្នក មាន លក្ខណៈ នៅ ក្នុង ការ ចូល ទៅ ក្នុង ការ សម្រេច ចិត្ត ។"
+    },
+    {
+     "src": "Evidently the earnestness of this declaration had an effect.",
+     "ref": "ការ កាប់ នេះ ពិត ដូច ចំនួន គាត់ អះអាង។",
+     "hyp": "- មាន តែ ព្រះអង្គ ទេ ដែល ប្រទាន ជ័យជំនះ"
+    },
+    {
+     "src": "Father, as I look towards my dreams of what could be, give me the courage to respond to what you've put on my heart.",
+     "ref": "ម្ចាស់បទ ដើម្បីអ្វីទៅអូន ៖",
+     "hyp": "1 ពី ព្រោះ ខ្ញុំ បាន មើល សេចក្ដី ល្អ របស់ ខ្ញុំ ដើម្បី ឲ្យ អ្នក រាល់ គ្នា បាន ប្រព្រឹត្ត តាម សេចក្ដី ល្អ ដល់ អ្នក រាល់ គ្នា ដោយ ព្រោះ សេចក្ដី ណា ដែល អ្នក រាល់ គ្នា បាន ប្រព្រឹត្ត"
+    },
+    {
+     "src": "For better maneuverability, the F-150's turning circle is tighter than the Titan's:",
+     "ref": "Ford F-150 អគ្គិសនី អាច ខ្លាំង ជាង រថយន្ត របស់ Tesla",
+     "hyp": "សម្រាប់កម្មវិធីនៃការប្រើកម្មវិធី Fels ដែលមានភាពជាងជាង (st) ។"
+    }
+   ]
+  },
+  "xlmr": {
+   "condition": "xlmr",
+   "target_tokenizer": {
+    "tokenizer": "xlm-roberta-base sentencepiece unigram",
+    "native_pieces": 250000,
+    "encoder": "vanilla",
+    "illegal_pieces_in_inventory": 141,
+    "condition": "xlmr",
+    "masked_generation": false
+   },
+   "vocab_size": 250001,
+   "params_total": 125050752,
+   "params_embedding": 108288384,
+   "params_non_embedding": 16762368,
+   "legality_masked_pieces": null,
+   "epochs_run": 4,
+   "best_epoch": 4,
+   "dev_chrF": 0.16483031799387812,
+   "train_seconds": 3410.7,
+   "generate_seconds": 12.8,
+   "eval_pairs": 2000,
+   "target_piece_IFR": {
+    "khmer_pieces": 34511,
+    "IFR": 0.10164874967401698,
+    "breakdown": {
+     "ORPHAN_MARK_LEAD": 2531,
+     "DANGLING_COENG": 825,
+     "ORPHAN_COENG_LEAD": 297
+    },
+    "ci": {
+     "lo": 0.09797120592202194,
+     "hi": 0.10526251757490131,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    }
+   },
+   "output": {
+    "chrF": {
+     "score": 0.16528365566639489,
+     "per_n": [
+      {
+       "n": 1,
+       "precision": 0.49057574338382637,
+       "recall": 0.5671415257622154,
+       "f": 0.5499742644717158
+      },
+      {
+       "n": 2,
+       "precision": 0.18213787242005786,
+       "recall": 0.21107848009759184,
+       "f": 0.20457726187536018
+      },
+      {
+       "n": 3,
+       "precision": 0.09240469231439456,
+       "recall": 0.10735747480789583,
+       "f": 0.10399191312672823
+      },
+      {
+       "n": 4,
+       "precision": 0.05443906993215237,
+       "recall": 0.06341349083579431,
+       "f": 0.06138944907416652
+      },
+      {
+       "n": 5,
+       "precision": 0.03734969325153374,
+       "recall": 0.04362489848564467,
+       "f": 0.04220665175352647
+      },
+      {
+       "n": 6,
+       "precision": 0.026103733025089188,
+       "recall": 0.030575171674864853,
+       "f": 0.02956239369687198
+      }
+     ],
+     "n_max": 6,
+     "beta": 2.0,
+     "ci": {
+      "lo": 0.16150601986196123,
+      "hi": 0.16906032134766136,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "atom_bleu": {
+     "bleu": 0.060783001586017786,
+     "precisions": [
+      0.26470629517860905,
+      0.08420824608274965,
+      0.03380176964830099,
+      0.01811633075331443
+     ],
+     "brevity_penalty": 1.0,
+     "hyp_atoms": 71245,
+     "ref_atoms": 62606,
+     "ci": {
+      "lo": 0.05660581766851006,
+      "hi": 0.06509332405093442,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "legality": {
+     "sentences": 2000,
+     "words": 20715,
+     "violation_rate": 0.0,
+     "orphan_rate": 0.0,
+     "violations_per_1k_words": 0.0,
+     "breakdown": {},
+     "violation_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.0,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     },
+     "orphan_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.0,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "emitted_piece_IFR": 0.057593408900083964,
+    "emitted_piece_IFR_ci": {
+     "lo": 0.05436437642932428,
+     "hi": 0.061119328925055234,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    },
+    "emitted_khmer_pieces": 38112,
+    "tokens_per_output": 20.9775,
+    "atoms_per_output": 35.6225
+   },
+   "examples": [
+    {
+     "src": "Don't set yourself up to be followed.",
+     "ref": "កុំឲ្យស្ពឹកទាល់តែចេញ មុខ មក",
+     "hyp": "កុំ ឲ្យ អ្នក ចូល ចិត្ត គេឡើយ"
+    },
+    {
+     "src": "Elfie Hayes has mentioned that he/she is tired of being branded as a fraudster by the perpetrator!",
+     "ref": "លោក ផៃ ស៊ីផាន ថា ទាល់តែ ប្រើពាក្យ ជេរ ម្រ៉ាយ បាញ់ កាប់ចាក់ ដូច ជនពាល ទើប ថ្លៃថ្នូរ !",
+     "hyp": "លោក ថា លោក មាន ប្រសាសន៍ ថា លោកពិត ជា មាន ការពិតប្រាកដណាស់ លោក អ្នក មាន ការយល់ ដឹង ថា លោកពិត ជា មាន ការពិតប្រាកដមែន ។"
+    },
+    {
+     "src": "Else the idea of making people stakeholders in the nation's progress will remain a pipe dream.",
+     "ref": "ការ ធានា សុវត្ថិភាព របស់ ប្រជាជន យើង នឹង នៅ តែ ជា គន្លឹះ របស់ អាស៊ាន។",
+     "hyp": "ការយល់ដឹងពីរឿងនេះ គឺការធ្វើអោយមនុស្សមានភាពល្អបំផុត ក្នុងរឿងអាក្រក់បំផុតនឹងត្រូវប្រើ។"
+    },
+    {
+     "src": "Evidently the earnestness of this declaration had an effect.",
+     "ref": "ការ កាប់ នេះ ពិត ដូច ចំនួន គាត់ អះអាង។",
+     "hyp": "ការពិត របស់ លោក បានអះអាង ថា នឹង មាន ការ ប្រព្រឹត្តិ របស់ លោក នេះ ។"
+    },
+    {
+     "src": "Father, as I look towards my dreams of what could be, give me the courage to respond to what you've put on my heart.",
+     "ref": "ម្ចាស់បទ ដើម្បីអ្វីទៅអូន ៖",
+     "hyp": "ខ្ញុំ សុំ ប្រាប់អោយ អ្នក រាល់ គ្នា ដឹងច្បាស់ ថា, តើ អ្នក រាល់ គ្នា អាច ធ្វើ ការ ដោយ នូវសេចក្ដីស្រឡាញ់ របស់ ខ្ញុំ បាន ទេ?"
+    },
+    {
+     "src": "For better maneuverability, the F-150's turning circle is tighter than the Titan's:",
+     "ref": "Ford F-150 អគ្គិសនី អាច ខ្លាំង ជាង រថយន្ត របស់ Tesla",
+     "hyp": "សម្រាប់ការពិតប្រាកដណាស់ដ៏ល្អបំផុតបំផុតរបស់ក្រុមហ៊ុន Shia គឺត្រូវបានគេលក់។"
+    }
+   ]
+  },
+  "xlmr-acd": {
+   "condition": "xlmr-acd",
+   "target_tokenizer": {
+    "tokenizer": "xlm-roberta-base sentencepiece unigram",
+    "native_pieces": 250000,
+    "encoder": "acd",
+    "illegal_pieces_in_inventory": 141,
+    "condition": "xlmr-acd",
+    "masked_generation": false
+   },
+   "vocab_size": 250001,
+   "params_total": 125050752,
+   "params_embedding": 108288384,
+   "params_non_embedding": 16762368,
+   "legality_masked_pieces": null,
+   "epochs_run": 4,
+   "best_epoch": 4,
+   "dev_chrF": 0.15519002587297293,
+   "train_seconds": 3971.3,
+   "generate_seconds": 18.5,
+   "eval_pairs": 2000,
+   "target_piece_IFR": {
+    "khmer_pieces": 34544,
+    "IFR": 0.09020379805465494,
+    "breakdown": {
+     "ORPHAN_MARK_LEAD": 2146,
+     "DANGLING_COENG": 837,
+     "ORPHAN_COENG_LEAD": 250
+    },
+    "ci": {
+     "lo": 0.08668505114017723,
+     "hi": 0.09363764377630894,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    }
+   },
+   "output": {
+    "chrF": {
+     "score": 0.15717264727355665,
+     "per_n": [
+      {
+       "n": 1,
+       "precision": 0.4858946568991978,
+       "recall": 0.5451559934318555,
+       "f": 0.5321748292223073
+      },
+      {
+       "n": 2,
+       "precision": 0.17404305258588815,
+       "recall": 0.19565354899923193,
+       "f": 0.1909125216465103
+      },
+      {
+       "n": 3,
+       "precision": 0.08667875757724294,
+       "recall": 0.09763953434868633,
+       "f": 0.09523108572413323
+      },
+      {
+       "n": 4,
+       "precision": 0.05175821802900188,
+       "recall": 0.05842591290488914,
+       "f": 0.056958392588828406
+      },
+      {
+       "n": 5,
+       "precision": 0.03596946100704356,
+       "recall": 0.04069173076004395,
+       "f": 0.039650620221723214
+      },
+      {
+       "n": 6,
+       "precision": 0.025454014397883272,
+       "recall": 0.02886085813081381,
+       "f": 0.028108434237837387
+      }
+     ],
+     "n_max": 6,
+     "beta": 2.0,
+     "ci": {
+      "lo": 0.15325978056338688,
+      "hi": 0.1612895415327073,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "atom_bleu": {
+     "bleu": 0.05853798687555429,
+     "precisions": [
+      0.25435858169395686,
+      0.07898410001213739,
+      0.03307673050444361,
+      0.017670241633285955
+     ],
+     "brevity_penalty": 1.0,
+     "hyp_atoms": 67912,
+     "ref_atoms": 62606,
+     "ci": {
+      "lo": 0.05435674446022168,
+      "hi": 0.06316915653856721,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "legality": {
+     "sentences": 2000,
+     "words": 22659,
+     "violation_rate": 0.0015,
+     "orphan_rate": 0.0005,
+     "violations_per_1k_words": 0.13239772275916853,
+     "breakdown": {
+      "DANGLING_COENG": 2,
+      "ORPHAN_MARK_LEAD": 1
+     },
+     "violation_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.109375,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     },
+     "orphan_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.046875,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "emitted_piece_IFR": 0.05805410219303128,
+    "emitted_piece_IFR_ci": {
+     "lo": 0.05447024171683685,
+     "hi": 0.06182916559519767,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    },
+    "emitted_khmer_pieces": 35932,
+    "tokens_per_output": 25.072,
+    "atoms_per_output": 33.956
+   },
+   "examples": [
+    {
+     "src": "Don't set yourself up to be followed.",
+     "ref": "កុំឲ្យស្ពឹកទាល់តែចេញ មុខ មក",
+     "hyp": "កុំ អោយ នរណា ម្នាក់ ដើរ តាម ខ្លួនឯង"
+    },
+    {
+     "src": "Elfie Hayes has mentioned that he/she is tired of being branded as a fraudster by the perpetrator!",
+     "ref": "លោក ផៃ ស៊ីផាន ថា ទាល់តែ ប្រើពាក្យ ជេរ ម្រ៉ាយ បាញ់ កាប់ចាក់ ដូច ជនពាល ទើប ថ្លៃថ្នូរ !",
+     "hyp": "តា អ៊ំ អ៊ិត សេដ្ឋា ក៏បាន អះអាងថា ពិតជា ម្ចាស់ កាន់តែ មាន លក្ខណៈ ខុសគ្នា ៗ"
+    },
+    {
+     "src": "Else the idea of making people stakeholders in the nation's progress will remain a pipe dream.",
+     "ref": "ការ ធានា សុវត្ថិភាព របស់ ប្រជាជន យើង នឹង នៅ តែ ជា គន្លឹះ របស់ អាស៊ាន។",
+     "hyp": "លទ្ធផលនេះត្រូវបានប្រើដោយសារតែមួយគត់ ដែលត្រូវធ្វើនៅជាមួយនឹងមនុស្សមានតែមួយគត់ ដែលជាកន្លែងដែលត្រូវជាកន្លែងដែលត្រូវទិញ។"
+    },
+    {
+     "src": "Evidently the earnestness of this declaration had an effect.",
+     "ref": "ការ កាប់ នេះ ពិត ដូច ចំនួន គាត់ អះអាង។",
+     "hyp": "ព្រះអង្គ បាន ប្រទាន ជ័យជំនះ ដោយ អំពើ បាប របស់ ទូលអង្វរ"
+    },
+    {
+     "src": "Father, as I look towards my dreams of what could be, give me the courage to respond to what you've put on my heart.",
+     "ref": "ម្ចាស់បទ ដើម្បីអ្វីទៅអូន ៖",
+     "hyp": "ឱ ព្រះបិតា អើយ ខ្ញុំ សូម ជំរាប បង ប្អូន អោយ យល់ គំរោងការ របស់ ខ្ញុំ ផង ដើម្បី អោយ បង ប្អូន បាន បរិសុទ្ធ របស់ ខ្ញុំ បាន បរិភោគ ផ្លែ ឈើ ឆ្ងាយ ពី បង ប្អូន។"
+    },
+    {
+     "src": "For better maneuverability, the F-150's turning circle is tighter than the Titan's:",
+     "ref": "Ford F-150 អគ្គិសនី អាច ខ្លាំង ជាង រថយន្ត របស់ Tesla",
+     "hyp": "សម្រាប់ការពិតនៃកំលាំងរបស់ A2 គឺត្រូវបានគេមើលទៅដោយលោក Peter R."
+    }
+   ]
+  },
+  "xlmr-acd-mask": {
+   "condition": "xlmr-acd-mask",
+   "target_tokenizer": {
+    "tokenizer": "xlm-roberta-base sentencepiece unigram",
+    "native_pieces": 250000,
+    "encoder": "acd",
+    "illegal_pieces_in_inventory": 141,
+    "condition": "xlmr-acd-mask",
+    "masked_generation": true
+   },
+   "vocab_size": 250001,
+   "params_total": 125050752,
+   "params_embedding": 108288384,
+   "params_non_embedding": 16762368,
+   "legality_masked_pieces": 141,
+   "epochs_run": 4,
+   "best_epoch": 4,
+   "dev_chrF": 0.15153053385087792,
+   "train_seconds": 3960.6,
+   "generate_seconds": 23.8,
+   "eval_pairs": 2000,
+   "target_piece_IFR": {
+    "khmer_pieces": 34544,
+    "IFR": 0.09020379805465494,
+    "breakdown": {
+     "ORPHAN_MARK_LEAD": 2146,
+     "DANGLING_COENG": 837,
+     "ORPHAN_COENG_LEAD": 250
+    },
+    "ci": {
+     "lo": 0.08668505114017723,
+     "hi": 0.09363764377630894,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    }
+   },
+   "output": {
+    "chrF": {
+     "score": 0.15146401616524482,
+     "per_n": [
+      {
+       "n": 1,
+       "precision": 0.45666815664467053,
+       "recall": 0.5350108729419074,
+       "f": 0.5172632767702218
+      },
+      {
+       "n": 2,
+       "precision": 0.16191641088366296,
+       "recall": 0.1901956354764379,
+       "f": 0.18377621351848325
+      },
+      {
+       "n": 3,
+       "precision": 0.08005906573015711,
+       "recall": 0.09429899231583307,
+       "f": 0.09105967621251464
+      },
+      {
+       "n": 4,
+       "precision": 0.04722484582476804,
+       "recall": 0.05578212159564993,
+       "f": 0.0538312467316743
+      },
+      {
+       "n": 5,
+       "precision": 0.032453444952537644,
+       "recall": 0.038446472077580854,
+       "f": 0.03707710083607757
+      },
+      {
+       "n": 6,
+       "precision": 0.022509303736249323,
+       "recall": 0.026747187454341792,
+       "f": 0.025776582922497532
+      }
+     ],
+     "n_max": 6,
+     "beta": 2.0,
+     "ci": {
+      "lo": 0.14769954776147076,
+      "hi": 0.1552467233431913,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "atom_bleu": {
+     "bleu": 0.05186162515883423,
+     "precisions": [
+      0.2352981512973833,
+      0.0705764566529415,
+      0.028861222357652795,
+      0.015093550122541695
+     ],
+     "brevity_penalty": 1.0,
+     "hyp_atoms": 72916,
+     "ref_atoms": 62606,
+     "ci": {
+      "lo": 0.04826732482454832,
+      "hi": 0.055187799146741434,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "legality": {
+     "sentences": 2000,
+     "words": 23688,
+     "violation_rate": 0.0,
+     "orphan_rate": 0.0,
+     "violations_per_1k_words": 0.0,
+     "breakdown": {},
+     "violation_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.0,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     },
+     "orphan_rate_ci": {
+      "lo": 0.0,
+      "hi": 0.0,
+      "resamples": 2000,
+      "seed": 20261029,
+      "level": 0.95
+     }
+    },
+    "emitted_piece_IFR": 0.0,
+    "emitted_piece_IFR_ci": {
+     "lo": 0.0,
+     "hi": 0.0,
+     "resamples": 2000,
+     "seed": 20261029,
+     "level": 0.95
+    },
+    "emitted_khmer_pieces": 38189,
+    "tokens_per_output": 27.4465,
+    "atoms_per_output": 36.458
+   },
+   "examples": [
+    {
+     "src": "Don't set yourself up to be followed.",
+     "ref": "កុំឲ្យស្ពឹកទាល់តែចេញ មុខ មក",
+     "hyp": "កុំ អោយ ឯង ហ៊ាន សួរ ឯង ឡើយ"
+    },
+    {
+     "src": "Elfie Hayes has mentioned that he/she is tired of being branded as a fraudster by the perpetrator!",
+     "ref": "លោក ផៃ ស៊ីផាន ថា ទាល់តែ ប្រើពាក្យ ជេរ ម្រ៉ាយ បាញ់ កាប់ចាក់ ដូច ជនពាល ទើប ថ្លៃថ្នូរ !",
+     "hyp": "ហាក់ដូចជា អ៊ីចឹង អត់ មាន អី ទេ អត់ ទាន់ មាន លុយ ហ្នឹង អត់ ទាន់ អី ទេ អត់ ទាន់ មាន អី អត់ អី អី អត់ អី អី អត់ អី ទេ!"
+    },
+    {
+     "src": "Else the idea of making people stakeholders in the nation's progress will remain a pipe dream.",
+     "ref": "ការ ធានា សុវត្ថិភាព របស់ ប្រជាជន យើង នឹង នៅ តែ ជា គន្លឹះ របស់ អាស៊ាន។",
+     "hyp": "អ៊ីចឹង ហើយ បង ប្អូន ចេះ តែ ចេះ តែ មាន ជំនង់ ចាំ មើល ចំណុច ហ្នឹង បង ប្អូន ហ្នឹង។"
+    },
+    {
+     "src": "Evidently the earnestness of this declaration had an effect.",
+     "ref": "ការ កាប់ នេះ ពិត ដូច ចំនួន គាត់ អះអាង។",
+     "hyp": "តា តា តា តា តា តា តា តា តា តា តា តា តា តា តា តា ហ្នឹង អត់ ទាន់ ហ្នឹង ទេ\"។"
+    },
+    {
+     "src": "Father, as I look towards my dreams of what could be, give me the courage to respond to what you've put on my heart.",
+     "ref": "ម្ចាស់បទ ដើម្បីអ្វីទៅអូន ៖",
+     "hyp": "១៧ ទូលបង្គល បង្គល បង្គល បង្គង់ ទូល បង្គល បង្គល សូម ឲ្យ ទ្រង់ ធ្វើ តាម សេចក្ដី ដែល ទូល បង្គក បង្គង់ បាន សម្រេច"
+    },
+    {
+     "src": "For better maneuverability, the F-150's turning circle is tighter than the Titan's:",
+     "ref": "Ford F-150 អគ្គិសនី អាច ខ្លាំង ជាង រថយន្ត របស់ Tesla",
+     "hyp": "សម្រាប់ការពិត, ប្រាកដ, ប្រាកដ, លើសពីការប្រញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញញ"
+    }
+   ]
+  }
+ },
+ "fingerprint": {
+  "vocab_size": 32000,
+  "train_pairs": 80000,
+  "dev_pairs": 2000,
+  "test_pairs": 2000,
+  "tokenizer_pairs": 100000,
+  "epochs": 4,
+  "dim": 384,
+  "layers": 4,
+  "heads": 6,
+  "ctx": 256,
+  "max_src": 128,
+  "max_tgt": 192,
+  "batch": 64,
+  "gen_batch": 64,
+  "gen_length_factor": 1.5,
+  "lr": 0.0005,
+  "dropout": 0.1,
+  "seed": 20261028,
+  "bootstrap": 2000,
+  "bootstrap_seed": 20261029,
+  "fp16": true
+ }
+}

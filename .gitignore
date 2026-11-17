@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+~$*
+
+# models/ is committed: it holds only the tokenizers THIS project trains
+# (scripts/02_train_tokenizers.py, scripts/11_translation.py), which the paper
+# releases. Downloaded reference weights live outside it, in _models/.
+_models/
+
+# raw downloads, not redistributed
+data/kmwiki-*.xml.bz2
+data/_multiscript_raw/
+data/dumps/
+data/en-km.*
+data/nllb/
+data/articles_rebuilt.jsonl
+
+# per-run console logs and encode caches
+results/_log_*.txt
+enc_cache/
+
+# local staging copy of the upload set; the published repository root is code/
+code/
+
+# the manuscript is not redistributed; scripts/08_manuscript.py rebuilds it here
+paper/

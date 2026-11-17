@@ -1,0 +1,4822 @@
+{
+ "words": [
+  {
+   "text": "ចន្លោះ",
+   "codepoints": [
+    "U+1785",
+    "U+1793",
+    "U+17D2",
+    "U+179B",
+    "U+17C4",
+    "U+17C7"
+   ],
+   "atoms_grapheme": [
+    {
+     "text": "ច",
+     "codepoints": [
+      "U+1785"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ន្លោះ",
+     "codepoints": [
+      "U+1793",
+      "U+17D2",
+      "U+179B",
+      "U+17C4",
+      "U+17C7"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_grapheme": [
+    {
+     "text": "ច",
+     "codepoints": [
+      "U+1785"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ន្លោះ",
+     "codepoints": [
+      "U+1793",
+      "U+17D2",
+      "U+179B",
+      "U+17C4",
+      "U+17C7"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "atoms_syllable": [
+    {
+     "text": "ច",
+     "codepoints": [
+      "U+1785"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ន្លោះ",
+     "codepoints": [
+      "U+1793",
+      "U+17D2",
+      "U+179B",
+      "U+17C4",
+      "U+17C7"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_syllable": [
+    {
+     "text": "ច",
+     "codepoints": [
+      "U+1785"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ន្លោះ",
+     "codepoints": [
+      "U+1793",
+      "U+17D2",
+      "U+179B",
+      "U+17C4",
+      "U+17C7"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁ច",
+      "ន",
+      "្ល",
+      "ោះ"
+     ],
+     "illegal": [
+      {
+       "text": "្ល",
+       "codepoints": [
+        "U+17D2",
+        "U+179B"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_COENG_LEAD"
+       ]
+      },
+      {
+       "text": "ោះ",
+       "codepoints": [
+        "U+17C4",
+        "U+17C7"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 4
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ច",
+      "ន",
+      "្ល",
+      "ោះ"
+     ],
+     "illegal": [
+      {
+       "text": "្ល",
+       "codepoints": [
+        "U+17D2",
+        "U+179B"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_COENG_LEAD"
+       ]
+      },
+      {
+       "text": "ោះ",
+       "codepoints": [
+        "U+17C4",
+        "U+17C7"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 4
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "▁ច",
+      "ន",
+      "្ល",
+      "ោះ"
+     ],
+     "illegal": [
+      {
+       "text": "្ល",
+       "codepoints": [
+        "U+17D2",
+        "U+179B"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_COENG_LEAD"
+       ]
+      },
+      {
+       "text": "ោះ",
+       "codepoints": [
+        "U+17C4",
+        "U+17C7"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 4
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ចន្លោះ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ចន្លោះ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    }
+   }
+  },
+  {
+   "text": "អក្សរ",
+   "codepoints": [
+    "U+17A2",
+    "U+1780",
+    "U+17D2",
+    "U+179F",
+    "U+179A"
+   ],
+   "atoms_grapheme": [
+    {
+     "text": "អ",
+     "codepoints": [
+      "U+17A2"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ក្ស",
+     "codepoints": [
+      "U+1780",
+      "U+17D2",
+      "U+179F"
+     ],
+     "length": 3,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "រ",
+     "codepoints": [
+      "U+179A"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_grapheme": [
+    {
+     "text": "អ",
+     "codepoints": [
+      "U+17A2"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ក្ស",
+     "codepoints": [
+      "U+1780",
+      "U+17D2",
+      "U+179F"
+     ],
+     "length": 3,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "រ",
+     "codepoints": [
+      "U+179A"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "atoms_syllable": [
+    {
+     "text": "អ",
+     "codepoints": [
+      "U+17A2"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ក្សរ",
+     "codepoints": [
+      "U+1780",
+      "U+17D2",
+      "U+179F",
+      "U+179A"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_syllable": [
+    {
+     "text": "អ",
+     "codepoints": [
+      "U+17A2"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ក្សរ",
+     "codepoints": [
+      "U+1780",
+      "U+17D2",
+      "U+179F",
+      "U+179A"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁",
+      "អក្សរ"
+     ],
+     "illegal": [],
+     "n_tokens": 2
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "អក្សរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "អក្សរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁អក្សរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁អក្សរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    }
+   }
+  },
+  {
+   "text": "ខ្មែរ",
+   "codepoints": [
+    "U+1781",
+    "U+17D2",
+    "U+1798",
+    "U+17C2",
+    "U+179A"
+   ],
+   "atoms_grapheme": [
+    {
+     "text": "ខ្មែ",
+     "codepoints": [
+      "U+1781",
+      "U+17D2",
+      "U+1798",
+      "U+17C2"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "រ",
+     "codepoints": [
+      "U+179A"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_grapheme": [
+    {
+     "text": "ខ្មែ",
+     "codepoints": [
+      "U+1781",
+      "U+17D2",
+      "U+1798",
+      "U+17C2"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "រ",
+     "codepoints": [
+      "U+179A"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "atoms_syllable": [
+    {
+     "text": "ខ្មែរ",
+     "codepoints": [
+      "U+1781",
+      "U+17D2",
+      "U+1798",
+      "U+17C2",
+      "U+179A"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_syllable": [
+    {
+     "text": "ខ្មែរ",
+     "codepoints": [
+      "U+1781",
+      "U+17D2",
+      "U+1798",
+      "U+17C2",
+      "U+179A"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁ខ្មែរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ខ្មែរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "▁ខ្មែរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ខ្មែរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ខ្មែរ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    }
+   }
+  },
+  {
+   "text": "ស្ដីការ",
+   "codepoints": [
+    "U+179F",
+    "U+17D2",
+    "U+178A",
+    "U+17B8",
+    "U+1780",
+    "U+17B6",
+    "U+179A"
+   ],
+   "atoms_grapheme": [
+    {
+     "text": "ស្ដី",
+     "codepoints": [
+      "U+179F",
+      "U+17D2",
+      "U+178A",
+      "U+17B8"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "កា",
+     "codepoints": [
+      "U+1780",
+      "U+17B6"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "រ",
+     "codepoints": [
+      "U+179A"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_grapheme": [
+    {
+     "text": "ស្ដី",
+     "codepoints": [
+      "U+179F",
+      "U+17D2",
+      "U+178A",
+      "U+17B8"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "កា",
+     "codepoints": [
+      "U+1780",
+      "U+17B6"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "រ",
+     "codepoints": [
+      "U+179A"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "atoms_syllable": [
+    {
+     "text": "ស្ដី",
+     "codepoints": [
+      "U+179F",
+      "U+17D2",
+      "U+178A",
+      "U+17B8"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ការ",
+     "codepoints": [
+      "U+1780",
+      "U+17B6",
+      "U+179A"
+     ],
+     "length": 3,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_syllable": [
+    {
+     "text": "ស្ដី",
+     "codepoints": [
+      "U+179F",
+      "U+17D2",
+      "U+178A",
+      "U+17B8"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ការ",
+     "codepoints": [
+      "U+1780",
+      "U+17B6",
+      "U+179A"
+     ],
+     "length": 3,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁ស្",
+      "ដី",
+      "ការ"
+     ],
+     "illegal": [
+      {
+       "text": "ស្",
+       "codepoints": [
+        "U+179F",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      }
+     ],
+     "n_tokens": 3
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ស្",
+      "ដី",
+      "ការ"
+     ],
+     "illegal": [
+      {
+       "text": "ស្",
+       "codepoints": [
+        "U+179F",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      }
+     ],
+     "n_tokens": 3
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "▁ស្",
+      "ដី",
+      "ការ"
+     ],
+     "illegal": [
+      {
+       "text": "ស្",
+       "codepoints": [
+        "U+179F",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      }
+     ],
+     "n_tokens": 3
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ស្ដី",
+      "ការ"
+     ],
+     "illegal": [],
+     "n_tokens": 2
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ស្ដី",
+      "ការ"
+     ],
+     "illegal": [],
+     "n_tokens": 2
+    }
+   }
+  },
+  {
+   "text": "ប្រវត្តិសាស្ត្រ",
+   "codepoints": [
+    "U+1794",
+    "U+17D2",
+    "U+179A",
+    "U+179C",
+    "U+178F",
+    "U+17D2",
+    "U+178F",
+    "U+17B7",
+    "U+179F",
+    "U+17B6",
+    "U+179F",
+    "U+17D2",
+    "U+178F",
+    "U+17D2",
+    "U+179A"
+   ],
+   "atoms_grapheme": [
+    {
+     "text": "ប្រ",
+     "codepoints": [
+      "U+1794",
+      "U+17D2",
+      "U+179A"
+     ],
+     "length": 3,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "វ",
+     "codepoints": [
+      "U+179C"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ត្តិ",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+178F",
+      "U+17B7"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "សា",
+     "codepoints": [
+      "U+179F",
+      "U+17B6"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ស្ត្រ",
+     "codepoints": [
+      "U+179F",
+      "U+17D2",
+      "U+178F",
+      "U+17D2",
+      "U+179A"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_grapheme": [
+    {
+     "text": "ប្រ",
+     "codepoints": [
+      "U+1794",
+      "U+17D2",
+      "U+179A"
+     ],
+     "length": 3,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "វ",
+     "codepoints": [
+      "U+179C"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ត្តិ",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+178F",
+      "U+17B7"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "សា",
+     "codepoints": [
+      "U+179F",
+      "U+17B6"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ស្ត្រ",
+     "codepoints": [
+      "U+179F",
+      "U+17D2",
+      "U+178F",
+      "U+17D2",
+      "U+179A"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "atoms_syllable": [
+    {
+     "text": "ប្រវ",
+     "codepoints": [
+      "U+1794",
+      "U+17D2",
+      "U+179A",
+      "U+179C"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ត្តិ",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+178F",
+      "U+17B7"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "សា",
+     "codepoints": [
+      "U+179F",
+      "U+17B6"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ស្ត្រ",
+     "codepoints": [
+      "U+179F",
+      "U+17D2",
+      "U+178F",
+      "U+17D2",
+      "U+179A"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_syllable": [
+    {
+     "text": "ប្រវ",
+     "codepoints": [
+      "U+1794",
+      "U+17D2",
+      "U+179A",
+      "U+179C"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ត្តិ",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+178F",
+      "U+17B7"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "សា",
+     "codepoints": [
+      "U+179F",
+      "U+17B6"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ស្ត្រ",
+     "codepoints": [
+      "U+179F",
+      "U+17D2",
+      "U+178F",
+      "U+17D2",
+      "U+179A"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁ប្រវត្តិ",
+      "សាស្ត្រ"
+     ],
+     "illegal": [],
+     "n_tokens": 2
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ប្រវត្តិ",
+      "សាស្ត្រ"
+     ],
+     "illegal": [],
+     "n_tokens": 2
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "▁ប្រវត្តិ",
+      "សាស្ត្រ"
+     ],
+     "illegal": [],
+     "n_tokens": 2
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ប្រវត្តិសាស្ត្រ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ប្រវត្តិសាស្ត្រ"
+     ],
+     "illegal": [],
+     "n_tokens": 1
+    }
+   }
+  },
+  {
+   "text": "ឧត្តមគតិ",
+   "codepoints": [
+    "U+17A7",
+    "U+178F",
+    "U+17D2",
+    "U+178F",
+    "U+1798",
+    "U+1782",
+    "U+178F",
+    "U+17B7"
+   ],
+   "atoms_grapheme": [
+    {
+     "text": "ឧ",
+     "codepoints": [
+      "U+17A7"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ត្ត",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+178F"
+     ],
+     "length": 3,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ម",
+     "codepoints": [
+      "U+1798"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "គ",
+     "codepoints": [
+      "U+1782"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "តិ",
+     "codepoints": [
+      "U+178F",
+      "U+17B7"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_grapheme": [
+    {
+     "text": "ឧ",
+     "codepoints": [
+      "U+17A7"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ត្ត",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+178F"
+     ],
+     "length": 3,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ម",
+     "codepoints": [
+      "U+1798"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "គ",
+     "codepoints": [
+      "U+1782"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "តិ",
+     "codepoints": [
+      "U+178F",
+      "U+17B7"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "atoms_syllable": [
+    {
+     "text": "ឧ",
+     "codepoints": [
+      "U+17A7"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ត្តមគ",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+178F",
+      "U+1798",
+      "U+1782"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "តិ",
+     "codepoints": [
+      "U+178F",
+      "U+17B7"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired_syllable": [
+    {
+     "text": "ឧ",
+     "codepoints": [
+      "U+17A7"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ត្តមគ",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+178F",
+      "U+1798",
+      "U+1782"
+     ],
+     "length": 5,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "តិ",
+     "codepoints": [
+      "U+178F",
+      "U+17B7"
+     ],
+     "length": 2,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁",
+      "ឧត្តម",
+      "គ",
+      "តិ"
+     ],
+     "illegal": [],
+     "n_tokens": 4
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ឧត្តម",
+      "គ",
+      "តិ"
+     ],
+     "illegal": [],
+     "n_tokens": 3
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "ឧត្តម",
+      "គ",
+      "តិ"
+     ],
+     "illegal": [],
+     "n_tokens": 3
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ឧត្តម",
+      "គតិ"
+     ],
+     "illegal": [],
+     "n_tokens": 2
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ឧត្តម",
+      "គតិ"
+     ],
+     "illegal": [],
+     "n_tokens": 2
+    }
+   }
+  }
+ ],
+ "raw_typos": [
+  {
+   "raw": "ខែ្មរ",
+   "raw_codepoints": [
+    "U+1781",
+    "U+17C2",
+    "U+17D2",
+    "U+1798",
+    "U+179A"
+   ],
+   "uax29_grapheme_clusters": [
+    {
+     "text": "ខែ្",
+     "codepoints": [
+      "U+1781",
+      "U+17C2",
+      "U+17D2"
+     ],
+     "length": 3,
+     "legal": false,
+     "violations": [
+      "DANGLING_COENG"
+     ]
+    },
+    {
+     "text": "ម",
+     "codepoints": [
+      "U+1798"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "រ",
+     "codepoints": [
+      "U+179A"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired": "ខ្មែរ",
+   "repairs_applied": 1,
+   "repaired_atoms": [
+    {
+     "text": "ខ្មែ",
+     "codepoints": [
+      "U+1781",
+      "U+17D2",
+      "U+1798",
+      "U+17C2"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "រ",
+     "codepoints": [
+      "U+179A"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "uax29_dangling_coeng": 1,
+   "repaired_dangling_coeng": 0
+  },
+  {
+   "raw": "ផៃ្ទ",
+   "raw_codepoints": [
+    "U+1795",
+    "U+17C3",
+    "U+17D2",
+    "U+1791"
+   ],
+   "uax29_grapheme_clusters": [
+    {
+     "text": "ផៃ្",
+     "codepoints": [
+      "U+1795",
+      "U+17C3",
+      "U+17D2"
+     ],
+     "length": 3,
+     "legal": false,
+     "violations": [
+      "DANGLING_COENG"
+     ]
+    },
+    {
+     "text": "ទ",
+     "codepoints": [
+      "U+1791"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired": "ផ្ទៃ",
+   "repairs_applied": 1,
+   "repaired_atoms": [
+    {
+     "text": "ផ្ទៃ",
+     "codepoints": [
+      "U+1795",
+      "U+17D2",
+      "U+1791",
+      "U+17C3"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "uax29_dangling_coeng": 1,
+   "repaired_dangling_coeng": 0
+  },
+  {
+   "raw": "ឆ្នាំ្កក្រោយមក",
+   "raw_codepoints": [
+    "U+1786",
+    "U+17D2",
+    "U+1793",
+    "U+17B6",
+    "U+17C6",
+    "U+17D2",
+    "U+1780",
+    "U+1780",
+    "U+17D2",
+    "U+179A",
+    "U+17C4",
+    "U+1799",
+    "U+1798",
+    "U+1780"
+   ],
+   "uax29_grapheme_clusters": [
+    {
+     "text": "ឆ្នាំ្",
+     "codepoints": [
+      "U+1786",
+      "U+17D2",
+      "U+1793",
+      "U+17B6",
+      "U+17C6",
+      "U+17D2"
+     ],
+     "length": 6,
+     "legal": false,
+     "violations": [
+      "DANGLING_COENG"
+     ]
+    },
+    {
+     "text": "ក",
+     "codepoints": [
+      "U+1780"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ក្រោ",
+     "codepoints": [
+      "U+1780",
+      "U+17D2",
+      "U+179A",
+      "U+17C4"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "យ",
+     "codepoints": [
+      "U+1799"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ម",
+     "codepoints": [
+      "U+1798"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ក",
+     "codepoints": [
+      "U+1780"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "repaired": "ឆ្នាំ្កក្រោយមក",
+   "repairs_applied": 0,
+   "repaired_atoms": [
+    {
+     "text": "ឆ្នាំ្ក",
+     "codepoints": [
+      "U+1786",
+      "U+17D2",
+      "U+1793",
+      "U+17B6",
+      "U+17C6",
+      "U+17D2",
+      "U+1780"
+     ],
+     "length": 7,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ក្រោ",
+     "codepoints": [
+      "U+1780",
+      "U+17D2",
+      "U+179A",
+      "U+17C4"
+     ],
+     "length": 4,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "យ",
+     "codepoints": [
+      "U+1799"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ម",
+     "codepoints": [
+      "U+1798"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    },
+    {
+     "text": "ក",
+     "codepoints": [
+      "U+1780"
+     ],
+     "length": 1,
+     "legal": true,
+     "violations": []
+    }
+   ],
+   "uax29_dangling_coeng": 1,
+   "repaired_dangling_coeng": 0
+  }
+ ],
+ "sentences": [
+  {
+   "sentence": "ភាសាវិទ្យា គឺ ជាការសិក្សា អំពី ភាសា តាមបែប វិទ្យា សាស្ត្រអំពីភាសា។",
+   "grapheme_atoms": [
+    "ភា",
+    "សា",
+    "វិ",
+    "ទ្យា",
+    " ",
+    "គឺ",
+    " ",
+    "ជា",
+    "កា",
+    "រ",
+    "សិ",
+    "ក្សា",
+    " ",
+    "អំ",
+    "ពី",
+    " ",
+    "ភា",
+    "សា",
+    " ",
+    "តា",
+    "ម",
+    "បែ",
+    "ប",
+    " ",
+    "វិ",
+    "ទ្យា",
+    " ",
+    "សា",
+    "ស្ត្រ",
+    "អំ",
+    "ពី",
+    "ភា",
+    "សា",
+    "។"
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁",
+      "ភាសា",
+      "វិទ្យា",
+      "▁គឺ",
+      "▁",
+      "ជាការ",
+      "សិក្សា",
+      "▁អំពី",
+      "▁",
+      "ភាសា",
+      "▁តាម",
+      "បែប",
+      "▁",
+      "វិទ្យា",
+      "▁",
+      "សាស្ត្រ",
+      "អំពី",
+      "ភាសា",
+      "។"
+     ],
+     "illegal": [],
+     "n_tokens": 19
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ភាសា",
+      "វិទ្យា",
+      "គឺ",
+      "ជាការ",
+      "សិក្សា",
+      "អំពី",
+      "ភាសា",
+      "តាម",
+      "បែប",
+      "វិទ្យា",
+      "សាស្ត្រ",
+      "អំពី",
+      "ភាសា",
+      "។"
+     ],
+     "illegal": [],
+     "n_tokens": 14
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "ភាសា",
+      "វិទ្យា",
+      "▁គឺ",
+      "ជាការ",
+      "សិក្សា",
+      "▁អំពី",
+      "ភាសា",
+      "▁តាម",
+      "បែប",
+      "វិទ្យា",
+      "សាស្ត្រ",
+      "អំពី",
+      "ភាសា",
+      "។"
+     ],
+     "illegal": [],
+     "n_tokens": 14
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁គឺ",
+      "▁ជាការ",
+      "សិក្សា",
+      "▁អំពី",
+      "▁ភាសា",
+      "▁តាមបែប",
+      "▁វិទ្យា",
+      "▁សាស្ត្រ",
+      "អំពី",
+      "ភាស",
+      "ា។"
+     ],
+     "illegal": [
+      {
+       "text": "ា។",
+       "codepoints": [
+        "U+17B6",
+        "U+17D4"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 13
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁គឺ",
+      "▁ជា",
+      "ការសិក្សា",
+      "▁អំពី",
+      "▁ភាសា",
+      "▁តាមបែប",
+      "▁វិទ្យា",
+      "▁សាស្ត្រ",
+      "អំពី",
+      "ភាសា",
+      "។"
+     ],
+     "illegal": [],
+     "n_tokens": 13
+    }
+   }
+  },
+  {
+   "sentence": "គេ មិនគួរ ច្រឡំ ភាសាវិទ្យា និង វេយ្យាករណ៍ ឡើយ ព្រោះ ចំពោះ ភាសាមួយ វេយ្យាករណ៍ ជាក្បួនខ្នាត មាន លក្ខណៈ ប្រពៃណី ជាង ហើយ មាន ប្រធានបទ ខ្លះ គេ សិក្សា ក្នុង ភាសាវិទ្យា តែ ពុំ មាន សេចក្ដី លម្អិត ក្នុង វេយ្យាករណ៍ ប្រពៃណី ឡើយ។",
+   "grapheme_atoms": [
+    "គេ",
+    " ",
+    "មិ",
+    "ន",
+    "គួ",
+    "រ",
+    " ",
+    "ច្រ",
+    "ឡំ",
+    " ",
+    "ភា",
+    "សា",
+    "វិ",
+    "ទ្យា",
+    " ",
+    "និ",
+    "ង",
+    " ",
+    "វេ",
+    "យ្យា",
+    "ក",
+    "រ",
+    "ណ៍",
+    " ",
+    "ឡើ",
+    "យ",
+    " ",
+    "ព្រោះ",
+    " ",
+    "ចំ",
+    "ពោះ",
+    " ",
+    "ភា",
+    "សា",
+    "មួ",
+    "យ",
+    " ",
+    "វេ",
+    "យ្យា",
+    "ក",
+    "រ",
+    "ណ៍",
+    " ",
+    "ជា",
+    "ក្បួ",
+    "ន",
+    "ខ្នា",
+    "ត",
+    " ",
+    "មា",
+    "ន",
+    " ",
+    "ល",
+    "ក្ខ",
+    "ណៈ",
+    " ",
+    "ប្រ",
+    "ពៃ",
+    "ណី",
+    " ",
+    "ជា",
+    "ង",
+    " ",
+    "ហើ",
+    "យ",
+    " ",
+    "មា",
+    "ន",
+    " ",
+    "ប្រ",
+    "ធា",
+    "ន",
+    "ប",
+    "ទ",
+    " ",
+    "ខ្លះ",
+    " ",
+    "គេ",
+    " ",
+    "សិ",
+    "ក្សា",
+    " ",
+    "ក្នុ",
+    "ង",
+    " ",
+    "ភា",
+    "សា",
+    "វិ",
+    "ទ្យា",
+    " ",
+    "តែ",
+    " ",
+    "ពុំ",
+    " ",
+    "មា",
+    "ន",
+    " ",
+    "សេ",
+    "ច",
+    "ក្ដី",
+    " ",
+    "ល",
+    "ម្អិ",
+    "ត",
+    " ",
+    "ក្នុ",
+    "ង",
+    " ",
+    "វេ",
+    "យ្យា",
+    "ក",
+    "រ",
+    "ណ៍",
+    " ",
+    "ប្រ",
+    "ពៃ",
+    "ណី",
+    " ",
+    "ឡើ",
+    "យ",
+    "។"
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁គេ",
+      "▁មិន",
+      "គួរ",
+      "▁",
+      "ច្រ",
+      "ឡ",
+      "ំ",
+      "▁",
+      "ភាសា",
+      "វិទ្យា",
+      "▁និង",
+      "▁វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "▁",
+      "ឡើយ",
+      "▁ព្រោះ",
+      "▁ចំពោះ",
+      "▁",
+      "ភាសា",
+      "មួយ",
+      "▁វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "▁ជា",
+      "ក្",
+      "ប",
+      "ួន",
+      "ខ្",
+      "នា",
+      "ត",
+      "▁មាន",
+      "▁",
+      "លក្ខណៈ",
+      "▁",
+      "ប្រពៃណី",
+      "▁ជាង",
+      "▁ហើយ",
+      "▁មាន",
+      "▁ប្រធាន",
+      "បទ",
+      "▁",
+      "ខ្លះ",
+      "▁គេ",
+      "▁",
+      "សិក្សា",
+      "▁ក្នុង",
+      "▁",
+      "ភាសា",
+      "វិទ្យា",
+      "▁តែ",
+      "▁ព",
+      "ុំ",
+      "▁មាន",
+      "▁",
+      "សេចក្ដី",
+      "▁ល",
+      "ម្",
+      "អ",
+      "ិត",
+      "▁ក្នុង",
+      "▁វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "▁",
+      "ប្រពៃណី",
+      "▁",
+      "ឡើយ។"
+     ],
+     "illegal": [
+      {
+       "text": "ំ",
+       "codepoints": [
+        "U+17C6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ក្",
+       "codepoints": [
+        "U+1780",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ួន",
+       "codepoints": [
+        "U+17BD",
+        "U+1793"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ខ្",
+       "codepoints": [
+        "U+1781",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ុំ",
+       "codepoints": [
+        "U+17BB",
+        "U+17C6"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ម្",
+       "codepoints": [
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិត",
+       "codepoints": [
+        "U+17B7",
+        "U+178F"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 74
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "គេ",
+      "មិន",
+      "គួរ",
+      "ច្រ",
+      "ឡ",
+      "ំ",
+      "ភាសា",
+      "វិទ្យា",
+      "និង",
+      "វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "ឡើយ",
+      "ព្រោះ",
+      "ចំពោះ",
+      "ភាសា",
+      "មួយ",
+      "វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "ជា",
+      "ក្",
+      "ប",
+      "ួន",
+      "ខ្",
+      "នា",
+      "ត",
+      "មាន",
+      "លក្ខណៈ",
+      "ប្រពៃណី",
+      "ជាង",
+      "ហើយ",
+      "មាន",
+      "ប្រធាន",
+      "បទ",
+      "ខ្លះ",
+      "គេ",
+      "សិក្សា",
+      "ក្នុង",
+      "ភាសា",
+      "វិទ្យា",
+      "តែ",
+      "ព",
+      "ុំ",
+      "មាន",
+      "សេចក្ដី",
+      "ល",
+      "ម្",
+      "អ",
+      "ិត",
+      "ក្នុង",
+      "វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "ប្រពៃណី",
+      "ឡើយ។"
+     ],
+     "illegal": [
+      {
+       "text": "ំ",
+       "codepoints": [
+        "U+17C6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ក្",
+       "codepoints": [
+        "U+1780",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ួន",
+       "codepoints": [
+        "U+17BD",
+        "U+1793"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ខ្",
+       "codepoints": [
+        "U+1781",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ុំ",
+       "codepoints": [
+        "U+17BB",
+        "U+17C6"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ម្",
+       "codepoints": [
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិត",
+       "codepoints": [
+        "U+17B7",
+        "U+178F"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 62
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "▁គេ",
+      "▁មិន",
+      "គួរ",
+      "ច្រ",
+      "ឡ",
+      "ំ",
+      "ភាសា",
+      "វិទ្យា",
+      "▁និង",
+      "▁វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "ឡើយ",
+      "▁ព្រោះ",
+      "▁ចំពោះ",
+      "ភាសា",
+      "មួយ",
+      "▁វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "▁ជា",
+      "ក្",
+      "ប",
+      "ួន",
+      "ខ្",
+      "នា",
+      "ត",
+      "▁មាន",
+      "លក្ខណៈ",
+      "ប្រពៃណី",
+      "▁ជាង",
+      "▁ហើយ",
+      "▁មាន",
+      "▁ប្រធាន",
+      "បទ",
+      "ខ្លះ",
+      "▁គេ",
+      "សិក្សា",
+      "▁ក្នុង",
+      "ភាសា",
+      "វិទ្យា",
+      "▁តែ",
+      "▁ព",
+      "ុំ",
+      "▁មាន",
+      "សេចក្ដី",
+      "▁ល",
+      "ម្",
+      "អ",
+      "ិត",
+      "▁ក្នុង",
+      "▁វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "ប្រពៃណី",
+      "ឡើយ។"
+     ],
+     "illegal": [
+      {
+       "text": "ំ",
+       "codepoints": [
+        "U+17C6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ក្",
+       "codepoints": [
+        "U+1780",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ួន",
+       "codepoints": [
+        "U+17BD",
+        "U+1793"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ខ្",
+       "codepoints": [
+        "U+1781",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ុំ",
+       "codepoints": [
+        "U+17BB",
+        "U+17C6"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ម្",
+       "codepoints": [
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិត",
+       "codepoints": [
+        "U+17B7",
+        "U+178F"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 62
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁គេ",
+      "▁មិនគួរ",
+      "▁ច្រ",
+      "ឡំ",
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁និង",
+      "▁វេយ្យាករណ៍",
+      "▁ឡើយ",
+      "▁ព្រោះ",
+      "▁ចំពោះ",
+      "▁ភាស",
+      "ាមួយ",
+      "▁វេយ្យាករណ៍",
+      "▁ជាក",
+      "្បួន",
+      "ខ្នាត",
+      "▁មាន",
+      "▁លក្ខណៈ",
+      "▁ប្រពៃណី",
+      "▁ជាង",
+      "▁ហើយ",
+      "▁មាន",
+      "▁ប្រធានបទ",
+      "▁ខ្លះ",
+      "▁គេ",
+      "▁សិក្សា",
+      "▁ក្នុង",
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁តែ",
+      "▁ពុំ",
+      "▁មាន",
+      "▁សេចក្ដី",
+      "▁លម្អ",
+      "ិត",
+      "▁ក្នុង",
+      "▁វេយ្យាករណ៍",
+      "▁ប្រពៃណី",
+      "▁ឡើយ។"
+     ],
+     "illegal": [
+      {
+       "text": "ាមួយ",
+       "codepoints": [
+        "U+17B6",
+        "U+1798",
+        "U+17BD",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "្បួន",
+       "codepoints": [
+        "U+17D2",
+        "U+1794",
+        "U+17BD",
+        "U+1793"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_COENG_LEAD"
+       ]
+      },
+      {
+       "text": "ិត",
+       "codepoints": [
+        "U+17B7",
+        "U+178F"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 40
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁គេ",
+      "▁មិនគួរ",
+      "▁ច្រឡំ",
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁និង",
+      "▁វេយ្យាករណ៍",
+      "▁ឡើយ",
+      "▁ព្រោះ",
+      "▁ចំពោះ",
+      "▁ភាសា",
+      "មួយ",
+      "▁វេយ្យាករណ៍",
+      "▁ជា",
+      "ក្បួនខ្នាត",
+      "▁មាន",
+      "▁លក្ខណៈ",
+      "▁ប្រពៃណី",
+      "▁ជាង",
+      "▁ហើយ",
+      "▁មាន",
+      "▁ប្រធានបទ",
+      "▁ខ្លះ",
+      "▁គេ",
+      "▁សិក្សា",
+      "▁ក្នុង",
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁តែ",
+      "▁ពុំ",
+      "▁មាន",
+      "▁សេចក្ដី",
+      "▁ល",
+      "ម្អិត",
+      "▁ក្នុង",
+      "▁វេយ្យាករណ៍",
+      "▁ប្រពៃណី",
+      "▁ឡើយ។"
+     ],
+     "illegal": [],
+     "n_tokens": 38
+    }
+   }
+  },
+  {
+   "sentence": "ភាសាវិទ្យា សិក្សា ផ្នែក ផ្សេងៗ នៃ ភាសា មាន ដូចជា ការបញ្ចេញ សម្លេង ការ កត់ត្រា សម្លេង ន័យ របស់ ពាក្យ របៀប រៀប លំដាប់ ពាក្យឱ្យ មាន ន័យ ស្ដាប់ បាន របៀប ប្រើ ប្រាស់ ភាសា តាម បរិបទ និង លក្ខណៈជាច្រើន ទៀត។",
+   "grapheme_atoms": [
+    "ភា",
+    "សា",
+    "វិ",
+    "ទ្យា",
+    " ",
+    "សិ",
+    "ក្សា",
+    " ",
+    "ផ្នែ",
+    "ក",
+    " ",
+    "ផ្សេ",
+    "ង",
+    "ៗ",
+    " ",
+    "នៃ",
+    " ",
+    "ភា",
+    "សា",
+    " ",
+    "មា",
+    "ន",
+    " ",
+    "ដូ",
+    "ច",
+    "ជា",
+    " ",
+    "កា",
+    "រ",
+    "ប",
+    "ញ្ចេ",
+    "ញ",
+    " ",
+    "ស",
+    "ម្លេ",
+    "ង",
+    " ",
+    "កា",
+    "រ",
+    " ",
+    "ក",
+    "ត់",
+    "ត្រា",
+    " ",
+    "ស",
+    "ម្លេ",
+    "ង",
+    " ",
+    "ន័",
+    "យ",
+    " ",
+    "រ",
+    "ប",
+    "ស់",
+    " ",
+    "ពា",
+    "ក្យ",
+    " ",
+    "រ",
+    "បៀ",
+    "ប",
+    " ",
+    "រៀ",
+    "ប",
+    " ",
+    "លំ",
+    "ដា",
+    "ប់",
+    " ",
+    "ពា",
+    "ក្យ",
+    "ឱ្យ",
+    " ",
+    "មា",
+    "ន",
+    " ",
+    "ន័",
+    "យ",
+    " ",
+    "ស្ដា",
+    "ប់",
+    " ",
+    "បា",
+    "ន",
+    " ",
+    "រ",
+    "បៀ",
+    "ប",
+    " ",
+    "ប្រើ",
+    " ",
+    "ប្រា",
+    "ស់",
+    " ",
+    "ភា",
+    "សា",
+    " ",
+    "តា",
+    "ម",
+    " ",
+    "ប",
+    "រិ",
+    "ប",
+    "ទ",
+    " ",
+    "និ",
+    "ង",
+    " ",
+    "ល",
+    "ក្ខ",
+    "ណៈ",
+    "ជា",
+    "ច្រើ",
+    "ន",
+    " ",
+    "ទៀ",
+    "ត",
+    "។"
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁",
+      "ភាសា",
+      "វិទ្យា",
+      "▁",
+      "សិក្សា",
+      "▁ផ្នែក",
+      "▁",
+      "ផ្សេងៗ",
+      "▁នៃ",
+      "▁",
+      "ភាសា",
+      "▁មាន",
+      "▁",
+      "ដូចជា",
+      "▁ការ",
+      "បញ្ច",
+      "េ",
+      "ញ",
+      "▁សម្",
+      "លេង",
+      "▁ការ",
+      "▁ក",
+      "ត់",
+      "ត្រា",
+      "▁សម្",
+      "លេង",
+      "▁",
+      "ន័យ",
+      "▁របស់",
+      "▁ពាក្យ",
+      "▁របៀប",
+      "▁រ",
+      "ៀប",
+      "▁",
+      "លំដាប់",
+      "▁ពាក្យ",
+      "ឱ្យ",
+      "▁មាន",
+      "▁",
+      "ន័យ",
+      "▁",
+      "ស្ដ",
+      "ាប់",
+      "▁បាន",
+      "▁របៀប",
+      "▁ប្រើ",
+      "▁ប្រ",
+      "ាស់",
+      "▁",
+      "ភាសា",
+      "▁តាម",
+      "▁",
+      "បរិ",
+      "បទ",
+      "▁និង",
+      "▁",
+      "លក្ខណៈ",
+      "ជាច្រើន",
+      "▁ទៀត",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "េ",
+       "codepoints": [
+        "U+17C1"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "សម្",
+       "codepoints": [
+        "U+179F",
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "សម្",
+       "codepoints": [
+        "U+179F",
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ៀប",
+       "codepoints": [
+        "U+17C0",
+        "U+1794"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ាប់",
+       "codepoints": [
+        "U+17B6",
+        "U+1794",
+        "U+17CB"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ាស់",
+       "codepoints": [
+        "U+17B6",
+        "U+179F",
+        "U+17CB"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 60
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ភាសា",
+      "វិទ្យា",
+      "សិក្សា",
+      "ផ្នែក",
+      "ផ្សេងៗ",
+      "នៃ",
+      "ភាសា",
+      "មាន",
+      "ដូចជា",
+      "ការ",
+      "បញ្ច",
+      "េ",
+      "ញ",
+      "សម្",
+      "លេង",
+      "ការ",
+      "ក",
+      "ត់",
+      "ត្រា",
+      "សម្",
+      "លេង",
+      "ន័យ",
+      "របស់",
+      "ពាក្យ",
+      "របៀប",
+      "រ",
+      "ៀប",
+      "លំដាប់",
+      "ពាក្យ",
+      "ឱ្យ",
+      "មាន",
+      "ន័យ",
+      "ស្ដ",
+      "ាប់",
+      "បាន",
+      "របៀប",
+      "ប្រើ",
+      "ប្រ",
+      "ាស់",
+      "ភាសា",
+      "តាម",
+      "បរិ",
+      "បទ",
+      "និង",
+      "លក្ខណៈ",
+      "ជាច្រើន",
+      "ទៀត",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "េ",
+       "codepoints": [
+        "U+17C1"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "សម្",
+       "codepoints": [
+        "U+179F",
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "សម្",
+       "codepoints": [
+        "U+179F",
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ៀប",
+       "codepoints": [
+        "U+17C0",
+        "U+1794"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ាប់",
+       "codepoints": [
+        "U+17B6",
+        "U+1794",
+        "U+17CB"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ាស់",
+       "codepoints": [
+        "U+17B6",
+        "U+179F",
+        "U+17CB"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 48
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "ភាសា",
+      "វិទ្យា",
+      "សិក្សា",
+      "▁ផ្នែក",
+      "ផ្សេងៗ",
+      "▁នៃ",
+      "ភាសា",
+      "▁មាន",
+      "ដូចជា",
+      "▁ការ",
+      "បញ្ច",
+      "េ",
+      "ញ",
+      "▁សម្",
+      "លេង",
+      "▁ការ",
+      "▁ក",
+      "ត់",
+      "ត្រា",
+      "▁សម្",
+      "លេង",
+      "ន័យ",
+      "▁របស់",
+      "▁ពាក្យ",
+      "▁របៀប",
+      "▁រ",
+      "ៀប",
+      "លំដាប់",
+      "▁ពាក្យ",
+      "ឱ្យ",
+      "▁មាន",
+      "ន័យ",
+      "ស្ដ",
+      "ាប់",
+      "▁បាន",
+      "▁របៀប",
+      "▁ប្រើ",
+      "ប្រា",
+      "ស់",
+      "ភាសា",
+      "▁តាម",
+      "បរិ",
+      "បទ",
+      "▁និង",
+      "លក្ខណៈ",
+      "ជាច្រើន",
+      "▁ទៀត",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "េ",
+       "codepoints": [
+        "U+17C1"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "សម្",
+       "codepoints": [
+        "U+179F",
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "សម្",
+       "codepoints": [
+        "U+179F",
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ៀប",
+       "codepoints": [
+        "U+17C0",
+        "U+1794"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ាប់",
+       "codepoints": [
+        "U+17B6",
+        "U+1794",
+        "U+17CB"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 48
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁សិក្សា",
+      "▁ផ្នែក",
+      "▁ផ្សេងៗ",
+      "▁នៃ",
+      "▁ភាសា",
+      "▁មាន",
+      "▁ដូចជា",
+      "▁ការ",
+      "បញ្ចេញ",
+      "▁សម្លេង",
+      "▁ការ",
+      "▁កត់ត្រា",
+      "▁សម្លេង",
+      "▁ន័យ",
+      "▁របស់",
+      "▁ពាក្យ",
+      "▁របៀប",
+      "▁រៀប",
+      "▁លំដាប់",
+      "▁ពាក្យ",
+      "ឱ្យ",
+      "▁មាន",
+      "▁ន័យ",
+      "▁ស្ដាប់",
+      "▁បាន",
+      "▁របៀប",
+      "▁ប្រើ",
+      "▁ប្រាស់",
+      "▁ភាសា",
+      "▁តាម",
+      "▁បរិបទ",
+      "▁និង",
+      "▁លក្ខណៈ",
+      "ជាច្រើន",
+      "▁ទៀត។"
+     ],
+     "illegal": [],
+     "n_tokens": 37
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁សិក្សា",
+      "▁ផ្នែក",
+      "▁ផ្សេងៗ",
+      "▁នៃ",
+      "▁ភាសា",
+      "▁មាន",
+      "▁ដូចជា",
+      "▁ការ",
+      "បញ្ចេញ",
+      "▁សម្លេង",
+      "▁ការ",
+      "▁កត់ត្រា",
+      "▁សម្លេង",
+      "▁ន័យ",
+      "▁របស់",
+      "▁ពាក្យ",
+      "▁របៀប",
+      "▁រៀប",
+      "▁លំដាប់",
+      "▁ពាក្យ",
+      "ឱ្យ",
+      "▁មាន",
+      "▁ន័យ",
+      "▁ស្ដាប់",
+      "▁បាន",
+      "▁របៀប",
+      "▁ប្រើ",
+      "▁ប្រាស់",
+      "▁ភាសា",
+      "▁តាម",
+      "▁បរិបទ",
+      "▁និង",
+      "▁លក្ខណៈ",
+      "ជាច្រើន",
+      "▁ទៀត។"
+     ],
+     "illegal": [],
+     "n_tokens": 37
+    }
+   }
+  },
+  {
+   "sentence": "សាខារបស់ ភាសាវិទ្យា ចេះ តែ កើនឡើង ជា បន្តបន្ទាប់ តាម កាលសម័យ។",
+   "grapheme_atoms": [
+    "សា",
+    "ខា",
+    "រ",
+    "ប",
+    "ស់",
+    " ",
+    "ភា",
+    "សា",
+    "វិ",
+    "ទ្យា",
+    " ",
+    "ចេះ",
+    " ",
+    "តែ",
+    " ",
+    "កើ",
+    "ន",
+    "ឡើ",
+    "ង",
+    " ",
+    "ជា",
+    " ",
+    "ប",
+    "ន្ត",
+    "ប",
+    "ន្ទា",
+    "ប់",
+    " ",
+    "តា",
+    "ម",
+    " ",
+    "កា",
+    "ល",
+    "ស",
+    "ម័",
+    "យ",
+    "។"
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁",
+      "សាខា",
+      "របស់",
+      "▁",
+      "ភាសា",
+      "វិទ្យា",
+      "▁",
+      "ចេះ",
+      "▁តែ",
+      "▁",
+      "កើនឡើង",
+      "▁ជា",
+      "▁បន្ត",
+      "បន្ទាប់",
+      "▁តាម",
+      "▁កាល",
+      "សម័យ",
+      "។"
+     ],
+     "illegal": [],
+     "n_tokens": 18
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "សាខា",
+      "របស់",
+      "ភាសា",
+      "វិទ្យា",
+      "ចេះ",
+      "តែ",
+      "កើនឡើង",
+      "ជា",
+      "បន្ត",
+      "បន្ទាប់",
+      "តាម",
+      "កាល",
+      "សម័យ",
+      "។"
+     ],
+     "illegal": [],
+     "n_tokens": 14
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "សាខា",
+      "របស់",
+      "ភាសា",
+      "វិទ្យា",
+      "ចេះ",
+      "▁តែ",
+      "កើនឡើង",
+      "▁ជា",
+      "▁បន្ត",
+      "បន្ទាប់",
+      "▁តាម",
+      "▁កាល",
+      "សម័យ",
+      "។"
+     ],
+     "illegal": [],
+     "n_tokens": 14
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁សាខ",
+      "ារបស់",
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁ចេះ",
+      "▁តែ",
+      "▁កើនឡើង",
+      "▁ជា",
+      "▁បន្តបន្ទាប់",
+      "▁តាម",
+      "▁កាល",
+      "សម័យ",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "ារបស់",
+       "codepoints": [
+        "U+17B6",
+        "U+179A",
+        "U+1794",
+        "U+179F",
+        "U+17CB"
+       ],
+       "length": 5,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 13
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁សាខា",
+      "របស់",
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁ចេះ",
+      "▁តែ",
+      "▁កើនឡើង",
+      "▁ជា",
+      "▁បន្តបន្ទាប់",
+      "▁តាម",
+      "▁កាល",
+      "សម័យ",
+      "។"
+     ],
+     "illegal": [],
+     "n_tokens": 13
+    }
+   }
+  },
+  {
+   "sentence": "ការ រៀប រាប់ លម្អិត អំពី ភាសា ដែល មាន វ័យ ចំណាស់ គឺ ការវិភាគភាសា សំស្ក្រឹត ឈ្មោះថា អស្តធ្យយិ (Ashtadhyayi) របស់បាណិនិ (Pāṇini)។",
+   "grapheme_atoms": [
+    "កា",
+    "រ",
+    " ",
+    "រៀ",
+    "ប",
+    " ",
+    "រា",
+    "ប់",
+    " ",
+    "ល",
+    "ម្អិ",
+    "ត",
+    " ",
+    "អំ",
+    "ពី",
+    " ",
+    "ភា",
+    "សា",
+    " ",
+    "ដែ",
+    "ល",
+    " ",
+    "មា",
+    "ន",
+    " ",
+    "វ័",
+    "យ",
+    " ",
+    "ចំ",
+    "ណា",
+    "ស់",
+    " ",
+    "គឺ",
+    " ",
+    "កា",
+    "រ",
+    "វិ",
+    "ភា",
+    "គ",
+    "ភា",
+    "សា",
+    " ",
+    "សំ",
+    "ស្ក្រឹ",
+    "ត",
+    " ",
+    "ឈ្មោះ",
+    "ថា",
+    " ",
+    "អ",
+    "ស្ត",
+    "ធ្យ",
+    "យិ",
+    " ",
+    "(",
+    "A",
+    "s",
+    "h",
+    "t",
+    "a",
+    "d",
+    "h",
+    "y",
+    "a",
+    "y",
+    "i",
+    ")",
+    " ",
+    "រ",
+    "ប",
+    "ស់",
+    "បា",
+    "ណិ",
+    "និ",
+    " ",
+    "(",
+    "P",
+    "ā",
+    "ṇ",
+    "i",
+    "n",
+    "i",
+    ")",
+    "។"
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁ការ",
+      "▁រ",
+      "ៀប",
+      "▁",
+      "រាប់",
+      "▁ល",
+      "ម្",
+      "អ",
+      "ិត",
+      "▁អំពី",
+      "▁",
+      "ភាសា",
+      "▁ដែល",
+      "▁មាន",
+      "▁",
+      "វ័យ",
+      "▁ចំ",
+      "ណាស់",
+      "▁គឺ",
+      "▁ការ",
+      "វិភាគ",
+      "ភាសា",
+      "▁សំ",
+      "ស្",
+      "ក្",
+      "រឹត",
+      "▁ឈ្មោះ",
+      "ថា",
+      "▁អ",
+      "ស្ត",
+      "ធ្",
+      "យ",
+      "យ",
+      "ិ",
+      "▁(",
+      "A",
+      "sht",
+      "adhya",
+      "yi",
+      ")",
+      "▁របស់",
+      "បា",
+      "ណ",
+      "ិន",
+      "ិ",
+      "▁(",
+      "P",
+      "ā",
+      "ṇ",
+      "ini",
+      ")",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "ៀប",
+       "codepoints": [
+        "U+17C0",
+        "U+1794"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ម្",
+       "codepoints": [
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិត",
+       "codepoints": [
+        "U+17B7",
+        "U+178F"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ស្",
+       "codepoints": [
+        "U+179F",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ក្",
+       "codepoints": [
+        "U+1780",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ធ្",
+       "codepoints": [
+        "U+1792",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិ",
+       "codepoints": [
+        "U+17B7"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ិន",
+       "codepoints": [
+        "U+17B7",
+        "U+1793"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ិ",
+       "codepoints": [
+        "U+17B7"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 52
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ការ",
+      "រ",
+      "ៀប",
+      "រាប់",
+      "ល",
+      "ម្",
+      "អ",
+      "ិត",
+      "អំពី",
+      "ភាសា",
+      "ដែល",
+      "មាន",
+      "វ័យ",
+      "ចំ",
+      "ណាស់",
+      "គឺ",
+      "ការ",
+      "វិភាគ",
+      "ភាសា",
+      "សំ",
+      "ស្",
+      "ក្",
+      "រឹត",
+      "ឈ្មោះ",
+      "ថា",
+      "អ",
+      "ស្ត",
+      "ធ្",
+      "យ",
+      "យ",
+      "ិ",
+      "(",
+      "A",
+      "sht",
+      "adhya",
+      "yi",
+      ")",
+      "របស់",
+      "បា",
+      "ណ",
+      "ិន",
+      "ិ",
+      "(",
+      "P",
+      "ā",
+      "ṇ",
+      "ini",
+      ")",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "ៀប",
+       "codepoints": [
+        "U+17C0",
+        "U+1794"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ម្",
+       "codepoints": [
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិត",
+       "codepoints": [
+        "U+17B7",
+        "U+178F"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ស្",
+       "codepoints": [
+        "U+179F",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ក្",
+       "codepoints": [
+        "U+1780",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ធ្",
+       "codepoints": [
+        "U+1792",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិ",
+       "codepoints": [
+        "U+17B7"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ិន",
+       "codepoints": [
+        "U+17B7",
+        "U+1793"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ិ",
+       "codepoints": [
+        "U+17B7"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 49
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "▁ការ",
+      "▁រ",
+      "ៀប",
+      "រាប់",
+      "▁ល",
+      "ម្",
+      "អ",
+      "ិត",
+      "▁អំពី",
+      "ភាសា",
+      "▁ដែល",
+      "▁មាន",
+      "វ័យ",
+      "▁ចំ",
+      "ណាស់",
+      "▁គឺ",
+      "▁ការ",
+      "វិភាគ",
+      "ភាសា",
+      "▁សំ",
+      "ស្",
+      "ក្",
+      "រឹត",
+      "▁ឈ្មោះ",
+      "ថា",
+      "▁អ",
+      "ស្ត",
+      "ធ្",
+      "យ",
+      "យ",
+      "ិ",
+      "▁(",
+      "A",
+      "sht",
+      "adhya",
+      "yi",
+      ")",
+      "▁របស់",
+      "បា",
+      "ណ",
+      "ិ",
+      "និ",
+      "▁(",
+      "P",
+      "ā",
+      "ṇ",
+      "ini",
+      ")",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "ៀប",
+       "codepoints": [
+        "U+17C0",
+        "U+1794"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ម្",
+       "codepoints": [
+        "U+1798",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិត",
+       "codepoints": [
+        "U+17B7",
+        "U+178F"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ស្",
+       "codepoints": [
+        "U+179F",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ក្",
+       "codepoints": [
+        "U+1780",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ធ្",
+       "codepoints": [
+        "U+1792",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ិ",
+       "codepoints": [
+        "U+17B7"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ិ",
+       "codepoints": [
+        "U+17B7"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 49
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ការ",
+      "▁រៀប",
+      "▁រាប់",
+      "▁លម្អ",
+      "ិត",
+      "▁អំពី",
+      "▁ភាសា",
+      "▁ដែល",
+      "▁មាន",
+      "▁វ័យ",
+      "▁ចំណាស់",
+      "▁គឺ",
+      "▁ការវិភាគ",
+      "ភាសា",
+      "▁សំស្ក្រឹត",
+      "▁ឈ្មោះថា",
+      "▁អ",
+      "ស្ត",
+      "ធ្យ",
+      "យ",
+      "ិ",
+      "▁(A",
+      "sh",
+      "t",
+      "ad",
+      "h",
+      "y",
+      "ay",
+      "i)",
+      "▁របស់",
+      "បាណ",
+      "ិនិ",
+      "▁(P",
+      "ā",
+      "ṇ",
+      "in",
+      "i)។"
+     ],
+     "illegal": [
+      {
+       "text": "ិត",
+       "codepoints": [
+        "U+17B7",
+        "U+178F"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ិ",
+       "codepoints": [
+        "U+17B7"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ិនិ",
+       "codepoints": [
+        "U+17B7",
+        "U+1793",
+        "U+17B7"
+       ],
+       "length": 3,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 37
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ការ",
+      "▁រៀប",
+      "▁រាប់",
+      "▁ល",
+      "ម្អិត",
+      "▁អំពី",
+      "▁ភាសា",
+      "▁ដែល",
+      "▁មាន",
+      "▁វ័យ",
+      "▁ចំណាស់",
+      "▁គឺ",
+      "▁ការវិភាគ",
+      "ភាសា",
+      "▁សំស្ក្រឹត",
+      "▁ឈ្មោះថា",
+      "▁អ",
+      "ស្ត",
+      "ធ្យ",
+      "យិ",
+      "▁(A",
+      "sh",
+      "t",
+      "ad",
+      "h",
+      "y",
+      "ay",
+      "i)",
+      "▁របស់",
+      "បា",
+      "ណិ",
+      "និ",
+      "▁(P",
+      "ā",
+      "ṇ",
+      "in",
+      "i)។"
+     ],
+     "illegal": [],
+     "n_tokens": 37
+    }
+   }
+  },
+  {
+   "sentence": "ចំណែក ឯ Philology កើត មាន មុន ភាសាវិទ្យា បច្ចុប្បន្ន តែ កាលនោះ គេ សិក្សា តែ ពី វេយ្យាករណ៍ និង ការ ប្រើប្រាស់ភាសាដោយ ផ្អែក លើ សម័យ កាល ឬ ប្រវត្តិ នៃភាសាប៉ុណ្ណោះ។",
+   "grapheme_atoms": [
+    "ចំ",
+    "ណែ",
+    "ក",
+    " ",
+    "ឯ",
+    " ",
+    "P",
+    "h",
+    "i",
+    "l",
+    "o",
+    "l",
+    "o",
+    "g",
+    "y",
+    " ",
+    "កើ",
+    "ត",
+    " ",
+    "មា",
+    "ន",
+    " ",
+    "មុ",
+    "ន",
+    " ",
+    "ភា",
+    "សា",
+    "វិ",
+    "ទ្យា",
+    " ",
+    "ប",
+    "ច្ចុ",
+    "ប្ប",
+    "ន្ន",
+    " ",
+    "តែ",
+    " ",
+    "កា",
+    "ល",
+    "នោះ",
+    " ",
+    "គេ",
+    " ",
+    "សិ",
+    "ក្សា",
+    " ",
+    "តែ",
+    " ",
+    "ពី",
+    " ",
+    "វេ",
+    "យ្យា",
+    "ក",
+    "រ",
+    "ណ៍",
+    " ",
+    "និ",
+    "ង",
+    " ",
+    "កា",
+    "រ",
+    " ",
+    "ប្រើ",
+    "ប្រា",
+    "ស់",
+    "ភា",
+    "សា",
+    "ដោ",
+    "យ",
+    " ",
+    "ផ្អែ",
+    "ក",
+    " ",
+    "លើ",
+    " ",
+    "ស",
+    "ម័",
+    "យ",
+    " ",
+    "កា",
+    "ល",
+    " ",
+    "ឬ",
+    " ",
+    "ប្រ",
+    "វ",
+    "ត្តិ",
+    " ",
+    "នៃ",
+    "ភា",
+    "សា",
+    "ប៉ុ",
+    "ណ្ណោះ",
+    "។"
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁ចំណែក",
+      "▁",
+      "▁Phil",
+      "ology",
+      "▁កើត",
+      "▁មាន",
+      "▁មុន",
+      "▁",
+      "ភាសា",
+      "វិទ្យា",
+      "▁",
+      "បច្ចុប្បន្ន",
+      "▁តែ",
+      "▁កាល",
+      "នោះ",
+      "▁គេ",
+      "▁",
+      "សិក្សា",
+      "▁តែ",
+      "▁ពី",
+      "▁វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "▁និង",
+      "▁ការ",
+      "▁",
+      "ប្រើប្រាស់",
+      "ភាសា",
+      "ដោយ",
+      "▁ផ្",
+      "អ",
+      "ែក",
+      "▁លើ",
+      "▁",
+      "សម័យ",
+      "▁កាល",
+      "▁ឬ",
+      "▁ប្រវត្តិ",
+      "▁នៃ",
+      "ភាសា",
+      "ប៉ុណ្ណោះ",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ផ្",
+       "codepoints": [
+        "U+1795",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ែក",
+       "codepoints": [
+        "U+17C2",
+        "U+1780"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 44
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "ចំណែក",
+      "ឯ",
+      "Phil",
+      "ology",
+      "កើត",
+      "មាន",
+      "មុន",
+      "ភាសា",
+      "វិទ្យា",
+      "បច្ចុប្បន្ន",
+      "តែ",
+      "កាល",
+      "នោះ",
+      "គេ",
+      "សិក្សា",
+      "តែ",
+      "ពី",
+      "វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "និង",
+      "ការ",
+      "ប្រើប្រាស់",
+      "ភាសា",
+      "ដោយ",
+      "ផ្",
+      "អ",
+      "ែក",
+      "លើ",
+      "សម័យ",
+      "កាល",
+      "ឬ",
+      "ប្រវត្តិ",
+      "នៃ",
+      "ភាសា",
+      "ប៉ុណ្ណោះ",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ផ្",
+       "codepoints": [
+        "U+1795",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ែក",
+       "codepoints": [
+        "U+17C2",
+        "U+1780"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 39
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "▁ចំណែក",
+      "ឯ",
+      "▁Phil",
+      "ology",
+      "▁កើត",
+      "▁មាន",
+      "▁មុន",
+      "ភាសា",
+      "វិទ្យា",
+      "បច្ចុប្បន្ន",
+      "▁តែ",
+      "▁កាល",
+      "នោះ",
+      "▁គេ",
+      "សិក្សា",
+      "▁តែ",
+      "▁ពី",
+      "▁វ",
+      "េយ្យ",
+      "ា",
+      "ករ",
+      "ណ៍",
+      "▁និង",
+      "▁ការ",
+      "ប្រើប្រាស់",
+      "ភាសា",
+      "ដោយ",
+      "▁ផ្",
+      "អ",
+      "ែក",
+      "▁លើ",
+      "សម័យ",
+      "▁កាល",
+      "▁ឬ",
+      "▁ប្រវត្តិ",
+      "▁នៃ",
+      "ភាសា",
+      "ប៉ុណ្ណោះ",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "េយ្យ",
+       "codepoints": [
+        "U+17C1",
+        "U+1799",
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 4,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ា",
+       "codepoints": [
+        "U+17B6"
+       ],
+       "length": 1,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      },
+      {
+       "text": "ផ្",
+       "codepoints": [
+        "U+1795",
+        "U+17D2"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "DANGLING_COENG"
+       ]
+      },
+      {
+       "text": "ែក",
+       "codepoints": [
+        "U+17C2",
+        "U+1780"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 39
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁ចំណែក",
+      "▁ឯ",
+      "▁Ph",
+      "il",
+      "olog",
+      "y",
+      "▁កើត",
+      "▁មាន",
+      "▁មុន",
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁បច្ចុប្បន្ន",
+      "▁តែ",
+      "▁កាលនោះ",
+      "▁គេ",
+      "▁សិក្សា",
+      "▁តែ",
+      "▁ពី",
+      "▁វេយ្យាករណ៍",
+      "▁និង",
+      "▁ការ",
+      "▁ប្រើប្រាស់",
+      "ភាសា",
+      "ដោយ",
+      "▁ផ្អែក",
+      "▁លើ",
+      "▁សម័យ",
+      "▁កាល",
+      "▁ឬ",
+      "▁ប្រវត្តិ",
+      "▁នៃ",
+      "ភាស",
+      "ាប៉ុណ្ណោះ",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "ាប៉ុណ្ណោះ",
+       "codepoints": [
+        "U+17B6",
+        "U+1794",
+        "U+17C9",
+        "U+17BB",
+        "U+178E",
+        "U+17D2",
+        "U+178E",
+        "U+17C4",
+        "U+17C7"
+       ],
+       "length": 9,
+       "legal": false,
+       "violations": [
+        "ORPHAN_MARK_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 34
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁ចំណែក",
+      "▁ឯ",
+      "▁Ph",
+      "il",
+      "olog",
+      "y",
+      "▁កើត",
+      "▁មាន",
+      "▁មុន",
+      "▁ភាសា",
+      "វិទ្យា",
+      "▁បច្ចុប្បន្ន",
+      "▁តែ",
+      "▁កាលនោះ",
+      "▁គេ",
+      "▁សិក្សា",
+      "▁តែ",
+      "▁ពី",
+      "▁វេយ្យាករណ៍",
+      "▁និង",
+      "▁ការ",
+      "▁ប្រើប្រាស់",
+      "ភាសា",
+      "ដោយ",
+      "▁ផ្អែក",
+      "▁លើ",
+      "▁សម័យ",
+      "▁កាល",
+      "▁ឬ",
+      "▁ប្រវត្តិ",
+      "▁នៃ",
+      "ភាសា",
+      "ប៉ុណ្ណោះ។"
+     ],
+     "illegal": [],
+     "n_tokens": 33
+    }
+   }
+  },
+  {
+   "sentence": "វិទ្យាស្ថាន ជាតិ ភាសាខ្មែរ ជា ផ្នែក មួយ នៃ រាជបណ្ឌិត្យសភា កម្ពុជា។",
+   "grapheme_atoms": [
+    "វិ",
+    "ទ្យា",
+    "ស្ថា",
+    "ន",
+    " ",
+    "ជា",
+    "តិ",
+    " ",
+    "ភា",
+    "សា",
+    "ខ្មែ",
+    "រ",
+    " ",
+    "ជា",
+    " ",
+    "ផ្នែ",
+    "ក",
+    " ",
+    "មួ",
+    "យ",
+    " ",
+    "នៃ",
+    " ",
+    "រា",
+    "ជ",
+    "ប",
+    "ណ្ឌិ",
+    "ត្យ",
+    "ស",
+    "ភា",
+    " ",
+    "ក",
+    "ម្ពុ",
+    "ជា",
+    "។"
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁",
+      "វិទ្យា",
+      "ស្ថាន",
+      "▁ជាតិ",
+      "▁",
+      "ភាសា",
+      "ខ្មែរ",
+      "▁ជា",
+      "▁ផ្នែក",
+      "▁មួយ",
+      "▁នៃ",
+      "▁",
+      "រាជ",
+      "បណ្ឌិត",
+      "្យ",
+      "សភា",
+      "▁កម្ពុជា",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "្យ",
+       "codepoints": [
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_COENG_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 18
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "វិទ្យា",
+      "ស្ថាន",
+      "ជាតិ",
+      "ភាសា",
+      "ខ្មែរ",
+      "ជា",
+      "ផ្នែក",
+      "មួយ",
+      "នៃ",
+      "រាជ",
+      "បណ្ឌិត",
+      "្យ",
+      "សភា",
+      "កម្ពុជា",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "្យ",
+       "codepoints": [
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_COENG_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 15
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "វិទ្យា",
+      "ស្ថាន",
+      "▁ជាតិ",
+      "ភាសា",
+      "ខ្មែរ",
+      "▁ជា",
+      "▁ផ្នែក",
+      "▁មួយ",
+      "▁នៃ",
+      "រាជ",
+      "បណ្ឌិត",
+      "្យ",
+      "សភា",
+      "▁កម្ពុជា",
+      "។"
+     ],
+     "illegal": [
+      {
+       "text": "្យ",
+       "codepoints": [
+        "U+17D2",
+        "U+1799"
+       ],
+       "length": 2,
+       "legal": false,
+       "violations": [
+        "ORPHAN_COENG_LEAD"
+       ]
+      }
+     ],
+     "n_tokens": 15
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁វិទ្យាស្ថាន",
+      "▁ជាតិ",
+      "▁ភាសាខ្មែរ",
+      "▁ជា",
+      "▁ផ្នែក",
+      "▁មួយ",
+      "▁នៃ",
+      "▁រាជ",
+      "បណ្ឌិត្យ",
+      "សភា",
+      "▁កម្ពុជា។"
+     ],
+     "illegal": [],
+     "n_tokens": 11
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁វិទ្យាស្ថាន",
+      "▁ជាតិ",
+      "▁ភាសាខ្មែរ",
+      "▁ជា",
+      "▁ផ្នែក",
+      "▁មួយ",
+      "▁នៃ",
+      "▁រាជ",
+      "បណ្ឌិត្យ",
+      "សភា",
+      "▁កម្ពុជា។"
+     ],
+     "illegal": [],
+     "n_tokens": 11
+    }
+   }
+  },
+  {
+   "sentence": "គណៈកម្មាធិការ ជាតិ ភាសាខ្មែរ (លែងមាន)",
+   "grapheme_atoms": [
+    "គ",
+    "ណៈ",
+    "ក",
+    "ម្មា",
+    "ធិ",
+    "កា",
+    "រ",
+    " ",
+    "ជា",
+    "តិ",
+    " ",
+    "ភា",
+    "សា",
+    "ខ្មែ",
+    "រ",
+    " ",
+    "(",
+    "លែ",
+    "ង",
+    "មា",
+    "ន",
+    ")"
+   ],
+   "tokenizers": {
+    "xlmr-base (HF)": {
+     "pieces": [
+      "▁",
+      "គណៈកម្មាធិការ",
+      "▁ជាតិ",
+      "▁",
+      "ភាសា",
+      "ខ្មែរ",
+      "▁(",
+      "លែង",
+      "មាន",
+      ")"
+     ],
+     "illegal": [],
+     "n_tokens": 10
+    },
+    "xlmr SentencePiece": {
+     "pieces": [
+      "គណៈកម្មាធិការ",
+      "ជាតិ",
+      "ភាសា",
+      "ខ្មែរ",
+      "(",
+      "លែង",
+      "មាន",
+      ")"
+     ],
+     "illegal": [],
+     "n_tokens": 8
+    },
+    "+ atom-constrained decoding": {
+     "pieces": [
+      "គណៈកម្មាធិការ",
+      "▁ជាតិ",
+      "ភាសា",
+      "ខ្មែរ",
+      "▁(",
+      "លែង",
+      "មាន",
+      ")"
+     ],
+     "illegal": [],
+     "n_tokens": 8
+    },
+    "ws-char v32000 (trained here)": {
+     "pieces": [
+      "▁គណៈកម្មាធិការ",
+      "▁ជាតិ",
+      "▁ភាសាខ្មែរ",
+      "▁(",
+      "លែងមាន",
+      ")"
+     ],
+     "illegal": [],
+     "n_tokens": 6
+    },
+    "atom-g v32000 (trained here)": {
+     "pieces": [
+      "▁គណៈកម្មាធិការ",
+      "▁ជាតិ",
+      "▁ភាសាខ្មែរ",
+      "▁(",
+      "លែងមាន",
+      ")"
+     ],
+     "illegal": [],
+     "n_tokens": 6
+    }
+   }
+  }
+ ]
+}

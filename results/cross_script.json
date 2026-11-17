@@ -1,0 +1,3085 @@
+{
+ "args": {
+  "langs": "km,th,lo,my,hi,bo",
+  "max_segments": 0,
+  "bootstrap": 1000,
+  "bootstrap_segments": 0,
+  "seed": 20261028,
+  "wiki_sentences": 3000
+ },
+ "corpora": {
+  "km": {
+   "script": "Khmr",
+   "segments": 2283,
+   "chars": 51411,
+   "script_chars": 48611,
+   "script_purity": 0.9455369473458988,
+   "mark_share_of_script_chars": 0.4042500668572957,
+   "linker_share_of_script_chars": 0.08002304005266297,
+   "atoms": 27874,
+   "atoms_per_segment": 12.209373631187034,
+   "chars_per_atom": 1.7439549400875367,
+   "source": "tatoeba",
+   "licence": "CC BY 2.0 FR"
+  },
+  "th": {
+   "script": "Thai",
+   "segments": 6651,
+   "chars": 148305,
+   "script_chars": 146613,
+   "script_purity": 0.9885910791949024,
+   "mark_share_of_script_chars": 0.22613956470435773,
+   "linker_share_of_script_chars": 0.0,
+   "atoms": 113998,
+   "atoms_per_segment": 17.139978950533756,
+   "chars_per_atom": 1.2861015105528166,
+   "source": "tatoeba",
+   "licence": "CC BY 2.0 FR"
+  },
+  "lo": {
+   "script": "Laoo",
+   "segments": 227,
+   "chars": 7556,
+   "script_chars": 7170,
+   "script_purity": 0.9489147697194282,
+   "mark_share_of_script_chars": 0.2715481171548117,
+   "linker_share_of_script_chars": 0.0,
+   "atoms": 5584,
+   "atoms_per_segment": 24.599118942731277,
+   "chars_per_atom": 1.284025787965616,
+   "source": "tatoeba",
+   "licence": "CC BY 2.0 FR"
+  },
+  "my": {
+   "script": "Mymr",
+   "segments": 551,
+   "chars": 19341,
+   "script_chars": 17599,
+   "script_purity": 0.9099322682384572,
+   "mark_share_of_script_chars": 0.5346894709926701,
+   "linker_share_of_script_chars": 0.001647820898914711,
+   "atoms": 9902,
+   "atoms_per_segment": 17.970961887477316,
+   "chars_per_atom": 1.7773177135932134,
+   "source": "tatoeba",
+   "licence": "CC BY 2.0 FR"
+  },
+  "hi": {
+   "script": "Deva",
+   "segments": 16070,
+   "chars": 452986,
+   "script_chars": 366193,
+   "script_purity": 0.8083980520369283,
+   "mark_share_of_script_chars": 0.3888250185011729,
+   "linker_share_of_script_chars": 0.0281436291791487,
+   "atoms": 300302,
+   "atoms_per_segment": 18.687118855009334,
+   "chars_per_atom": 1.2194157881066394,
+   "source": "tatoeba",
+   "licence": "CC BY 2.0 FR"
+  },
+  "bo": {
+   "script": "Tibt",
+   "segments": 5052,
+   "chars": 245760,
+   "script_chars": 238613,
+   "script_purity": 0.9709187825520833,
+   "mark_share_of_script_chars": 0.24031381358098677,
+   "linker_share_of_script_chars": 0.0,
+   "atoms": 188412,
+   "atoms_per_segment": 37.294536817102134,
+   "chars_per_atom": 1.266442689425302,
+   "source": "wikipedia",
+   "licence": "CC BY-SA 4.0"
+  }
+ },
+ "tokenizer_provenance": {
+  "xlmr-base": {
+   "subdir": "xlm-roberta-base",
+   "sentencepiece.bpe.model": {
+    "bytes": 5069051,
+    "md5": "bf25eb5120ad92ef5c7d8596b5dc4046"
+   },
+   "tokenizer.json": {
+    "bytes": 9096718,
+    "md5": "eedbd60a7268b9fc45981b849664f747"
+   }
+  },
+  "xlmr-large": {
+   "subdir": "xlm-roberta-large",
+   "sentencepiece.bpe.model": {
+    "bytes": 5069051,
+    "md5": "bf25eb5120ad92ef5c7d8596b5dc4046"
+   },
+   "tokenizer.json": {
+    "bytes": 9096718,
+    "md5": "eedbd60a7268b9fc45981b849664f747"
+   }
+  },
+  "mbert-cased": {
+   "subdir": "bert-base-multilingual-cased",
+   "vocab.txt": {
+    "bytes": 995526,
+    "md5": "d9d865138d17f1958502ed060ecfeeb6"
+   },
+   "tokenizer.json": {
+    "bytes": 1961828,
+    "md5": "ffae5dd3d3dce9995f3f764f45239cbc"
+   }
+  },
+  "me5-base": {
+   "subdir": "multilingual-e5-base",
+   "sentencepiece.bpe.model": {
+    "bytes": 5069051,
+    "md5": "bf25eb5120ad92ef5c7d8596b5dc4046"
+   },
+   "tokenizer.json": {
+    "bytes": 17082660,
+    "md5": "3f3e3d8ef57e1142838e20f8f819acd3"
+   }
+  },
+  "char-level": {
+   "subdir": null
+  },
+  "atom-level": {
+   "subdir": null
+  }
+ },
+ "uax29_caveat": {
+  "km": {
+   "atoms": 27874,
+   "illegal_atoms": 3,
+   "illegal_atom_rate": 0.00010762717945038387,
+   "leading_codepoints": {
+    "U+17A0": 1,
+    "U+179F": 1,
+    "U+178F": 1
+   },
+   "codes": {
+    "DANGLING_COENG": 3,
+    "DOUBLE_COENG": 1
+   }
+  },
+  "th": {
+   "atoms": 113998,
+   "illegal_atoms": 3,
+   "illegal_atom_rate": 2.6316251162301094e-05,
+   "leading_codepoints": {
+    "U+0E38": 2,
+    "U+0E49": 1
+   },
+   "codes": {
+    "ORPHAN_MARK_LEAD": 3
+   }
+  },
+  "lo": {
+   "atoms": 5584,
+   "illegal_atoms": 0,
+   "illegal_atom_rate": 0.0,
+   "leading_codepoints": {},
+   "codes": {}
+  },
+  "my": {
+   "atoms": 12187,
+   "illegal_atoms": 2285,
+   "illegal_atom_rate": 0.18749487158447525,
+   "leading_codepoints": {
+    "U+102C": 1072,
+    "U+1038": 924,
+    "U+102B": 289
+   },
+   "codes": {
+    "ORPHAN_MARK_LEAD": 2285
+   }
+  },
+  "hi": {
+   "atoms": 300302,
+   "illegal_atoms": 7,
+   "illegal_atom_rate": 2.3309868066146745e-05,
+   "leading_codepoints": {
+    "U+0924": 2,
+    "U+0928": 2,
+    "U+092E": 1,
+    "U+0930": 1,
+    "U+0926": 1
+   },
+   "codes": {
+    "DANGLING_LINKER": 6,
+    "LINKER_NON_BASE": 1
+   }
+  },
+  "bo": {
+   "atoms": 188412,
+   "illegal_atoms": 0,
+   "illegal_atom_rate": 0.0,
+   "leading_codepoints": {},
+   "codes": {}
+  }
+ },
+ "atom_reference_residue": {
+  "km": {
+   "atoms": 25965,
+   "illegal_atoms": 1,
+   "illegal_atom_rate": 3.851338340073175e-05,
+   "codes": {
+    "DOUBLE_COENG": 1
+   },
+   "examples": [
+    {
+     "atom": "ត្្ត",
+     "codepoints": [
+      "U+178F",
+      "U+17D2",
+      "U+17D2",
+      "U+178F"
+     ],
+     "codes": [
+      "DOUBLE_COENG"
+     ],
+     "context": "ញុំ មិនចូលចិត្្តកីឡាឡើងភ្នំទ"
+    }
+   ]
+  },
+  "th": {
+   "atoms": 113246,
+   "illegal_atoms": 3,
+   "illegal_atom_rate": 2.6491001889691468e-05,
+   "codes": {
+    "ORPHAN_MARK_LEAD": 3
+   },
+   "examples": [
+    {
+     "atom": "ุ",
+     "codepoints": [
+      "U+0E38"
+     ],
+     "codes": [
+      "ORPHAN_MARK_LEAD"
+     ],
+     "context": "ุถ้าเธอไม่อยา"
+    },
+    {
+     "atom": "้",
+     "codepoints": [
+      "U+0E49"
+     ],
+     "codes": [
+      "ORPHAN_MARK_LEAD"
+     ],
+     "context": "้เธอเกิดที่สว"
+    },
+    {
+     "atom": "ุ",
+     "codepoints": [
+      "U+0E38"
+     ],
+     "codes": [
+      "ORPHAN_MARK_LEAD"
+     ],
+     "context": "ุถ้ามีเงินมาก"
+    }
+   ]
+  },
+  "lo": {
+   "atoms": 5469,
+   "illegal_atoms": 0,
+   "illegal_atom_rate": 0.0,
+   "codes": {},
+   "examples": []
+  },
+  "my": {
+   "atoms": 8256,
+   "illegal_atoms": 0,
+   "illegal_atom_rate": 0.0,
+   "codes": {},
+   "examples": []
+  },
+  "hi": {
+   "atoms": 218524,
+   "illegal_atoms": 7,
+   "illegal_atom_rate": 3.203309476304662e-05,
+   "codes": {
+    "DANGLING_LINKER": 6,
+    "LINKER_NON_BASE": 1
+   },
+   "examples": [
+    {
+     "atom": "म्",
+     "codepoints": [
+      "U+092E",
+      "U+094D"
+     ],
+     "codes": [
+      "DANGLING_LINKER"
+     ],
+     "context": "स्वागतम्।"
+    },
+    {
+     "atom": "र्ि",
+     "codepoints": [
+      "U+0930",
+      "U+094D",
+      "U+093F"
+     ],
+     "codes": [
+      "LINKER_NON_BASE"
+     ],
+     "context": " है॑, वैसे पर्िथ्वी पर भी ह"
+    },
+    {
+     "atom": "त्",
+     "codepoints": [
+      "U+0924",
+      "U+094D"
+     ],
+     "codes": [
+      "DANGLING_LINKER"
+     ],
+     "context": "धत् तेरे की."
+    },
+    {
+     "atom": "द्",
+     "codepoints": [
+      "U+0926",
+      "U+094D"
+     ],
+     "codes": [
+      "DANGLING_LINKER"
+     ],
+     "context": "े लिए धन्यवाद्।"
+    },
+    {
+     "atom": "त्",
+     "codepoints": [
+      "U+0924",
+      "U+094D"
+     ],
+     "codes": [
+      "DANGLING_LINKER"
+     ],
+     "context": "फोट के पश्चात् अकाल पड़ा।"
+    },
+    {
+     "atom": "न्",
+     "codepoints": [
+      "U+0928",
+      "U+094D"
+     ],
+     "codes": [
+      "DANGLING_LINKER"
+     ],
+     "context": "यं को एक महान् कवि समझ रहा"
+    },
+    {
+     "atom": "न्",
+     "codepoints": [
+      "U+0928",
+      "U+094D"
+     ],
+     "codes": [
+      "DANGLING_LINKER"
+     ],
+     "context": "्यायालय ने उन्"
+    }
+   ]
+  },
+  "bo": {
+   "atoms": 184877,
+   "illegal_atoms": 0,
+   "illegal_atom_rate": 0.0,
+   "codes": {},
+   "examples": []
+  }
+ },
+ "consistency_check": {
+  "segments": 3000,
+  "metrics": [
+   {
+    "code_path": "khmertok.orthography",
+    "IFR": 0.1613409668944873,
+    "IFR_orphan": 0.14108830578901646,
+    "CBA": 0.8353838174273859,
+    "SAR": 0.08562099111075715,
+    "unk_rate": 1.006036217303823e-05,
+    "tokens_per_sentence": 33.13333333333333,
+    "script_chars": 260394,
+    "script_tokens": 95543,
+    "atoms_per_token": 1.642162977867203,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 11298,
+     "DANGLING_COENG": 2388,
+     "ORPHAN_COENG_LEAD": 2182
+    }
+   },
+   {
+    "code_path": "abugida.PROFILES['km']",
+    "IFR": 0.1613409668944873,
+    "IFR_orphan": 0.14108830578901646,
+    "CBA": 0.8353838174273859,
+    "SAR": 0.08562099111075715,
+    "unk_rate": 1.006036217303823e-05,
+    "tokens_per_sentence": 33.13333333333333,
+    "script_chars": 260394,
+    "script_tokens": 95543,
+    "atoms_per_token": 1.642162977867203,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 11298,
+     "DANGLING_COENG": 2388,
+     "ORPHAN_COENG_LEAD": 2182
+    }
+   }
+  ],
+  "identical": true
+ },
+ "genre_stability": {
+  "km": {
+   "script": "Khmr",
+   "segments": {
+    "wikipedia": 3000,
+    "tatoeba": 2283
+   },
+   "tokenizers": {
+    "xlmr-base": {
+     "wikipedia": {
+      "IFR": 0.1613409668944873,
+      "IFR_orphan": 0.14108830578901646,
+      "CBA": 0.8353838174273859,
+      "SAR": 0.08562099111075715,
+      "unk_rate": 1.006036217303823e-05,
+      "unk_script_char_share": 3.840334262694225e-06,
+      "tokens_per_segment": 33.13333333333333
+     },
+     "tatoeba": {
+      "IFR": 0.1396960094527096,
+      "IFR_orphan": 0.11826628712605403,
+      "CBA": 0.83987651444548,
+      "SAR": 0.08014637296405253,
+      "unk_rate": 0.0,
+      "unk_script_char_share": 0.0,
+      "tokens_per_segment": 8.51992991677617
+     },
+     "ratio_secondary_over_primary": 0.8658433883321592
+    },
+    "xlmr-large": {
+     "wikipedia": {
+      "IFR": 0.1613409668944873,
+      "IFR_orphan": 0.14108830578901646,
+      "CBA": 0.8353838174273859,
+      "SAR": 0.08562099111075715,
+      "unk_rate": 1.006036217303823e-05,
+      "unk_script_char_share": 3.840334262694225e-06,
+      "tokens_per_segment": 33.13333333333333
+     },
+     "tatoeba": {
+      "IFR": 0.1396960094527096,
+      "IFR_orphan": 0.11826628712605403,
+      "CBA": 0.83987651444548,
+      "SAR": 0.08014637296405253,
+      "unk_rate": 0.0,
+      "unk_script_char_share": 0.0,
+      "tokens_per_segment": 8.51992991677617
+     },
+     "ratio_secondary_over_primary": 0.8658433883321592
+    },
+    "mbert-cased": {
+     "wikipedia": {
+      "IFR": 0.0,
+      "IFR_orphan": 0.0,
+      "CBA": 1.0,
+      "SAR": 0.0,
+      "unk_rate": 0.8611392222061588,
+      "unk_script_char_share": 1.0,
+      "tokens_per_segment": 9.222666666666667
+     },
+     "tatoeba": {
+      "IFR": 0.0,
+      "IFR_orphan": 0.0,
+      "CBA": 1.0,
+      "SAR": 0.0,
+      "unk_rate": 0.8525751814725199,
+      "unk_script_char_share": 1.0,
+      "tokens_per_segment": 2.534384581690758
+     },
+     "ratio_secondary_over_primary": null
+    },
+    "me5-base": {
+     "wikipedia": {
+      "IFR": 0.1613409668944873,
+      "IFR_orphan": 0.14108830578901646,
+      "CBA": 0.8353838174273859,
+      "SAR": 0.08562099111075715,
+      "unk_rate": 1.006036217303823e-05,
+      "unk_script_char_share": 3.840334262694225e-06,
+      "tokens_per_segment": 33.13333333333333
+     },
+     "tatoeba": {
+      "IFR": 0.1396960094527096,
+      "IFR_orphan": 0.11826628712605403,
+      "CBA": 0.83987651444548,
+      "SAR": 0.08014637296405253,
+      "unk_rate": 0.0,
+      "unk_script_char_share": 0.0,
+      "tokens_per_segment": 8.51992991677617
+     },
+     "ratio_secondary_over_primary": 0.8658433883321592
+    },
+    "char-level": {
+     "wikipedia": {
+      "IFR": 0.3867408619246219,
+      "IFR_orphan": 0.3867408619246219,
+      "CBA": 0.5338820645347359,
+      "SAR": 0.4969276669260128,
+      "unk_rate": 0.0,
+      "unk_script_char_share": 0.0,
+      "tokens_per_segment": 88.839
+     },
+     "tatoeba": {
+      "IFR": 0.4042500668572957,
+      "IFR_orphan": 0.4042500668572957,
+      "CBA": 0.5015670661979585,
+      "SAR": 0.5375977613546674,
+      "unk_rate": 0.0,
+      "unk_script_char_share": 0.0,
+      "tokens_per_segment": 21.68418747262374
+     },
+     "ratio_secondary_over_primary": 1.0452737392308094
+    }
+   }
+  },
+  "bo": {
+   "script": "Tibt",
+   "segments": {
+    "wikipedia": 5052,
+    "tatoeba": 50
+   },
+   "tokenizers": {
+    "xlmr-base": {
+     "wikipedia": {
+      "IFR": 0.5296528822705339,
+      "IFR_orphan": 0.5296528822705339,
+      "CBA": 0.5901741293532339,
+      "SAR": 0.07538797953421225,
+      "unk_rate": 0.4523350153359058,
+      "unk_script_char_share": 0.9192290445197873,
+      "tokens_per_segment": 8.002375296912113
+     },
+     "tatoeba": {
+      "IFR": 0.5819209039548022,
+      "IFR_orphan": 0.5819209039548022,
+      "CBA": 0.5241379310344828,
+      "SAR": 0.09163879598662207,
+      "unk_rate": 0.47941176470588237,
+      "unk_script_char_share": 0.9096016343207355,
+      "tokens_per_segment": 6.8
+     },
+     "ratio_secondary_over_primary": 1.098683540548678
+    },
+    "xlmr-large": {
+     "wikipedia": {
+      "IFR": 0.5296528822705339,
+      "IFR_orphan": 0.5296528822705339,
+      "CBA": 0.5901741293532339,
+      "SAR": 0.07538797953421225,
+      "unk_rate": 0.4523350153359058,
+      "unk_script_char_share": 0.9192290445197873,
+      "tokens_per_segment": 8.002375296912113
+     },
+     "tatoeba": {
+      "IFR": 0.5819209039548022,
+      "IFR_orphan": 0.5819209039548022,
+      "CBA": 0.5241379310344828,
+      "SAR": 0.09163879598662207,
+      "unk_rate": 0.47941176470588237,
+      "unk_script_char_share": 0.9096016343207355,
+      "tokens_per_segment": 6.8
+     },
+     "ratio_secondary_over_primary": 1.098683540548678
+    },
+    "mbert-cased": {
+     "wikipedia": {
+      "IFR": 0.12733179888156745,
+      "IFR_orphan": 0.12733179888156745,
+      "CBA": 0.9010419018741331,
+      "SAR": 0.06880665775003715,
+      "unk_rate": 0.22733151314844086,
+      "unk_script_char_share": 0.4956393825986011,
+      "tokens_per_segment": 31.681908155186065
+     },
+     "tatoeba": {
+      "IFR": 0.13846153846153847,
+      "IFR_orphan": 0.13846153846153847,
+      "CBA": 0.8843537414965986,
+      "SAR": 0.09364548494983277,
+      "unk_rate": 0.19519300801165332,
+      "unk_script_char_share": 0.43564862104187946,
+      "tokens_per_segment": 27.46
+     },
+     "ratio_secondary_over_primary": 1.0874073850972834
+    },
+    "me5-base": {
+     "wikipedia": {
+      "IFR": 0.5296528822705339,
+      "IFR_orphan": 0.5296528822705339,
+      "CBA": 0.5901741293532339,
+      "SAR": 0.07538797953421225,
+      "unk_rate": 0.4523350153359058,
+      "unk_script_char_share": 0.9192290445197873,
+      "tokens_per_segment": 8.002375296912113
+     },
+     "tatoeba": {
+      "IFR": 0.5819209039548022,
+      "IFR_orphan": 0.5819209039548022,
+      "CBA": 0.5241379310344828,
+      "SAR": 0.09163879598662207,
+      "unk_rate": 0.47941176470588237,
+      "unk_script_char_share": 0.9096016343207355,
+      "tokens_per_segment": 6.8
+     },
+     "ratio_secondary_over_primary": 1.098683540548678
+    },
+    "char-level": {
+     "wikipedia": {
+      "IFR": 0.24031381358098677,
+      "IFR_orphan": 0.24031381358098677,
+      "CBA": 0.7581895842908404,
+      "SAR": 0.23262318748275057,
+      "unk_rate": 0.0,
+      "unk_script_char_share": 0.0,
+      "tokens_per_segment": 47.94398258115598
+     },
+     "tatoeba": {
+      "IFR": 0.24310520939734423,
+      "IFR_orphan": 0.24310520939734423,
+      "CBA": 0.750524109014675,
+      "SAR": 0.2568561872909699,
+      "unk_rate": 0.0,
+      "unk_script_char_share": 0.0,
+      "tokens_per_segment": 39.16
+     },
+     "ratio_secondary_over_primary": 1.0116156278108281
+    }
+   }
+  }
+ },
+ "conditions": {
+  "xlmr-base": {
+   "km": {
+    "sentences": 2283,
+    "chars": 51411,
+    "script_chars": 48611,
+    "bytes": 148717,
+    "tokens": 19451,
+    "script_tokens": 18619,
+    "CBA": 0.83987651444548,
+    "SAR": 0.08014637296405253,
+    "IFR": 0.1396960094527096,
+    "IFR_orphan": 0.11826628712605403,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.51992991677617,
+    "chars_per_token": 2.6108276491755733,
+    "bytes_per_token": 7.6457251555189965,
+    "atoms_per_token": 1.433036861858002,
+    "tokens_per_atom": 0.6978187558298056,
+    "avg_token_len": 2.643103182355663,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1822,
+     "DANGLING_COENG": 548,
+     "ORPHAN_COENG_LEAD": 380
+    },
+    "token_len_hist": {
+     "1": 5857,
+     "2": 4159,
+     "3": 4317,
+     "4": 1611,
+     "5": 1734,
+     "6": 502,
+     "7": 248,
+     "8": 152,
+     "9": 12,
+     "10": 11,
+     "11": 8,
+     "12": 3,
+     "13": 5
+    },
+    "IFR_ci": {
+     "point": 0.1396960094527096,
+     "lo": 0.13430024106853952,
+     "hi": 0.1446917587628466,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.11826628712605403,
+     "lo": 0.11360181430903724,
+     "hi": 0.12264300498917217,
+     "iters": 1000
+    },
+    "bootstrap_segments": 2283,
+    "seconds": 0.3,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 1965,
+     "script_share": 0.007859937120503036,
+     "illegal_script_entries": 139,
+     "illegal_share_of_script": 0.07073791348600508,
+     "orphan_share_of_script": 0.05750636132315522
+    },
+    "vocab_illegal_examples": [
+     "ា",
+     "ឿ",
+     "៏",
+     "៉",
+     "ៅ",
+     "េ",
+     "ូ",
+     "៌",
+     "ៀ",
+     "ួ",
+     "ោ",
+     "ៃ"
+    ]
+   },
+   "th": {
+    "sentences": 6651,
+    "chars": 148305,
+    "script_chars": 146613,
+    "bytes": 441541,
+    "tokens": 41933,
+    "script_tokens": 41117,
+    "CBA": 0.965166373788334,
+    "SAR": 0.010622993385848874,
+    "IFR": 0.029622783763406862,
+    "IFR_orphan": 0.029622783763406862,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 6.3047662005713425,
+    "chars_per_token": 3.5657513923681203,
+    "bytes_per_token": 10.529678296329859,
+    "atoms_per_token": 2.7185748694345744,
+    "tokens_per_atom": 0.3678397866629239,
+    "avg_token_len": 3.5367133284048364,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1218
+    },
+    "token_len_hist": {
+     "1": 4682,
+     "2": 6776,
+     "3": 13315,
+     "4": 6218,
+     "5": 3352,
+     "6": 3504,
+     "7": 1737,
+     "8": 730,
+     "9": 487,
+     "10": 178,
+     "11": 83,
+     "12": 24,
+     "13": 22,
+     "14": 6,
+     "15": 3
+    },
+    "IFR_ci": {
+     "point": 0.029622783763406862,
+     "lo": 0.02805627538465293,
+     "hi": 0.03135944183683144,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.029622783763406862,
+     "lo": 0.02805627538465293,
+     "hi": 0.03135944183683144,
+     "iters": 1000
+    },
+    "bootstrap_segments": 6651,
+    "seconds": 0.88,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 4336,
+     "script_share": 0.017343861249110006,
+     "illegal_script_entries": 121,
+     "illegal_share_of_script": 0.02790590405904059,
+     "orphan_share_of_script": 0.02790590405904059
+    },
+    "vocab_illegal_examples": [
+     "ั",
+     "ื",
+     "ํ",
+     "๋",
+     "์",
+     "้",
+     "ฺ",
+     "ึ",
+     "ิ",
+     "่",
+     "็",
+     "๊"
+    ]
+   },
+   "lo": {
+    "sentences": 227,
+    "chars": 7556,
+    "script_chars": 7170,
+    "bytes": 21897,
+    "tokens": 2668,
+    "script_tokens": 2426,
+    "CBA": 0.8963539532978287,
+    "SAR": 0.04262177650429799,
+    "IFR": 0.10346248969497114,
+    "IFR_orphan": 0.10346248969497114,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 11.753303964757709,
+    "chars_per_token": 2.955482275350371,
+    "bytes_per_token": 8.20727136431784,
+    "atoms_per_token": 2.0929535232383807,
+    "tokens_per_atom": 0.4777936962750716,
+    "avg_token_len": 2.8320839580209896,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 251
+    },
+    "token_len_hist": {
+     "1": 488,
+     "2": 499,
+     "3": 786,
+     "4": 285,
+     "5": 183,
+     "6": 92,
+     "7": 58,
+     "8": 15,
+     "9": 7,
+     "10": 13
+    },
+    "IFR_ci": {
+     "point": 0.10346248969497114,
+     "lo": 0.09116272645509443,
+     "hi": 0.11529571979563213,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.10346248969497114,
+     "lo": 0.09116272645509443,
+     "hi": 0.11529571979563213,
+     "iters": 1000
+    },
+    "bootstrap_segments": 227,
+    "seconds": 0.05,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 1615,
+     "script_share": 0.006459948320413436,
+     "illegal_script_entries": 82,
+     "illegal_share_of_script": 0.05077399380804953,
+     "orphan_share_of_script": 0.05077399380804953
+    },
+    "vocab_illegal_examples": [
+     "້",
+     "ູ",
+     "ັ",
+     "໊",
+     "໋",
+     "ຼ",
+     "ຶ",
+     "່",
+     "ີ",
+     "໌",
+     "ົ",
+     "ໍ"
+    ]
+   },
+   "my": {
+    "sentences": 551,
+    "chars": 19341,
+    "script_chars": 17599,
+    "bytes": 54539,
+    "tokens": 7064,
+    "script_tokens": 6980,
+    "CBA": 0.8275756179947796,
+    "SAR": 0.10704908099373864,
+    "IFR": 0.16074498567335244,
+    "IFR_orphan": 0.15802292263610315,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 12.82032667876588,
+    "chars_per_token": 2.52134670487106,
+    "bytes_per_token": 7.720696489241223,
+    "atoms_per_token": 1.4017553793884485,
+    "tokens_per_atom": 0.7133912340941224,
+    "avg_token_len": 2.7379671574178936,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1102,
+     "DANGLING_LINKER": 20,
+     "ORPHAN_LINKER_LEAD": 1
+    },
+    "token_len_hist": {
+     "1": 2357,
+     "2": 1404,
+     "3": 1506,
+     "4": 1080,
+     "5": 379,
+     "6": 156,
+     "7": 56,
+     "8": 24,
+     "9": 7,
+     "10": 7,
+     "11": 1,
+     "12": 2,
+     "13": 1
+    },
+    "IFR_ci": {
+     "point": 0.16074498567335244,
+     "lo": 0.15283949098029287,
+     "hi": 0.1679844607016889,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.15802292263610315,
+     "lo": 0.1499924593276349,
+     "hi": 0.16558624784834836,
+     "iters": 1000
+    },
+    "bootstrap_segments": 551,
+    "seconds": 0.13,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 2455,
+     "script_share": 0.009819921440628475,
+     "illegal_script_entries": 837,
+     "illegal_share_of_script": 0.34093686354378816,
+     "orphan_share_of_script": 0.16822810590631365
+    },
+    "vocab_illegal_examples": [
+     "ဵ",
+     "ၤ",
+     "ြ",
+     "္",
+     "ၭ",
+     "ႏ",
+     "ႛ",
+     "ှ",
+     "ႚ",
+     "ႜ",
+     "ႅ",
+     "ႂ"
+    ]
+   },
+   "hi": {
+    "sentences": 16070,
+    "chars": 452986,
+    "script_chars": 366193,
+    "bytes": 1185427,
+    "tokens": 142886,
+    "script_tokens": 137957,
+    "CBA": 0.9329579863739591,
+    "SAR": 0.027209275995497866,
+    "IFR": 0.061185731785991286,
+    "IFR_orphan": 0.05669157781047718,
+    "unk_rate": 6.998586285570314e-06,
+    "unk_tokens": 1,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.8914747977598,
+    "chars_per_token": 2.654399559282965,
+    "bytes_per_token": 8.296313144744762,
+    "atoms_per_token": 2.1016894587293367,
+    "tokens_per_atom": 0.47580768692849196,
+    "avg_token_len": 3.1702616071553544,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 7092,
+     "ORPHAN_LINKER_LEAD": 729,
+     "DANGLING_LINKER": 688
+    },
+    "token_len_hist": {
+     "1": 26044,
+     "2": 49053,
+     "3": 28935,
+     "4": 22921,
+     "5": 6651,
+     "6": 1834,
+     "7": 1341,
+     "8": 933,
+     "9": 105,
+     "10": 73,
+     "11": 38,
+     "12": 24,
+     "13": 3,
+     "14": 2
+    },
+    "IFR_ci": {
+     "point": 0.061185731785991286,
+     "lo": 0.05988526222508996,
+     "hi": 0.0624698837388698,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.05669157781047718,
+     "lo": 0.05544151635411472,
+     "hi": 0.05793414079917492,
+     "iters": 1000
+    },
+    "bootstrap_segments": 16070,
+    "seconds": 2.7,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 7727,
+     "script_share": 0.030907752737978095,
+     "illegal_script_entries": 646,
+     "illegal_share_of_script": 0.08360295069237737,
+     "orphan_share_of_script": 0.06470816617057072
+    },
+    "vocab_illegal_examples": [
+     "ा",
+     "॔",
+     "ो",
+     "॑",
+     "ै",
+     "ू",
+     "ँ",
+     "ु",
+     "ॊ",
+     "ौ",
+     "ॅ",
+     "्"
+    ]
+   },
+   "bo": {
+    "sentences": 5052,
+    "chars": 245760,
+    "script_chars": 238613,
+    "bytes": 723642,
+    "tokens": 40428,
+    "script_tokens": 19273,
+    "CBA": 0.5901741293532339,
+    "SAR": 0.07538797953421225,
+    "IFR": 0.5296528822705339,
+    "IFR_orphan": 0.5296528822705339,
+    "unk_rate": 0.4523350153359058,
+    "unk_tokens": 18287,
+    "unk_script_chars": 219340,
+    "unk_script_char_share": 0.9192290445197873,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.002375296912113,
+    "chars_per_token": 12.380688009131946,
+    "bytes_per_token": 17.899525081626596,
+    "atoms_per_token": 4.6604333630157315,
+    "tokens_per_atom": 0.21457232023437997,
+    "avg_token_len": 6.07895517957851,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 10208
+    },
+    "token_len_hist": {
+     "1": 19273
+    },
+    "IFR_ci": {
+     "point": 0.5296528822705339,
+     "lo": 0.5212427878606872,
+     "hi": 0.5385167129535684,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.5296528822705339,
+     "lo": 0.5212427878606872,
+     "hi": 0.5385167129535684,
+     "iters": 1000
+    },
+    "bootstrap_segments": 5052,
+    "seconds": 1.2,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 3,
+     "script_share": 1.1999904000767994e-05,
+     "illegal_script_entries": 1,
+     "illegal_share_of_script": 0.3333333333333333,
+     "orphan_share_of_script": 0.3333333333333333
+    },
+    "vocab_illegal_examples": [
+     "ོ"
+    ]
+   }
+  },
+  "xlmr-large": {
+   "km": {
+    "sentences": 2283,
+    "chars": 51411,
+    "script_chars": 48611,
+    "bytes": 148717,
+    "tokens": 19451,
+    "script_tokens": 18619,
+    "CBA": 0.83987651444548,
+    "SAR": 0.08014637296405253,
+    "IFR": 0.1396960094527096,
+    "IFR_orphan": 0.11826628712605403,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.51992991677617,
+    "chars_per_token": 2.6108276491755733,
+    "bytes_per_token": 7.6457251555189965,
+    "atoms_per_token": 1.433036861858002,
+    "tokens_per_atom": 0.6978187558298056,
+    "avg_token_len": 2.643103182355663,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1822,
+     "DANGLING_COENG": 548,
+     "ORPHAN_COENG_LEAD": 380
+    },
+    "token_len_hist": {
+     "1": 5857,
+     "2": 4159,
+     "3": 4317,
+     "4": 1611,
+     "5": 1734,
+     "6": 502,
+     "7": 248,
+     "8": 152,
+     "9": 12,
+     "10": 11,
+     "11": 8,
+     "12": 3,
+     "13": 5
+    },
+    "IFR_ci": {
+     "point": 0.1396960094527096,
+     "lo": 0.13430024106853952,
+     "hi": 0.1446917587628466,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.11826628712605403,
+     "lo": 0.11360181430903724,
+     "hi": 0.12264300498917217,
+     "iters": 1000
+    },
+    "bootstrap_segments": 2283,
+    "seconds": 0.37,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 1965,
+     "script_share": 0.007859937120503036,
+     "illegal_script_entries": 139,
+     "illegal_share_of_script": 0.07073791348600508,
+     "orphan_share_of_script": 0.05750636132315522
+    },
+    "vocab_illegal_examples": [
+     "ួ",
+     "្",
+     "ំ",
+     "ៃ",
+     "ឺ",
+     "ុ",
+     "ៅ",
+     "ិ",
+     "េ",
+     "់",
+     "៉",
+     "៊"
+    ]
+   },
+   "th": {
+    "sentences": 6651,
+    "chars": 148305,
+    "script_chars": 146613,
+    "bytes": 441541,
+    "tokens": 41933,
+    "script_tokens": 41117,
+    "CBA": 0.965166373788334,
+    "SAR": 0.010622993385848874,
+    "IFR": 0.029622783763406862,
+    "IFR_orphan": 0.029622783763406862,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 6.3047662005713425,
+    "chars_per_token": 3.5657513923681203,
+    "bytes_per_token": 10.529678296329859,
+    "atoms_per_token": 2.7185748694345744,
+    "tokens_per_atom": 0.3678397866629239,
+    "avg_token_len": 3.5367133284048364,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1218
+    },
+    "token_len_hist": {
+     "1": 4682,
+     "2": 6776,
+     "3": 13315,
+     "4": 6218,
+     "5": 3352,
+     "6": 3504,
+     "7": 1737,
+     "8": 730,
+     "9": 487,
+     "10": 178,
+     "11": 83,
+     "12": 24,
+     "13": 22,
+     "14": 6,
+     "15": 3
+    },
+    "IFR_ci": {
+     "point": 0.029622783763406862,
+     "lo": 0.02805627538465293,
+     "hi": 0.03135944183683144,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.029622783763406862,
+     "lo": 0.02805627538465293,
+     "hi": 0.03135944183683144,
+     "iters": 1000
+    },
+    "bootstrap_segments": 6651,
+    "seconds": 0.93,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 4336,
+     "script_share": 0.017343861249110006,
+     "illegal_script_entries": 121,
+     "illegal_share_of_script": 0.02790590405904059,
+     "orphan_share_of_script": 0.02790590405904059
+    },
+    "vocab_illegal_examples": [
+     "ุ",
+     "ึ",
+     "ื",
+     "ฺ",
+     "ิ",
+     "๋",
+     "ี",
+     "็",
+     "์",
+     "๊",
+     "้",
+     "ํ"
+    ]
+   },
+   "lo": {
+    "sentences": 227,
+    "chars": 7556,
+    "script_chars": 7170,
+    "bytes": 21897,
+    "tokens": 2668,
+    "script_tokens": 2426,
+    "CBA": 0.8963539532978287,
+    "SAR": 0.04262177650429799,
+    "IFR": 0.10346248969497114,
+    "IFR_orphan": 0.10346248969497114,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 11.753303964757709,
+    "chars_per_token": 2.955482275350371,
+    "bytes_per_token": 8.20727136431784,
+    "atoms_per_token": 2.0929535232383807,
+    "tokens_per_atom": 0.4777936962750716,
+    "avg_token_len": 2.8320839580209896,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 251
+    },
+    "token_len_hist": {
+     "1": 488,
+     "2": 499,
+     "3": 786,
+     "4": 285,
+     "5": 183,
+     "6": 92,
+     "7": 58,
+     "8": 15,
+     "9": 7,
+     "10": 13
+    },
+    "IFR_ci": {
+     "point": 0.10346248969497114,
+     "lo": 0.09116272645509443,
+     "hi": 0.11529571979563213,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.10346248969497114,
+     "lo": 0.09116272645509443,
+     "hi": 0.11529571979563213,
+     "iters": 1000
+    },
+    "bootstrap_segments": 227,
+    "seconds": 0.05,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 1615,
+     "script_share": 0.006459948320413436,
+     "illegal_script_entries": 82,
+     "illegal_share_of_script": 0.05077399380804953,
+     "orphan_share_of_script": 0.05077399380804953
+    },
+    "vocab_illegal_examples": [
+     "ີ",
+     "ົ",
+     "ຶ",
+     "ິ",
+     "໌",
+     "ຸ",
+     "້",
+     "໋",
+     "ູ",
+     "໊",
+     "ໍ",
+     "ຼ"
+    ]
+   },
+   "my": {
+    "sentences": 551,
+    "chars": 19341,
+    "script_chars": 17599,
+    "bytes": 54539,
+    "tokens": 7064,
+    "script_tokens": 6980,
+    "CBA": 0.8275756179947796,
+    "SAR": 0.10704908099373864,
+    "IFR": 0.16074498567335244,
+    "IFR_orphan": 0.15802292263610315,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 12.82032667876588,
+    "chars_per_token": 2.52134670487106,
+    "bytes_per_token": 7.720696489241223,
+    "atoms_per_token": 1.4017553793884485,
+    "tokens_per_atom": 0.7133912340941224,
+    "avg_token_len": 2.7379671574178936,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1102,
+     "DANGLING_LINKER": 20,
+     "ORPHAN_LINKER_LEAD": 1
+    },
+    "token_len_hist": {
+     "1": 2357,
+     "2": 1404,
+     "3": 1506,
+     "4": 1080,
+     "5": 379,
+     "6": 156,
+     "7": 56,
+     "8": 24,
+     "9": 7,
+     "10": 7,
+     "11": 1,
+     "12": 2,
+     "13": 1
+    },
+    "IFR_ci": {
+     "point": 0.16074498567335244,
+     "lo": 0.15283949098029287,
+     "hi": 0.1679844607016889,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.15802292263610315,
+     "lo": 0.1499924593276349,
+     "hi": 0.16558624784834836,
+     "iters": 1000
+    },
+    "bootstrap_segments": 551,
+    "seconds": 0.11,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 2455,
+     "script_share": 0.009819921440628475,
+     "illegal_script_entries": 837,
+     "illegal_share_of_script": 0.34093686354378816,
+     "orphan_share_of_script": 0.16822810590631365
+    },
+    "vocab_illegal_examples": [
+     "ႅ",
+     "ံ",
+     "်",
+     "ႂ",
+     "ႌ",
+     "့",
+     "ႛ",
+     "ာ",
+     "ၠ",
+     "း",
+     "ႝ",
+     "ေ"
+    ]
+   },
+   "hi": {
+    "sentences": 16070,
+    "chars": 452986,
+    "script_chars": 366193,
+    "bytes": 1185427,
+    "tokens": 142886,
+    "script_tokens": 137957,
+    "CBA": 0.9329579863739591,
+    "SAR": 0.027209275995497866,
+    "IFR": 0.061185731785991286,
+    "IFR_orphan": 0.05669157781047718,
+    "unk_rate": 6.998586285570314e-06,
+    "unk_tokens": 1,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.8914747977598,
+    "chars_per_token": 2.654399559282965,
+    "bytes_per_token": 8.296313144744762,
+    "atoms_per_token": 2.1016894587293367,
+    "tokens_per_atom": 0.47580768692849196,
+    "avg_token_len": 3.1702616071553544,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 7092,
+     "ORPHAN_LINKER_LEAD": 729,
+     "DANGLING_LINKER": 688
+    },
+    "token_len_hist": {
+     "1": 26044,
+     "2": 49053,
+     "3": 28935,
+     "4": 22921,
+     "5": 6651,
+     "6": 1834,
+     "7": 1341,
+     "8": 933,
+     "9": 105,
+     "10": 73,
+     "11": 38,
+     "12": 24,
+     "13": 3,
+     "14": 2
+    },
+    "IFR_ci": {
+     "point": 0.061185731785991286,
+     "lo": 0.05988526222508996,
+     "hi": 0.0624698837388698,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.05669157781047718,
+     "lo": 0.05544151635411472,
+     "hi": 0.05793414079917492,
+     "iters": 1000
+    },
+    "bootstrap_segments": 16070,
+    "seconds": 2.52,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 7727,
+     "script_share": 0.030907752737978095,
+     "illegal_script_entries": 646,
+     "illegal_share_of_script": 0.08360295069237737,
+     "orphan_share_of_script": 0.06470816617057072
+    },
+    "vocab_illegal_examples": [
+     "ॅ",
+     "ॢ",
+     "॑",
+     "ः",
+     "ु",
+     "ॉ",
+     "ॆ",
+     "ं",
+     "़",
+     "ृ",
+     "ि",
+     "े"
+    ]
+   },
+   "bo": {
+    "sentences": 5052,
+    "chars": 245760,
+    "script_chars": 238613,
+    "bytes": 723642,
+    "tokens": 40428,
+    "script_tokens": 19273,
+    "CBA": 0.5901741293532339,
+    "SAR": 0.07538797953421225,
+    "IFR": 0.5296528822705339,
+    "IFR_orphan": 0.5296528822705339,
+    "unk_rate": 0.4523350153359058,
+    "unk_tokens": 18287,
+    "unk_script_chars": 219340,
+    "unk_script_char_share": 0.9192290445197873,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.002375296912113,
+    "chars_per_token": 12.380688009131946,
+    "bytes_per_token": 17.899525081626596,
+    "atoms_per_token": 4.6604333630157315,
+    "tokens_per_atom": 0.21457232023437997,
+    "avg_token_len": 6.07895517957851,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 10208
+    },
+    "token_len_hist": {
+     "1": 19273
+    },
+    "IFR_ci": {
+     "point": 0.5296528822705339,
+     "lo": 0.5212427878606872,
+     "hi": 0.5385167129535684,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.5296528822705339,
+     "lo": 0.5212427878606872,
+     "hi": 0.5385167129535684,
+     "iters": 1000
+    },
+    "bootstrap_segments": 5052,
+    "seconds": 1.15,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 3,
+     "script_share": 1.1999904000767994e-05,
+     "illegal_script_entries": 1,
+     "illegal_share_of_script": 0.3333333333333333,
+     "orphan_share_of_script": 0.3333333333333333
+    },
+    "vocab_illegal_examples": [
+     "ོ"
+    ]
+   }
+  },
+  "mbert-cased": {
+   "km": {
+    "sentences": 2283,
+    "chars": 51411,
+    "script_chars": 48611,
+    "bytes": 148717,
+    "tokens": 5786,
+    "script_tokens": 0,
+    "CBA": 1.0,
+    "SAR": 0.0,
+    "IFR": 0.0,
+    "IFR_orphan": 0.0,
+    "unk_rate": 0.8525751814725199,
+    "unk_tokens": 4933,
+    "unk_script_chars": 48611,
+    "unk_script_char_share": 1.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 2.534384581690758,
+    "chars_per_token": 48611.0,
+    "bytes_per_token": 25.70290356031801,
+    "atoms_per_token": 4.817490494296578,
+    "tokens_per_atom": 0.20757695343330704,
+    "avg_token_len": 8.885413066021432,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {},
+    "token_len_hist": {},
+    "IFR_ci": {
+     "point": 0.0,
+     "lo": null,
+     "hi": null,
+     "iters": 0
+    },
+    "IFR_orphan_ci": {
+     "point": 0.0,
+     "lo": null,
+     "hi": null,
+     "iters": 0
+    },
+    "bootstrap_segments": 2283,
+    "seconds": 0.19,
+    "vocab": {
+     "vocab_size": 119547,
+     "script_entries": 0,
+     "script_share": 0.0,
+     "illegal_script_entries": 0,
+     "illegal_share_of_script": 0.0,
+     "orphan_share_of_script": 0.0
+    },
+    "vocab_illegal_examples": []
+   },
+   "th": {
+    "sentences": 6651,
+    "chars": 148305,
+    "script_chars": 146613,
+    "bytes": 441541,
+    "tokens": 109433,
+    "script_tokens": 108593,
+    "CBA": 0.7691911035006129,
+    "SAR": 0.1898454358848401,
+    "IFR": 0.2078587017579402,
+    "IFR_orphan": 0.2078587017579402,
+    "unk_rate": 0.00011879414801750843,
+    "unk_tokens": 13,
+    "unk_script_chars": 232,
+    "unk_script_char_share": 0.0015823971953373849,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 16.453615997594348,
+    "chars_per_token": 1.3501146482738298,
+    "bytes_per_token": 4.03480668536913,
+    "atoms_per_token": 1.0417150219769173,
+    "tokens_per_atom": 0.9599554378146985,
+    "avg_token_len": 1.3552127785951222,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 22572
+    },
+    "token_len_hist": {
+     "1": 80276,
+     "2": 21493,
+     "3": 5072,
+     "4": 1258,
+     "5": 210,
+     "6": 181,
+     "7": 89,
+     "8": 14
+    },
+    "IFR_ci": {
+     "point": 0.2078587017579402,
+     "lo": 0.20590032563334904,
+     "hi": 0.20985886267830814,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.2078587017579402,
+     "lo": 0.20590032563334904,
+     "hi": 0.20985886267830814,
+     "iters": 1000
+    },
+    "bootstrap_segments": 6651,
+    "seconds": 1.3,
+    "vocab": {
+     "vocab_size": 119547,
+     "script_entries": 370,
+     "script_share": 0.0030950170225936243,
+     "illegal_script_entries": 70,
+     "illegal_share_of_script": 0.1891891891891892,
+     "orphan_share_of_script": 0.1891891891891892
+    },
+    "vocab_illegal_examples": [
+     "ุ",
+     "ิ",
+     "ื",
+     "์",
+     "้",
+     "๋",
+     "ู",
+     "ั",
+     "ี",
+     "่",
+     "๊",
+     "ฺ"
+    ]
+   },
+   "lo": {
+    "sentences": 227,
+    "chars": 7556,
+    "script_chars": 7170,
+    "bytes": 21897,
+    "tokens": 583,
+    "script_tokens": 0,
+    "CBA": 1.0,
+    "SAR": 0.0,
+    "IFR": 0.0,
+    "IFR_orphan": 0.0,
+    "unk_rate": 0.5711835334476844,
+    "unk_tokens": 333,
+    "unk_script_chars": 7170,
+    "unk_script_char_share": 1.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 2.5682819383259914,
+    "chars_per_token": 7170.0,
+    "bytes_per_token": 37.55917667238422,
+    "atoms_per_token": 9.578044596912521,
+    "tokens_per_atom": 0.1044054441260745,
+    "avg_token_len": 12.960548885077188,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {},
+    "token_len_hist": {},
+    "IFR_ci": {
+     "point": 0.0,
+     "lo": null,
+     "hi": null,
+     "iters": 0
+    },
+    "IFR_orphan_ci": {
+     "point": 0.0,
+     "lo": null,
+     "hi": null,
+     "iters": 0
+    },
+    "bootstrap_segments": 227,
+    "seconds": 0.03,
+    "vocab": {
+     "vocab_size": 119547,
+     "script_entries": 0,
+     "script_share": 0.0,
+     "illegal_script_entries": 0,
+     "illegal_share_of_script": 0.0,
+     "orphan_share_of_script": 0.0
+    },
+    "vocab_illegal_examples": []
+   },
+   "my": {
+    "sentences": 551,
+    "chars": 19341,
+    "script_chars": 17599,
+    "bytes": 54539,
+    "tokens": 11863,
+    "script_tokens": 11774,
+    "CBA": 0.6301272984441302,
+    "SAR": 0.3528580084831347,
+    "IFR": 0.3528962119925259,
+    "IFR_orphan": 0.3528962119925259,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 21.52994555353902,
+    "chars_per_token": 1.4947341600135893,
+    "bytes_per_token": 4.59740369215207,
+    "atoms_per_token": 0.8346961139677991,
+    "tokens_per_atom": 1.1980407998384164,
+    "avg_token_len": 1.6303633145072916,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 4126,
+     "ORPHAN_LINKER_LEAD": 29,
+     "DANGLING_LINKER": 29
+    },
+    "token_len_hist": {
+     "1": 8085,
+     "2": 2306,
+     "3": 777,
+     "4": 491,
+     "5": 95,
+     "6": 8,
+     "7": 12
+    },
+    "IFR_ci": {
+     "point": 0.3528962119925259,
+     "lo": 0.3471811021435848,
+     "hi": 0.3592561852345299,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.3528962119925259,
+     "lo": 0.3471811021435848,
+     "hi": 0.3592561852345299,
+     "iters": 1000
+    },
+    "bootstrap_segments": 551,
+    "seconds": 0.15,
+    "vocab": {
+     "vocab_size": 119547,
+     "script_entries": 271,
+     "script_share": 0.002266890846278033,
+     "illegal_script_entries": 68,
+     "illegal_share_of_script": 0.25092250922509224,
+     "orphan_share_of_script": 0.25092250922509224
+    },
+    "vocab_illegal_examples": [
+     "ာ",
+     "း",
+     "ါ",
+     "ု",
+     "်",
+     "ှ",
+     "့",
+     "ျ",
+     "ေ",
+     "ဲ",
+     "ီ",
+     "္"
+    ]
+   },
+   "hi": {
+    "sentences": 16070,
+    "chars": 452986,
+    "script_chars": 366193,
+    "bytes": 1185427,
+    "tokens": 208557,
+    "script_tokens": 203560,
+    "CBA": 0.7474478795970637,
+    "SAR": 0.14312591990729331,
+    "IFR": 0.23628905482413048,
+    "IFR_orphan": 0.23095893102770682,
+    "unk_rate": 0.0001390507151522126,
+    "unk_tokens": 29,
+    "unk_script_chars": 15,
+    "unk_script_char_share": 4.096200637368819e-05,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 12.978033602986931,
+    "chars_per_token": 1.7989438003537042,
+    "bytes_per_token": 5.683947314163514,
+    "atoms_per_token": 1.4399037193668878,
+    "tokens_per_atom": 0.6944908791816238,
+    "avg_token_len": 2.1720009397910403,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 41014,
+     "ORPHAN_LINKER_LEAD": 6000,
+     "DANGLING_LINKER": 1606
+    },
+    "token_len_hist": {
+     "1": 97415,
+     "2": 70217,
+     "3": 21333,
+     "4": 11570,
+     "5": 1577,
+     "6": 654,
+     "7": 326,
+     "8": 274,
+     "9": 180,
+     "10": 11,
+     "11": 1,
+     "13": 2
+    },
+    "IFR_ci": {
+     "point": 0.23628905482413048,
+     "lo": 0.23456384409387498,
+     "hi": 0.23799811615654498,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.23095893102770682,
+     "lo": 0.22932192830305603,
+     "hi": 0.2326786340443405,
+     "iters": 1000
+    },
+    "bootstrap_segments": 16070,
+    "seconds": 2.77,
+    "vocab": {
+     "vocab_size": 119547,
+     "script_entries": 1852,
+     "script_share": 0.01549181493471187,
+     "illegal_script_entries": 357,
+     "illegal_share_of_script": 0.1927645788336933,
+     "orphan_share_of_script": 0.17548596112311016
+    },
+    "vocab_illegal_examples": [
+     "ु",
+     "ः",
+     "ी",
+     "ॅ",
+     "ै",
+     "ृ",
+     "ॆ",
+     "ॄ",
+     "ँ",
+     "ो",
+     "ि",
+     "्"
+    ]
+   },
+   "bo": {
+    "sentences": 5052,
+    "chars": 245760,
+    "script_chars": 238613,
+    "bytes": 723642,
+    "tokens": 160057,
+    "script_tokens": 120347,
+    "CBA": 0.9010419018741331,
+    "SAR": 0.06880665775003715,
+    "IFR": 0.12733179888156745,
+    "IFR_orphan": 0.12733179888156745,
+    "unk_rate": 0.22733151314844086,
+    "unk_tokens": 36386,
+    "unk_script_chars": 118266,
+    "unk_script_char_share": 0.4956393825986011,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 31.681908155186065,
+    "chars_per_token": 1.9827083350644386,
+    "bytes_per_token": 4.521151839657122,
+    "atoms_per_token": 1.1771556383038542,
+    "tokens_per_atom": 0.8495053393626733,
+    "avg_token_len": 1.5354529948705773,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 15324
+    },
+    "token_len_hist": {
+     "1": 120347
+    },
+    "IFR_ci": {
+     "point": 0.12733179888156745,
+     "lo": 0.12562631309203143,
+     "hi": 0.1289324210409271,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.12733179888156745,
+     "lo": 0.12562631309203143,
+     "hi": 0.1289324210409271,
+     "iters": 1000
+    },
+    "bootstrap_segments": 5052,
+    "seconds": 2.17,
+    "vocab": {
+     "vocab_size": 119547,
+     "script_entries": 40,
+     "script_share": 0.0003345964348749864,
+     "illegal_script_entries": 12,
+     "illegal_share_of_script": 0.3,
+     "orphan_share_of_script": 0.3
+    },
+    "vocab_illegal_examples": [
+     "ི",
+     "ྒ",
+     "ོ",
+     "ེ",
+     "ྫ",
+     "ྱ",
+     "##ྫ",
+     "##ི",
+     "##ེ",
+     "##ོ",
+     "##ྱ",
+     "##ྒ"
+    ]
+   }
+  },
+  "me5-base": {
+   "km": {
+    "sentences": 2283,
+    "chars": 51411,
+    "script_chars": 48611,
+    "bytes": 148717,
+    "tokens": 19451,
+    "script_tokens": 18619,
+    "CBA": 0.83987651444548,
+    "SAR": 0.08014637296405253,
+    "IFR": 0.1396960094527096,
+    "IFR_orphan": 0.11826628712605403,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.51992991677617,
+    "chars_per_token": 2.6108276491755733,
+    "bytes_per_token": 7.6457251555189965,
+    "atoms_per_token": 1.433036861858002,
+    "tokens_per_atom": 0.6978187558298056,
+    "avg_token_len": 2.643103182355663,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1822,
+     "DANGLING_COENG": 548,
+     "ORPHAN_COENG_LEAD": 380
+    },
+    "token_len_hist": {
+     "1": 5857,
+     "2": 4159,
+     "3": 4317,
+     "4": 1611,
+     "5": 1734,
+     "6": 502,
+     "7": 248,
+     "8": 152,
+     "9": 12,
+     "10": 11,
+     "11": 8,
+     "12": 3,
+     "13": 5
+    },
+    "IFR_ci": {
+     "point": 0.1396960094527096,
+     "lo": 0.13430024106853952,
+     "hi": 0.1446917587628466,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.11826628712605403,
+     "lo": 0.11360181430903724,
+     "hi": 0.12264300498917217,
+     "iters": 1000
+    },
+    "bootstrap_segments": 2283,
+    "seconds": 0.31,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 1965,
+     "script_share": 0.007859937120503036,
+     "illegal_script_entries": 139,
+     "illegal_share_of_script": 0.07073791348600508,
+     "orphan_share_of_script": 0.05750636132315522
+    },
+    "vocab_illegal_examples": [
+     "ែ",
+     "ូ",
+     "័",
+     "ិ",
+     "ុ",
+     "ី",
+     "៉",
+     "ួ",
+     "៊",
+     "ើ",
+     "៍",
+     "់"
+    ]
+   },
+   "th": {
+    "sentences": 6651,
+    "chars": 148305,
+    "script_chars": 146613,
+    "bytes": 441541,
+    "tokens": 41933,
+    "script_tokens": 41117,
+    "CBA": 0.965166373788334,
+    "SAR": 0.010622993385848874,
+    "IFR": 0.029622783763406862,
+    "IFR_orphan": 0.029622783763406862,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 6.3047662005713425,
+    "chars_per_token": 3.5657513923681203,
+    "bytes_per_token": 10.529678296329859,
+    "atoms_per_token": 2.7185748694345744,
+    "tokens_per_atom": 0.3678397866629239,
+    "avg_token_len": 3.5367133284048364,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1218
+    },
+    "token_len_hist": {
+     "1": 4682,
+     "2": 6776,
+     "3": 13315,
+     "4": 6218,
+     "5": 3352,
+     "6": 3504,
+     "7": 1737,
+     "8": 730,
+     "9": 487,
+     "10": 178,
+     "11": 83,
+     "12": 24,
+     "13": 22,
+     "14": 6,
+     "15": 3
+    },
+    "IFR_ci": {
+     "point": 0.029622783763406862,
+     "lo": 0.02805627538465293,
+     "hi": 0.03135944183683144,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.029622783763406862,
+     "lo": 0.02805627538465293,
+     "hi": 0.03135944183683144,
+     "iters": 1000
+    },
+    "bootstrap_segments": 6651,
+    "seconds": 0.87,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 4336,
+     "script_share": 0.017343861249110006,
+     "illegal_script_entries": 121,
+     "illegal_share_of_script": 0.02790590405904059,
+     "orphan_share_of_script": 0.02790590405904059
+    },
+    "vocab_illegal_examples": [
+     "๊",
+     "็",
+     "ู",
+     "ั",
+     "ึ",
+     "ุ",
+     "้",
+     "ิ",
+     "ฺ",
+     "ื",
+     "๋",
+     "่"
+    ]
+   },
+   "lo": {
+    "sentences": 227,
+    "chars": 7556,
+    "script_chars": 7170,
+    "bytes": 21897,
+    "tokens": 2668,
+    "script_tokens": 2426,
+    "CBA": 0.8963539532978287,
+    "SAR": 0.04262177650429799,
+    "IFR": 0.10346248969497114,
+    "IFR_orphan": 0.10346248969497114,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 11.753303964757709,
+    "chars_per_token": 2.955482275350371,
+    "bytes_per_token": 8.20727136431784,
+    "atoms_per_token": 2.0929535232383807,
+    "tokens_per_atom": 0.4777936962750716,
+    "avg_token_len": 2.8320839580209896,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 251
+    },
+    "token_len_hist": {
+     "1": 488,
+     "2": 499,
+     "3": 786,
+     "4": 285,
+     "5": 183,
+     "6": 92,
+     "7": 58,
+     "8": 15,
+     "9": 7,
+     "10": 13
+    },
+    "IFR_ci": {
+     "point": 0.10346248969497114,
+     "lo": 0.09116272645509443,
+     "hi": 0.11529571979563213,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.10346248969497114,
+     "lo": 0.09116272645509443,
+     "hi": 0.11529571979563213,
+     "iters": 1000
+    },
+    "bootstrap_segments": 227,
+    "seconds": 0.06,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 1615,
+     "script_share": 0.006459948320413436,
+     "illegal_script_entries": 82,
+     "illegal_share_of_script": 0.05077399380804953,
+     "orphan_share_of_script": 0.05077399380804953
+    },
+    "vocab_illegal_examples": [
+     "ັ",
+     "ຸ",
+     "້",
+     "໌",
+     "ໍ",
+     "໊",
+     "ິ",
+     "ົ",
+     "ຼ",
+     "ຶ",
+     "ູ",
+     "໋"
+    ]
+   },
+   "my": {
+    "sentences": 551,
+    "chars": 19341,
+    "script_chars": 17599,
+    "bytes": 54539,
+    "tokens": 7064,
+    "script_tokens": 6980,
+    "CBA": 0.8275756179947796,
+    "SAR": 0.10704908099373864,
+    "IFR": 0.16074498567335244,
+    "IFR_orphan": 0.15802292263610315,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 12.82032667876588,
+    "chars_per_token": 2.52134670487106,
+    "bytes_per_token": 7.720696489241223,
+    "atoms_per_token": 1.4017553793884485,
+    "tokens_per_atom": 0.7133912340941224,
+    "avg_token_len": 2.7379671574178936,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1102,
+     "DANGLING_LINKER": 20,
+     "ORPHAN_LINKER_LEAD": 1
+    },
+    "token_len_hist": {
+     "1": 2357,
+     "2": 1404,
+     "3": 1506,
+     "4": 1080,
+     "5": 379,
+     "6": 156,
+     "7": 56,
+     "8": 24,
+     "9": 7,
+     "10": 7,
+     "11": 1,
+     "12": 2,
+     "13": 1
+    },
+    "IFR_ci": {
+     "point": 0.16074498567335244,
+     "lo": 0.15283949098029287,
+     "hi": 0.1679844607016889,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.15802292263610315,
+     "lo": 0.1499924593276349,
+     "hi": 0.16558624784834836,
+     "iters": 1000
+    },
+    "bootstrap_segments": 551,
+    "seconds": 0.11,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 2455,
+     "script_share": 0.009819921440628475,
+     "illegal_script_entries": 837,
+     "illegal_share_of_script": 0.34093686354378816,
+     "orphan_share_of_script": 0.16822810590631365
+    },
+    "vocab_illegal_examples": [
+     "ဵ",
+     "ၣ",
+     "္",
+     "း",
+     "ႄ",
+     "ႌ",
+     "ဳ",
+     "ႉ",
+     "ၤ",
+     "ႍ",
+     "ႜ",
+     "ူ"
+    ]
+   },
+   "hi": {
+    "sentences": 16070,
+    "chars": 452986,
+    "script_chars": 366193,
+    "bytes": 1185427,
+    "tokens": 142886,
+    "script_tokens": 137957,
+    "CBA": 0.9329579863739591,
+    "SAR": 0.027209275995497866,
+    "IFR": 0.061185731785991286,
+    "IFR_orphan": 0.05669157781047718,
+    "unk_rate": 6.998586285570314e-06,
+    "unk_tokens": 1,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.8914747977598,
+    "chars_per_token": 2.654399559282965,
+    "bytes_per_token": 8.296313144744762,
+    "atoms_per_token": 2.1016894587293367,
+    "tokens_per_atom": 0.47580768692849196,
+    "avg_token_len": 3.1702616071553544,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 7092,
+     "ORPHAN_LINKER_LEAD": 729,
+     "DANGLING_LINKER": 688
+    },
+    "token_len_hist": {
+     "1": 26044,
+     "2": 49053,
+     "3": 28935,
+     "4": 22921,
+     "5": 6651,
+     "6": 1834,
+     "7": 1341,
+     "8": 933,
+     "9": 105,
+     "10": 73,
+     "11": 38,
+     "12": 24,
+     "13": 3,
+     "14": 2
+    },
+    "IFR_ci": {
+     "point": 0.061185731785991286,
+     "lo": 0.05988526222508996,
+     "hi": 0.0624698837388698,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.05669157781047718,
+     "lo": 0.05544151635411472,
+     "hi": 0.05793414079917492,
+     "iters": 1000
+    },
+    "bootstrap_segments": 16070,
+    "seconds": 2.52,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 7727,
+     "script_share": 0.030907752737978095,
+     "illegal_script_entries": 646,
+     "illegal_share_of_script": 0.08360295069237737,
+     "orphan_share_of_script": 0.06470816617057072
+    },
+    "vocab_illegal_examples": [
+     "ृ",
+     "ॉ",
+     "ी",
+     "ु",
+     "़",
+     "ू",
+     "ै",
+     "ॊ",
+     "॑",
+     "ं",
+     "ॅ",
+     "ा"
+    ]
+   },
+   "bo": {
+    "sentences": 5052,
+    "chars": 245760,
+    "script_chars": 238613,
+    "bytes": 723642,
+    "tokens": 40428,
+    "script_tokens": 19273,
+    "CBA": 0.5901741293532339,
+    "SAR": 0.07538797953421225,
+    "IFR": 0.5296528822705339,
+    "IFR_orphan": 0.5296528822705339,
+    "unk_rate": 0.4523350153359058,
+    "unk_tokens": 18287,
+    "unk_script_chars": 219340,
+    "unk_script_char_share": 0.9192290445197873,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 8.002375296912113,
+    "chars_per_token": 12.380688009131946,
+    "bytes_per_token": 17.899525081626596,
+    "atoms_per_token": 4.6604333630157315,
+    "tokens_per_atom": 0.21457232023437997,
+    "avg_token_len": 6.07895517957851,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 10208
+    },
+    "token_len_hist": {
+     "1": 19273
+    },
+    "IFR_ci": {
+     "point": 0.5296528822705339,
+     "lo": 0.5212427878606872,
+     "hi": 0.5385167129535684,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.5296528822705339,
+     "lo": 0.5212427878606872,
+     "hi": 0.5385167129535684,
+     "iters": 1000
+    },
+    "bootstrap_segments": 5052,
+    "seconds": 1.25,
+    "vocab": {
+     "vocab_size": 250002,
+     "script_entries": 3,
+     "script_share": 1.1999904000767994e-05,
+     "illegal_script_entries": 1,
+     "illegal_share_of_script": 0.3333333333333333,
+     "orphan_share_of_script": 0.3333333333333333
+    },
+    "vocab_illegal_examples": [
+     "ོ"
+    ]
+   }
+  },
+  "char-level": {
+   "km": {
+    "sentences": 2283,
+    "chars": 51411,
+    "script_chars": 48611,
+    "bytes": 148717,
+    "tokens": 49505,
+    "script_tokens": 48611,
+    "CBA": 0.5015670661979585,
+    "SAR": 0.5375977613546674,
+    "IFR": 0.4042500668572957,
+    "IFR_orphan": 0.4042500668572957,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 21.68418747262374,
+    "chars_per_token": 1.0,
+    "bytes_per_token": 3.0040803959196043,
+    "atoms_per_token": 0.5630542369457631,
+    "tokens_per_atom": 1.7760278395637512,
+    "avg_token_len": 1.0385011614988384,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 15761,
+     "ORPHAN_COENG_LEAD": 3890,
+     "DANGLING_COENG": 3890
+    },
+    "token_len_hist": {
+     "1": 48611
+    },
+    "IFR_ci": {
+     "point": 0.4042500668572957,
+     "lo": 0.40225505820753127,
+     "hi": 0.4063234604633139,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.4042500668572957,
+     "lo": 0.40225505820753127,
+     "hi": 0.4063234604633139,
+     "iters": 1000
+    },
+    "bootstrap_segments": 2283,
+    "seconds": 0.4
+   },
+   "th": {
+    "sentences": 6651,
+    "chars": 148305,
+    "script_chars": 146613,
+    "bytes": 441541,
+    "tokens": 147553,
+    "script_tokens": 146613,
+    "CBA": 0.7565187151353423,
+    "SAR": 0.2527325040790189,
+    "IFR": 0.22613956470435773,
+    "IFR_orphan": 0.22613956470435773,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 22.185084949631634,
+    "chars_per_token": 1.0,
+    "bytes_per_token": 2.9924230615439877,
+    "atoms_per_token": 0.7725901879324717,
+    "tokens_per_atom": 1.2943472692503377,
+    "avg_token_len": 1.0050964738094108,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 33155
+    },
+    "token_len_hist": {
+     "1": 146613
+    },
+    "IFR_ci": {
+     "point": 0.22613956470435773,
+     "lo": 0.22426762717464077,
+     "hi": 0.228046845024695,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.22613956470435773,
+     "lo": 0.22426762717464077,
+     "hi": 0.228046845024695,
+     "iters": 1000
+    },
+    "bootstrap_segments": 6651,
+    "seconds": 1.19
+   },
+   "lo": {
+    "sentences": 227,
+    "chars": 7556,
+    "script_chars": 7170,
+    "bytes": 21897,
+    "tokens": 7441,
+    "script_tokens": 7170,
+    "CBA": 0.726642639312448,
+    "SAR": 0.26540114613180515,
+    "IFR": 0.2715481171548117,
+    "IFR_orphan": 0.2715481171548117,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 32.779735682819386,
+    "chars_per_token": 1.0,
+    "bytes_per_token": 2.942749630426018,
+    "atoms_per_token": 0.7504367692514446,
+    "tokens_per_atom": 1.3325573065902578,
+    "avg_token_len": 1.0154549119741971,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 1947
+    },
+    "token_len_hist": {
+     "1": 7170
+    },
+    "IFR_ci": {
+     "point": 0.2715481171548117,
+     "lo": 0.26053215266192853,
+     "hi": 0.2833684949947391,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.2715481171548117,
+     "lo": 0.26053215266192853,
+     "hi": 0.2833684949947391,
+     "iters": 1000
+    },
+    "bootstrap_segments": 227,
+    "seconds": 0.09
+   },
+   "my": {
+    "sentences": 551,
+    "chars": 19341,
+    "script_chars": 17599,
+    "bytes": 54539,
+    "tokens": 17695,
+    "script_tokens": 17599,
+    "CBA": 0.4494283714419039,
+    "SAR": 0.6054332458089275,
+    "IFR": 0.5346894709926701,
+    "IFR_orphan": 0.5346894709926701,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 32.114337568058076,
+    "chars_per_token": 1.0,
+    "bytes_per_token": 3.0821701045493075,
+    "atoms_per_token": 0.5595931053970048,
+    "tokens_per_atom": 1.7870127247020804,
+    "avg_token_len": 1.0930206272958463,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 9381,
+     "ORPHAN_LINKER_LEAD": 29,
+     "DANGLING_LINKER": 29
+    },
+    "token_len_hist": {
+     "1": 17599
+    },
+    "IFR_ci": {
+     "point": 0.5346894709926701,
+     "lo": 0.5308026174131988,
+     "hi": 0.5389612010412798,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.5346894709926701,
+     "lo": 0.5308026174131988,
+     "hi": 0.5389612010412798,
+     "iters": 1000
+    },
+    "bootstrap_segments": 551,
+    "seconds": 0.14
+   },
+   "hi": {
+    "sentences": 16070,
+    "chars": 452986,
+    "script_chars": 366193,
+    "bytes": 1185427,
+    "tokens": 371208,
+    "script_tokens": 366193,
+    "CBA": 0.5700713525446446,
+    "SAR": 0.39205866094797903,
+    "IFR": 0.3888250185011729,
+    "IFR_orphan": 0.3888250185011729,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 23.099439950217796,
+    "chars_per_token": 1.0,
+    "bytes_per_token": 3.1934306372707484,
+    "atoms_per_token": 0.8089857977198768,
+    "tokens_per_atom": 1.2361156435854572,
+    "avg_token_len": 1.2203023641731858,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 132079,
+     "ORPHAN_LINKER_LEAD": 10306,
+     "DANGLING_LINKER": 10306
+    },
+    "token_len_hist": {
+     "1": 366193
+    },
+    "IFR_ci": {
+     "point": 0.3888250185011729,
+     "lo": 0.38786569882987393,
+     "hi": 0.3897036767227956,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.3888250185011729,
+     "lo": 0.38786569882987393,
+     "hi": 0.3897036767227956,
+     "iters": 1000
+    },
+    "bootstrap_segments": 16070,
+    "seconds": 3.2
+   },
+   "bo": {
+    "sentences": 5052,
+    "chars": 245760,
+    "script_chars": 238613,
+    "bytes": 723642,
+    "tokens": 242213,
+    "script_tokens": 238613,
+    "CBA": 0.7581895842908404,
+    "SAR": 0.23262318748275057,
+    "IFR": 0.24031381358098677,
+    "IFR_orphan": 0.24031381358098677,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 47.94398258115598,
+    "chars_per_token": 1.0,
+    "bytes_per_token": 2.9876265931225823,
+    "atoms_per_token": 0.7778773228522003,
+    "tokens_per_atom": 1.2855497526696813,
+    "avg_token_len": 1.0146441355336007,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 57342
+    },
+    "token_len_hist": {
+     "1": 238613
+    },
+    "IFR_ci": {
+     "point": 0.24031381358098677,
+     "lo": 0.2389116667855249,
+     "hi": 0.24167069501468325,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.24031381358098677,
+     "lo": 0.2389116667855249,
+     "hi": 0.24167069501468325,
+     "iters": 1000
+    },
+    "bootstrap_segments": 5052,
+    "seconds": 2.27
+   }
+  },
+  "atom-level": {
+   "km": {
+    "sentences": 2283,
+    "chars": 51411,
+    "script_chars": 48611,
+    "bytes": 148717,
+    "tokens": 25965,
+    "script_tokens": 25071,
+    "CBA": 1.0,
+    "SAR": 0.0,
+    "IFR": 3.988672171034263e-05,
+    "IFR_orphan": 0.0,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 11.373193166885677,
+    "chars_per_token": 1.9389334290614655,
+    "bytes_per_token": 5.727594839206624,
+    "atoms_per_token": 1.073522048911997,
+    "tokens_per_atom": 0.9315132381430724,
+    "avg_token_len": 1.9800115540150203,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "DOUBLE_COENG": 1
+    },
+    "token_len_hist": {
+     "1": 10087,
+     "2": 10083,
+     "3": 2019,
+     "4": 2129,
+     "5": 738,
+     "6": 10,
+     "7": 5
+    },
+    "IFR_ci": {
+     "point": 3.988672171034263e-05,
+     "lo": 0.0,
+     "hi": 0.00012170336656581452,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "iters": 1000
+    },
+    "bootstrap_segments": 2283,
+    "seconds": 0.31
+   },
+   "th": {
+    "sentences": 6651,
+    "chars": 148305,
+    "script_chars": 146613,
+    "bytes": 441541,
+    "tokens": 113246,
+    "script_tokens": 112306,
+    "CBA": 1.0,
+    "SAR": 0.0,
+    "IFR": 2.6712731287731733e-05,
+    "IFR_orphan": 2.6712731287731733e-05,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 17.0269132461284,
+    "chars_per_token": 1.3054778907627376,
+    "bytes_per_token": 3.8989544884587537,
+    "atoms_per_token": 1.0066404111403493,
+    "tokens_per_atom": 0.9934033930419832,
+    "avg_token_len": 1.3095826784168978,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "ORPHAN_MARK_LEAD": 3
+    },
+    "token_len_hist": {
+     "1": 83495,
+     "2": 23317,
+     "3": 5492,
+     "4": 2
+    },
+    "IFR_ci": {
+     "point": 2.6712731287731733e-05,
+     "lo": 0.0,
+     "hi": 6.226367614972646e-05,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 2.6712731287731733e-05,
+     "lo": 0.0,
+     "hi": 6.226367614972646e-05,
+     "iters": 1000
+    },
+    "bootstrap_segments": 6651,
+    "seconds": 1.07
+   },
+   "lo": {
+    "sentences": 227,
+    "chars": 7556,
+    "script_chars": 7170,
+    "bytes": 21897,
+    "tokens": 5469,
+    "script_tokens": 5198,
+    "CBA": 1.0,
+    "SAR": 0.0,
+    "IFR": 0.0,
+    "IFR_orphan": 0.0,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 24.09251101321586,
+    "chars_per_token": 1.379376683339746,
+    "bytes_per_token": 4.003839824465167,
+    "atoms_per_token": 1.0210276101663924,
+    "tokens_per_atom": 0.9794054441260746,
+    "avg_token_len": 1.381605412324008,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {},
+    "token_len_hist": {
+     "1": 3716,
+     "2": 993,
+     "3": 488,
+     "4": 1
+    },
+    "IFR_ci": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "iters": 1000
+    },
+    "bootstrap_segments": 227,
+    "seconds": 0.08
+   },
+   "my": {
+    "sentences": 551,
+    "chars": 19341,
+    "script_chars": 17599,
+    "bytes": 54539,
+    "tokens": 8256,
+    "script_tokens": 8160,
+    "CBA": 1.0,
+    "SAR": 0.0,
+    "IFR": 0.0,
+    "IFR_orphan": 0.0,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 14.98366606170599,
+    "chars_per_token": 2.1567401960784314,
+    "bytes_per_token": 6.605983527131783,
+    "atoms_per_token": 1.1993701550387597,
+    "tokens_per_atom": 0.833770955362553,
+    "avg_token_len": 2.34265988372093,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {},
+    "token_len_hist": {
+     "1": 2165,
+     "2": 3351,
+     "3": 1928,
+     "4": 641,
+     "5": 66,
+     "6": 9
+    },
+    "IFR_ci": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "iters": 1000
+    },
+    "bootstrap_segments": 551,
+    "seconds": 0.1
+   },
+   "hi": {
+    "sentences": 16070,
+    "chars": 452986,
+    "script_chars": 366193,
+    "bytes": 1185427,
+    "tokens": 218524,
+    "script_tokens": 213509,
+    "CBA": 1.0,
+    "SAR": 0.0,
+    "IFR": 3.2785503187219274e-05,
+    "IFR_orphan": 0.0,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 13.598257622899814,
+    "chars_per_token": 1.7151173955196268,
+    "bytes_per_token": 5.424699346524867,
+    "atoms_per_token": 1.3742289176474896,
+    "tokens_per_atom": 0.7276808013266645,
+    "avg_token_len": 2.0729347806190623,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 0,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {
+     "DANGLING_LINKER": 6,
+     "LINKER_NON_BASE": 1
+    },
+    "token_len_hist": {
+     "1": 95773,
+     "2": 92262,
+     "3": 17859,
+     "4": 5939,
+     "5": 1497,
+     "6": 175,
+     "7": 4
+    },
+    "IFR_ci": {
+     "point": 3.2785503187219274e-05,
+     "lo": 1.3988423659945173e-05,
+     "hi": 6.055391233766839e-05,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "iters": 1000
+    },
+    "bootstrap_segments": 16070,
+    "seconds": 2.48
+   },
+   "bo": {
+    "sentences": 5052,
+    "chars": 245760,
+    "script_chars": 238613,
+    "bytes": 723642,
+    "tokens": 184877,
+    "script_tokens": 181283,
+    "CBA": 1.0,
+    "SAR": 0.0,
+    "IFR": 0.0,
+    "IFR_orphan": 0.0,
+    "unk_rate": 0.0,
+    "unk_tokens": 0,
+    "unk_script_chars": 0,
+    "unk_script_char_share": 0.0,
+    "forced_splits": 0,
+    "forced_split_rate": 0.0,
+    "tokens_per_sentence": 36.594813935075216,
+    "chars_per_token": 1.3162458697175135,
+    "bytes_per_token": 3.9141807796534995,
+    "atoms_per_token": 1.019120820870092,
+    "tokens_per_atom": 0.9812379253975331,
+    "avg_token_len": 1.3293162481000882,
+    "tokens_missing_offset": 0,
+    "tiling_failures": 4,
+    "span_text_mismatches": 0,
+    "violation_breakdown": {},
+    "token_len_hist": {
+     "1": 137459,
+     "2": 32005,
+     "3": 10125,
+     "4": 1689,
+     "5": 5
+    },
+    "IFR_ci": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "iters": 1000
+    },
+    "IFR_orphan_ci": {
+     "point": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "iters": 1000
+    },
+    "bootstrap_segments": 5052,
+    "seconds": 2.03
+   }
+  }
+ }
+}

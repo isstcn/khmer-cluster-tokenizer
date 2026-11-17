@@ -1,0 +1,80 @@
+{
+  "source": "mixed",
+  "min_script_purity": 0.7,
+  "corpora": [
+    {
+      "lang": "bo",
+      "script": "Tibt",
+      "segments": 5052,
+      "chars": 245760,
+      "mean_segment_chars": 48.64608076009501,
+      "source": "wikipedia",
+      "licence": "CC BY-SA 4.0",
+      "articles_available": 12866,
+      "segments_available": 1071249,
+      "articles_sampled": 92,
+      "seed": 20261028,
+      "file": "bo"
+    },
+    {
+      "lang": "th",
+      "script": "Thai",
+      "segments": 6651,
+      "chars": 148305,
+      "mean_segment_chars": 22.298150654036988,
+      "source": "tatoeba",
+      "licence": "CC BY 2.0 FR",
+      "file": "th"
+    },
+    {
+      "lang": "hi",
+      "script": "Deva",
+      "segments": 16070,
+      "chars": 452986,
+      "mean_segment_chars": 28.18830118232732,
+      "source": "tatoeba",
+      "licence": "CC BY 2.0 FR",
+      "file": "hi"
+    },
+    {
+      "lang": "my",
+      "script": "Mymr",
+      "segments": 551,
+      "chars": 19341,
+      "mean_segment_chars": 35.1016333938294,
+      "source": "tatoeba",
+      "licence": "CC BY 2.0 FR",
+      "file": "my"
+    },
+    {
+      "lang": "km",
+      "script": "Khmr",
+      "segments": 2283,
+      "chars": 51411,
+      "mean_segment_chars": 22.519053876478317,
+      "source": "tatoeba",
+      "licence": "CC BY 2.0 FR",
+      "file": "km"
+    },
+    {
+      "lang": "lo",
+      "script": "Laoo",
+      "segments": 227,
+      "chars": 7556,
+      "mean_segment_chars": 33.286343612334804,
+      "source": "tatoeba",
+      "licence": "CC BY 2.0 FR",
+      "file": "lo"
+    },
+    {
+      "lang": "bo",
+      "script": "Tibt",
+      "segments": 50,
+      "chars": 1971,
+      "mean_segment_chars": 39.42,
+      "source": "tatoeba",
+      "licence": "CC BY 2.0 FR",
+      "file": "bo_tatoeba"
+    }
+  ]
+}

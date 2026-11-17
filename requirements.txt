@@ -1,0 +1,16 @@
+# core
+matplotlib>=3.7
+python-docx>=1.1
+numpy>=1.24
+
+# Unicode-correct grapheme segmentation (\X); khmertok/abugida.py cannot
+# import without it, and the standard library `re` has no \X
+regex>=2023.0.0
+
+# reference tokenizers audited in Experiment 1 (lazy imports; needed only for
+# scripts/01_diagnose.py, 05_token_tax.py and 06_examples.py)
+sentencepiece>=0.2.0
+tokenizers>=0.19
+
+# language-modelling probe (scripts/04_lm.py only)
+torch>=2.0

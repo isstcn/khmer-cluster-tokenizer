@@ -1,0 +1,332 @@
+{
+ "args": {
+  "sentences": 20000,
+  "ctx": 512
+ },
+ "tokenizers": {
+  "xlmr-base": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 463935,
+    "chars_per_token": 2.839223167038486,
+    "bytes_per_token": 7.964320432819252,
+    "tokens_per_1k_chars": 352.2090167512517,
+    "tokens_per_1k_bytes": 125.55999076571743
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 340353,
+    "chars_per_token": 3.74508524972602,
+    "bytes_per_token": 3.748076261998572,
+    "tokens_per_1k_chars": 267.0166186665997,
+    "tokens_per_1k_bytes": 266.8035360269788
+   },
+   "fertility_ratio_bytes": 2.124908853528095,
+   "fertility_ratio_chars": 0.7581197697024911,
+   "tax_multiple": 2.124908853528095,
+   "ctx_capacity_km_chars": 1453.682261523705,
+   "ctx_capacity_en_chars": 1917.4836478597222
+  },
+  "me5-base": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 463935,
+    "chars_per_token": 2.839223167038486,
+    "bytes_per_token": 7.964320432819252,
+    "tokens_per_1k_chars": 352.2090167512517,
+    "tokens_per_1k_bytes": 125.55999076571743
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 340353,
+    "chars_per_token": 3.74508524972602,
+    "bytes_per_token": 3.748076261998572,
+    "tokens_per_1k_chars": 267.0166186665997,
+    "tokens_per_1k_bytes": 266.8035360269788
+   },
+   "fertility_ratio_bytes": 2.124908853528095,
+   "fertility_ratio_chars": 0.7581197697024911,
+   "tax_multiple": 2.124908853528095,
+   "ctx_capacity_km_chars": 1453.682261523705,
+   "ctx_capacity_en_chars": 1917.4836478597222
+  },
+  "atom-g__v16000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 311979,
+    "chars_per_token": 4.222127130351723,
+    "bytes_per_token": 11.843511903044757,
+    "tokens_per_1k_chars": 236.84743948406296,
+    "tokens_per_1k_bytes": 84.43441507775391
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 732918,
+    "chars_per_token": 1.7391454432828775,
+    "bytes_per_token": 1.740534411762298,
+    "tokens_per_1k_chars": 574.9950378574214,
+    "tokens_per_1k_bytes": 574.5361845431692
+   },
+   "fertility_ratio_bytes": 6.804526140366942,
+   "fertility_ratio_chars": 2.4277021491554347,
+   "tax_multiple": 6.804526140366942,
+   "ctx_capacity_km_chars": 2161.729090740082,
+   "ctx_capacity_en_chars": 890.4424669608333
+  },
+  "atom-g__v32000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 273345,
+    "chars_per_token": 4.818873584664069,
+    "bytes_per_token": 13.517448645484643,
+    "tokens_per_1k_chars": 207.5173756751935,
+    "tokens_per_1k_bytes": 73.9784574904998
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 673555,
+    "chars_per_token": 1.8924230389500487,
+    "bytes_per_token": 1.8939344225787056,
+    "tokens_per_1k_chars": 528.4230742375756,
+    "tokens_per_1k_bytes": 528.0013859394561
+   },
+   "fertility_ratio_bytes": 7.137231619181315,
+   "fertility_ratio_chars": 2.5464039939704333,
+   "tax_multiple": 7.137231619181316,
+   "ctx_capacity_km_chars": 2467.2632753480034,
+   "ctx_capacity_en_chars": 968.9205959424249
+  },
+  "atom-g__v64000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 253054,
+    "chars_per_token": 5.205272392453785,
+    "bytes_per_token": 14.601338054328325,
+    "tokens_per_1k_chars": 192.11290487885424,
+    "tokens_per_1k_bytes": 68.48687403025825
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 616847,
+    "chars_per_token": 2.0663973400211075,
+    "bytes_per_token": 2.068047668222428,
+    "tokens_per_1k_chars": 483.93403370805026,
+    "tokens_per_1k_bytes": 483.5478482270871
+   },
+   "fertility_ratio_bytes": 7.060445597406744,
+   "fertility_ratio_chars": 2.5190084654293132,
+   "tax_multiple": 7.060445597406744,
+   "ctx_capacity_km_chars": 2665.099464936338,
+   "ctx_capacity_en_chars": 1057.995438090807
+  },
+  "atom-g__v8000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 441560,
+    "chars_per_token": 2.983094030256364,
+    "bytes_per_token": 8.367893378023371,
+    "tokens_per_1k_chars": 335.22242003013935,
+    "tokens_per_1k_bytes": 119.50439074980372
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 967742,
+    "chars_per_token": 1.3171392788573815,
+    "bytes_per_token": 1.3181912121205859,
+    "tokens_per_1k_chars": 759.221151515199,
+    "tokens_per_1k_bytes": 758.6152834316739
+   },
+   "fertility_ratio_bytes": 6.348011806695227,
+   "fertility_ratio_chars": 2.2648280847293525,
+   "tax_multiple": 6.348011806695228,
+   "ctx_capacity_km_chars": 1527.3441434912584,
+   "ctx_capacity_en_chars": 674.3753107749793
+  },
+  "atom-s__v64000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 268652,
+    "chars_per_token": 4.903053020264133,
+    "bytes_per_token": 13.753580840641424,
+    "tokens_per_1k_chars": 203.95455563442567,
+    "tokens_per_1k_bytes": 72.70833767487152
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 659960,
+    "chars_per_token": 1.9314064488756895,
+    "bytes_per_token": 1.9329489666040367,
+    "tokens_per_1k_chars": 517.7574096752758,
+    "tokens_per_1k_bytes": 517.3442327124043
+   },
+   "fertility_ratio_bytes": 7.115335727049661,
+   "fertility_ratio_chars": 2.538592031272495,
+   "tax_multiple": 7.115335727049662,
+   "ctx_capacity_km_chars": 2510.3631463752363,
+   "ctx_capacity_en_chars": 988.880101824353
+  },
+  "ws-char__v16000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 306339,
+    "chars_per_token": 4.29986061193645,
+    "bytes_per_token": 12.0615625173419,
+    "tokens_per_1k_chars": 232.56567834408202,
+    "tokens_per_1k_bytes": 82.90799791173141
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 713845,
+    "chars_per_token": 1.7856131232970742,
+    "bytes_per_token": 1.7870392031883673,
+    "tokens_per_1k_chars": 560.0317263313644,
+    "tokens_per_1k_bytes": 559.5848139290051
+   },
+   "fertility_ratio_bytes": 6.749467216959829,
+   "fertility_ratio_chars": 2.408058361487007,
+   "tax_multiple": 6.749467216959829,
+   "ctx_capacity_km_chars": 2201.5286333114623,
+   "ctx_capacity_en_chars": 914.233919128102
+  },
+  "ws-char__v32000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 276671,
+    "chars_per_token": 4.760943503294527,
+    "bytes_per_token": 13.354948657430667,
+    "tokens_per_1k_chars": 210.0424000637709,
+    "tokens_per_1k_bytes": 74.8786105923067
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 666238,
+    "chars_per_token": 1.9132066919028936,
+    "bytes_per_token": 1.9147346743956364,
+    "tokens_per_1k_chars": 522.6826794157773,
+    "tokens_per_1k_bytes": 522.2655720253451
+   },
+   "fertility_ratio_bytes": 6.974829899942142,
+   "fertility_ratio_chars": 2.488462706849121,
+   "tax_multiple": 6.974829899942142,
+   "ctx_capacity_km_chars": 2437.603073686798,
+   "ctx_capacity_en_chars": 979.5618262542815
+  },
+  "ws-char__v64000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 257118,
+    "chars_per_token": 5.122998000917867,
+    "bytes_per_token": 14.370549708694062,
+    "tokens_per_1k_chars": 195.19820226766322,
+    "tokens_per_1k_bytes": 69.58676044208723
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 616819,
+    "chars_per_token": 2.0664911424583225,
+    "bytes_per_token": 2.068141545574958,
+    "tokens_per_1k_chars": 483.9120669108642,
+    "tokens_per_1k_bytes": 483.5258989596831
+   },
+   "fertility_ratio_bytes": 6.948532966441109,
+   "fertility_ratio_chars": 2.4790805514043903,
+   "tax_multiple": 6.948532966441108,
+   "ctx_capacity_km_chars": 2622.9749764699477,
+   "ctx_capacity_en_chars": 1058.0434649386611
+  },
+  "ws-char__v8000": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 351148,
+    "chars_per_token": 3.7511675988472097,
+    "bytes_per_token": 10.522420745668493,
+    "tokens_per_1k_chars": 266.583663259225,
+    "tokens_per_1k_bytes": 95.03516578270694
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 789099,
+    "chars_per_token": 1.6153245663725337,
+    "bytes_per_token": 1.6166146453106645,
+    "tokens_per_1k_chars": 619.0706318827663,
+    "tokens_per_1k_bytes": 618.5766056868985
+   },
+   "fertility_ratio_bytes": 6.508923308465018,
+   "fertility_ratio_chars": 2.3222376957165016,
+   "tax_multiple": 6.508923308465019,
+   "ctx_capacity_km_chars": 1920.5978106097714,
+   "ctx_capacity_en_chars": 827.0461779827373
+  },
+  "char-level": {
+   "km": {
+    "sentences": 13681,
+    "chars": 1317215,
+    "bytes": 3694927,
+    "tokens": 1213701,
+    "chars_per_token": 1.0852878921579532,
+    "bytes_per_token": 3.0443470014443426,
+    "tokens_per_1k_chars": 921.4144995312079,
+    "tokens_per_1k_bytes": 328.47766681182065
+   },
+   "en": {
+    "sentences": 20000,
+    "chars": 1274651,
+    "bytes": 1275669,
+    "tokens": 1045683,
+    "chars_per_token": 1.2189650209480312,
+    "bytes_per_token": 1.2199385473417852,
+    "tokens_per_1k_chars": 820.3680850679912,
+    "tokens_per_1k_bytes": 819.7134209579444
+   },
+   "fertility_ratio_bytes": 2.4954920951370023,
+   "fertility_ratio_chars": 0.8903355498370965,
+   "tax_multiple": 2.4954920951370023,
+   "ctx_capacity_km_chars": 555.667400784872,
+   "ctx_capacity_en_chars": 624.110090725392
+  }
+ }
+}

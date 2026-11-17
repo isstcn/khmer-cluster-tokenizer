@@ -1,0 +1,110 @@
+[
+ {
+  "config": "ws-char",
+  "vocab_size": 8000,
+  "status": "trained",
+  "base_units": 1133,
+  "merges": 6862,
+  "vocab_size_actual": 8000,
+  "seconds_merge": 53.52,
+  "path": "models\\ws-char__v8000.json"
+ },
+ {
+  "config": "ws-char",
+  "vocab_size": 16000,
+  "status": "trained",
+  "base_units": 1133,
+  "merges": 14862,
+  "vocab_size_actual": 16000,
+  "seconds_merge": 146.88,
+  "path": "models\\ws-char__v16000.json"
+ },
+ {
+  "config": "ws-char",
+  "vocab_size": 32000,
+  "status": "trained",
+  "base_units": 1133,
+  "merges": 30862,
+  "vocab_size_actual": 32000,
+  "seconds_merge": 421.58,
+  "path": "models\\ws-char__v32000.json"
+ },
+ {
+  "config": "ws-char",
+  "vocab_size": 64000,
+  "status": "trained",
+  "base_units": 1133,
+  "merges": 62862,
+  "vocab_size_actual": 64000,
+  "seconds_merge": 1115.22,
+  "path": "models\\ws-char__v64000.json"
+ },
+ {
+  "config": "atom-g",
+  "vocab_size": 8000,
+  "status": "trained",
+  "base_units": 7007,
+  "merges": 988,
+  "vocab_size_actual": 8000,
+  "seconds_merge": 8.22,
+  "path": "models\\atom-g__v8000.json"
+ },
+ {
+  "config": "atom-g",
+  "vocab_size": 16000,
+  "status": "trained",
+  "base_units": 7007,
+  "merges": 8988,
+  "vocab_size_actual": 16000,
+  "seconds_merge": 108.79,
+  "path": "models\\atom-g__v16000.json"
+ },
+ {
+  "config": "atom-g",
+  "vocab_size": 32000,
+  "status": "trained",
+  "base_units": 7007,
+  "merges": 24988,
+  "vocab_size_actual": 32000,
+  "seconds_merge": 447.42,
+  "path": "models\\atom-g__v32000.json"
+ },
+ {
+  "config": "atom-g",
+  "vocab_size": 64000,
+  "status": "trained",
+  "base_units": 7007,
+  "merges": 56988,
+  "vocab_size_actual": 64000,
+  "seconds_merge": 1063.78,
+  "path": "models\\atom-g__v64000.json"
+ },
+ {
+  "config": "atom-s",
+  "vocab_size": 8000,
+  "status": "skipped",
+  "base_units": 38138
+ },
+ {
+  "config": "atom-s",
+  "vocab_size": 16000,
+  "status": "skipped",
+  "base_units": 38138
+ },
+ {
+  "config": "atom-s",
+  "vocab_size": 32000,
+  "status": "skipped",
+  "base_units": 38138
+ },
+ {
+  "config": "atom-s",
+  "vocab_size": 64000,
+  "status": "trained",
+  "base_units": 38138,
+  "merges": 25857,
+  "vocab_size_actual": 64000,
+  "seconds_merge": 534.84,
+  "path": "models\\atom-s__v64000.json"
+ }
+]
