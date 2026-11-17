@@ -79,7 +79,7 @@ XLM-R 词表上做原子约束解码仅能把 13.03 % 改善到 11.45 %），并
 ## Install / 安装
 
 ```bash
-git clone <this repository> && cd khmer-cluster-tokenizer
+git clone https://github.com/isstcn/khmer-cluster-tokenizer.git && cd khmer-cluster-tokenizer
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt        # Linux / macOS
 .venv\Scripts\pip install -r requirements.txt    # Windows

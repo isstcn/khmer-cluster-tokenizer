@@ -248,6 +248,10 @@ SV_DAV_ZH = (f"——包括翻译阶梯的逐种子重复（{_SV_FILES.replace('
              f"及其归约结果 results/seed_variance.json"
              if SV_EXTRA else "")
 
+#: the public companion repository; the cover letter and README quote the same
+#: URL, so all three must be changed together
+REPO_URL = "https://github.com/isstcn/khmer-cluster-tokenizer"
+
 XLMR, CH, SPV = G["xlmr-base"], G["char-level"], G["xlmr-sp-vanilla"]
 ACD, MB, ME5 = G["acd-g-repair"], G["mbert-cased"], G["me5-base"]
 XLMR_S, ACD_S = S["xlmr-base"], S["acd-s-repair"]
@@ -480,15 +484,17 @@ def build(doc: Document) -> None:
              zh=True, size=15 if LANG == "zh" else 13.5, bold=True)
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    _authors = [("Zhou Zili ", False), ("1", True), (", Lu Changyu ", False),
-                ("2", True), (",", False), ("*", True)]
+    _authors_en = [("Zhou Zili ", False), ("1", True),
+                   (", Lu Changyu ", False), ("2", True), (",", False),
+                   ("*", True)]
+    _authors_zh = [("周子力 ", False), ("1", True), ("，陆昶宇 ", False),
+                   ("2", True), ("，", False), ("*", True)]
     if want("en"):
-        _marked(p, _authors, 10, color=GREY)
+        _marked(p, _authors_en, 10, color=GREY)
     if want("zh"):
         if want("en"):
             _run(p, " / ", size=10, color=GREY)
-        _marked(p, _authors + [("（中文姓名待补）", False)], 10, zh=True,
-                color=GREY)
+        _marked(p, _authors_zh, 10, zh=True, color=GREY)
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     _aff_en = [("1", True),
@@ -2057,9 +2063,9 @@ def build(doc: Document) -> None:
     h1(doc, "Data Availability Statement", "数据可用性声明")
     bi(doc,
        "Everything needed to reproduce every number in this paper is released "
-       "alongside it. The companion repository [insert the public URL at "
-       "submission] commits the Khmer corpus snapshot "
-       "(data/articles.jsonl), the six cross-script corpora "
+       "alongside it. The companion repository "
+       f"({REPO_URL}) commits the Khmer "
+       "corpus snapshot (data/articles.jsonl), the six cross-script corpora "
        "(data/multiscript/), every results/*.json artefact that the tables "
        "and the figures are read from" + SV_DAV_EN + " "
        "scripts/08_manuscript.py builds this document from those artefacts "
@@ -2072,7 +2078,8 @@ def build(doc: Document) -> None:
        "scripts/09_prepare_multiscript.py and scripts/11_translation.py under "
        "their own licences, and the splits they produce are deterministic "
        "under a fixed seed.",
-       "复现本文每一个数字所需的全部内容均随文发布。配套仓库【投稿时填入公开 URL】"
+       "复现本文每一个数字所需的全部内容均随文发布。配套仓库"
+       f"（{REPO_URL}）"
        "已提交高棉语语料快照（data/articles.jsonl）、六种跨文字语料"
        "（data/multiscript/）、表格与图形所读取的全部 results/*.json 产物"
        + SV_DAV_ZH + "，以及重新"
