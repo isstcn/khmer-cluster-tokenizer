@@ -292,12 +292,12 @@ tokenizer cannot score.
 
 ## Licence / 许可
 
-Code: MIT (see `LICENSE`). Corpus snapshot: CC BY-SA 4.0 (Wikimedia
+Code: MIT (see `LICENSE` and `NOTICE`). Corpus snapshot: CC BY-SA 4.0 (Wikimedia
 contributors), see `data/DATA_CARD.md`. Cross-script corpora: Tatoeba
 exports CC BY 2.0 FR (Thai, Lao, Myanmar, Devanagari, and the Tibetan
 control sample) and the Tibetan Wikipedia dump CC BY-SA 4.0. Parallel
 data for the translation probe: OPUS NLLB en–km, CC BY 4.0.
-代码采用 MIT 许可（见 `LICENSE`）；语料快照采用 CC BY-SA 4.0（维基媒体贡献者），
+代码采用 MIT 许可（见 `LICENSE` 与 `NOTICE`）；语料快照采用 CC BY-SA 4.0（维基媒体贡献者），
 见 `data/DATA_CARD.md`。跨文字语料：Tatoeba 导出库采用 CC BY 2.0 FR（泰语、老挝语、
 缅甸语、天城文及藏语对照样本），藏语 Wikipedia 转储采用 CC BY-SA 4.0。翻译探针所用
 平行语料：OPUS NLLB en–km，CC BY 4.0。

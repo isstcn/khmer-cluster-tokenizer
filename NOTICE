@@ -1,0 +1,15 @@
+The MIT licence in `LICENSE` covers the code in this repository. It does not
+cover the redistributed corpora, which carry their own licences:
+
+The Khmer Wikipedia snapshot in `data/articles.jsonl` is derived from text
+copyright (c) Wikimedia contributors and licensed CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/); it is redistributed here
+under the terms of that licence and is not covered by the MIT licence above.
+
+The cross-script evaluation corpora in `data/multiscript/` are Tatoeba exports
+under CC BY 2.0 FR, except the Tibetan primary corpus, which is a `bowiki`
+pages-articles dump under CC BY-SA 4.0. The OPUS NLLB en-km release used by the
+translation probe is CC BY 4.0 and is not redistributed here.
+
+Per-corpus provenance, licence and counts are recorded in `data/DATA_CARD.md`
+and summarised in the Licence section of `README.md`.

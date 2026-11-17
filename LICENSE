@@ -1,7 +1,6 @@
 MIT License
 
-Copyright (c) 2026 The authors of "Orthography-Constrained Subword
-Tokenization for Khmer"
+Copyright (c) 2026 The authors of "Orthography-Constrained Subword Tokenization for Khmer"
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -20,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-The Khmer Wikipedia snapshot in `data/articles.jsonl` is derived from text
-copyright (c) Wikimedia contributors and licensed CC BY-SA 4.0
-(https://creativecommons.org/licenses/by-sa/4.0/); it is redistributed here
-under the terms of that licence and is not covered by the MIT licence above.
