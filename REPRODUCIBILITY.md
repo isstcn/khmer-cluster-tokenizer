@@ -14,7 +14,10 @@ Cluster Fragments and Reducing the Token Tax** — companion code and data.
 Project / dataset name: `khmer-cluster-tokenizer`.
 
 Permanent public archive (source of truth): https://github.com/isstcn/khmer-cluster-tokenizer
-(snapshot pinned at commit `f65dec869867d8f05e991460d025a9b886d5a824`, 2026-11-17).
+(pinned at commit `4180a2c88703a68b64caf2eeaad2ad6ecb813670`, 2026-12-03; the code, corpora,
+models and results files in this archive are byte-identical to that tree — the earlier release
+commit was `f65dec869867d8f05e991460d025a9b886d5a824`, 2026-11-17). This README is published in
+the repository as `REPRODUCIBILITY.md`, which the repository's own README links to.
 
 ---
 
