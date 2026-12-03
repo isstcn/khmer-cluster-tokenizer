@@ -70,8 +70,10 @@ and `data/multiscript/corpus_stats.json`.
 | English–Khmer parallel | token-tax English side; translation probe (RQ7), 80,000 train / 2,000 dev / 2,000 test pairs | OPUS-NLLB release, `https://object.pouta.csc.fi/OPUS-NLLB/v1/moses/en-km.txt.zip` (paper: NLLB Team et al., 2022, arXiv:2207.04672) | CC BY 4.0 | **not redistributed** (~400 MB); point `NLLB_ZIP`/`NLLB_DIR` at your local copy |
 
 Pretrained reference models are loaded through Hugging Face and are **not**
-redistributed: `xlm-roberta-base`, `xlm-roberta-large`,
-`bert-base-multilingual-cased`, `multilingual-e5-base`. They are downloaded on
+redistributed: https://huggingface.co/facebook/xlm-roberta-base,
+https://huggingface.co/facebook/xlm-roberta-large,
+https://huggingface.co/google-bert/bert-base-multilingual-cased,
+https://huggingface.co/intfloat/multilingual-e5-base. They are downloaded on
 first use into `PRETRAINED_DIR` (default `./_models`) by `scripts/01_diagnose.py`.
 
 **Data preprocessing steps.** For the Khmer corpus (see `data/DATA_CARD.md`):
