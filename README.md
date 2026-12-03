@@ -17,6 +17,13 @@ revision).
 在本地 `paper/` 下生成三个版本：`manuscript_en.docx`（纯英文，投稿用）、
 `manuscript_zh.docx`（纯中文）与 `manuscript_bilingual.docx`（中英对照，便于修改）。
 
+A section-by-section reproducibility guide in plain text (dataset URLs and
+licences, code layout, usage instructions, requirements, methodology, computing
+infrastructure, citations, licence & contribution guidelines) is maintained in
+[`REPRODUCIBILITY.md`](REPRODUCIBILITY.md). /
+按章节组织的纯文本复现指南（数据集 URL 与许可、代码结构、使用说明、依赖要求、方法学、
+计算环境、引用、许可与贡献说明）见 [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md)。
+
 ---
 
 ## The claim in one paragraph / 一段话概括
